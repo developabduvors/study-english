@@ -1,0 +1,130 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - generic [ref=f7e3]:
+      - main [ref=f7e4]:
+        - generic [ref=f7e16]:
+          - heading "Lugʻat" [level=1] [ref=f7e17]
+          - paragraph [ref=f7e18]: "Ustozning unitlari: Family, Body, Clothes, Describing people, Health. Kartochka, yozish va eshit-yoz diktanti."
+        - generic [ref=f7e19]:
+          - generic [ref=f7e21]:
+            - generic [ref=f7e22]:
+              - generic [ref=f7e23]:
+                - generic [ref=f7e24]:
+                  - generic [ref=f7e25]: "0"
+                  - text: yodlanmoqda
+                - generic [ref=f7e26]:
+                  - generic [ref=f7e27]: "0"
+                  - text: yodlandi
+              - generic [ref=f7e28]:
+                - generic [ref=f7e29] [cursor=pointer]:
+                  - checkbox "Eslatma" [checked] [ref=f7e30]
+                  - text: Eslatma
+                - combobox "Eslatma oraligʻi" [ref=f7e31]:
+                  - option "har 1 daqiqada" [selected]
+                  - option "har 2 daqiqada"
+                  - option "har 5 daqiqada"
+                  - option "har 10 daqiqada"
+            - alert [ref=f7e32]:
+              - generic [ref=f7e33]:
+                - paragraph [ref=f7e34]: ⚠️ Kompyuterda inglizcha ovoz topilmadi — soʻzlar notoʻgʻri oʻqilishi mumkin!
+                - paragraph [ref=f7e35]: "Windowsʼga bepul inglizcha ovoz oʻrnat (2 daqiqa):"
+                - list [ref=f7e36]:
+                  - listitem [ref=f7e37]: Пуск → Параметры → Время и язык → Речь (Settings → Time & Language → Speech)
+                  - listitem [ref=f7e38]: Добавить голоса (Add voices) → English (United Kingdom) va English (United States)
+                  - listitem [ref=f7e39]: Chromeʼni toʻliq yopib, qayta och va shu sahifani yangila.
+            - paragraph [ref=f7e40]: “Bilmadim” degan yoki xato yozgan soʻzlaring shu roʻyxatga tushadi va saytning qaysi boʻlimida boʻlsang ham burchakda chiqib turadi. Ketma-ket 3 marta bilsang — yodlangan hisoblanadi. (Mock imtihon paytida chiqmaydi.)
+          - generic [ref=f7e42]:
+            - tablist [ref=f7e43]:
+              - tab "Kartochkalar" [ref=f7e44] [cursor=pointer]
+              - tab "Yozib koʻr" [ref=f7e49] [cursor=pointer]
+              - tab "Eshit va yoz" [ref=f7e52] [cursor=pointer]
+              - tab "Talaffuz" [ref=f7e56] [cursor=pointer]
+            - paragraph [ref=f7e60]: Oʻzbekcha maʼno beriladi — inglizcha soʻzni toʻgʻri imlo bilan yoz. Xato boʻlsa, avval maslahat beriladi.
+            - generic [ref=f7e61]:
+              - button "Hammasi (176)" [ref=f7e62] [cursor=pointer]
+              - button "Unit 1. Family (32)" [ref=f7e63] [cursor=pointer]
+              - button "Unit 3. Parts of the body (39)" [ref=f7e64] [cursor=pointer]
+              - button "Unit 4. Clothes (39)" [ref=f7e65] [cursor=pointer]
+              - button "Unit 5. Describing people (38)" [ref=f7e66] [cursor=pointer]
+              - button "Unit 6. Health and illness (28)" [ref=f7e67] [cursor=pointer]
+          - generic [ref=f7e70]:
+            - paragraph [ref=f7e71]: 20 ta tasodifiy soʻz · Yozib koʻr
+            - button "Boshlash" [ref=f7e72] [cursor=pointer]
+      - contentinfo [ref=f7e73]: Har kuni ozgina — dekabrda natija boʻladi 💪
+    - generic [ref=f7e74]:
+      - generic "Menyuni yopish"
+      - complementary [ref=f7e75]:
+        - link "E English Prep Elementary → IELTS" [ref=f7e76] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f7e77]: E
+          - generic [ref=f7e78]:
+            - generic [ref=f7e79]: English Prep
+            - generic [ref=f7e80]: Elementary → IELTS
+        - navigation [ref=f7e81]:
+          - list [ref=f7e83]:
+            - listitem [ref=f7e84]:
+              - link "Bosh sahifa" [ref=f7e85] [cursor=pointer]:
+                - /url: /
+          - generic [ref=f7e90]:
+            - paragraph [ref=f7e91]: Koʻnikmalar
+            - list [ref=f7e92]:
+              - listitem [ref=f7e93]:
+                - link "Grammar" [ref=f7e94] [cursor=pointer]:
+                  - /url: /grammar
+              - listitem [ref=f7e104]:
+                - link "Lugʻat" [ref=f7e105] [cursor=pointer]:
+                  - /url: /vocabulary
+              - listitem [ref=f7e111]:
+                - link "Listening" [ref=f7e112] [cursor=pointer]:
+                  - /url: /listening
+              - listitem [ref=f7e116]:
+                - link "Reading" [ref=f7e117] [cursor=pointer]:
+                  - /url: /reading
+              - listitem [ref=f7e121]:
+                - link "Writing" [ref=f7e122] [cursor=pointer]:
+                  - /url: /writing
+              - listitem [ref=f7e127]:
+                - link "Speaking" [ref=f7e128] [cursor=pointer]:
+                  - /url: /speaking
+          - generic [ref=f7e133]:
+            - paragraph [ref=f7e134]: Imtihon
+            - list [ref=f7e135]:
+              - listitem [ref=f7e136]:
+                - link "Mock imtihon" [ref=f7e137] [cursor=pointer]:
+                  - /url: /mock
+              - listitem [ref=f7e143]:
+                - link "Xatolar daftari" [ref=f7e144] [cursor=pointer]:
+                  - /url: /mistakes
+          - generic [ref=f7e148]:
+            - paragraph [ref=f7e149]: Agent
+            - list [ref=f7e150]:
+              - listitem [ref=f7e151]:
+                - link "Agent darslar" [ref=f7e152] [cursor=pointer]:
+                  - /url: /lessons
+              - listitem [ref=f7e157]:
+                - link "AI Ustoz" [ref=f7e158] [cursor=pointer]:
+                  - /url: /coach
+              - listitem [ref=f7e163]:
+                - link "Analitika" [ref=f7e164] [cursor=pointer]:
+                  - /url: /analytics
+        - generic [ref=f7e168]:
+          - generic [ref=f7e169]:
+            - generic [ref=f7e170]:
+              - generic [ref=f7e171]: Bugun
+              - generic [ref=f7e175]: boʻlim tanla
+            - paragraph [ref=f7e177]:
+              - text: 46:23
+              - generic [ref=f7e178]: / 2 soat
+            - progressbar [ref=f7e179]
+            - generic [ref=f7e180]:
+              - generic [ref=f7e181]:
+                - generic [ref=f7e182]: Lugʻat
+                - generic [ref=f7e183]: 9:03 / 15 daq
+              - progressbar [ref=f7e184]
+          - generic [ref=f7e185]:
+            - generic [ref=f7e186]:
+              - generic [ref=f7e187]: Imtihongacha
+              - generic [ref=f7e188]: 2026-12-15
+            - generic [ref=f7e189]: 17 kun
+          - generic [ref=f7e190]: AI…
+  - alert [ref=f7e191]

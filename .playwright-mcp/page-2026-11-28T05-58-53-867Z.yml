@@ -1,0 +1,122 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - main [ref=f6e4]:
+        - generic [ref=f6e16]:
+          - heading "Lugʻat" [level=1] [ref=f6e17]
+          - paragraph [ref=f6e18]: "Ustozning unitlari: Family, Body, Clothes, Describing people, Health. Kartochka, yozish va eshit-yoz diktanti."
+        - generic [ref=f6e19]:
+          - generic [ref=f6e21]:
+            - generic [ref=f6e22]:
+              - generic [ref=f6e23]:
+                - generic [ref=f6e24]:
+                  - generic [ref=f6e25]: "0"
+                  - text: yodlanmoqda
+                - generic [ref=f6e26]:
+                  - generic [ref=f6e27]: "0"
+                  - text: yodlandi
+              - generic [ref=f6e28]:
+                - generic [ref=f6e29] [cursor=pointer]:
+                  - checkbox "Eslatma" [checked] [ref=f6e30]
+                  - text: Eslatma
+                - combobox "Eslatma oraligʻi" [ref=f6e31]:
+                  - option "har 1 daqiqada" [selected]
+                  - option "har 2 daqiqada"
+                  - option "har 5 daqiqada"
+                  - option "har 10 daqiqada"
+            - paragraph [ref=f6e32]: “Bilmadim” degan yoki xato yozgan soʻzlaring shu roʻyxatga tushadi va saytning qaysi boʻlimida boʻlsang ham burchakda chiqib turadi. Ketma-ket 3 marta bilsang — yodlangan hisoblanadi. (Mock imtihon paytida chiqmaydi.)
+          - generic [ref=f6e34]:
+            - tablist [ref=f6e35]:
+              - tab "Kartochkalar" [ref=f6e36] [cursor=pointer]
+              - tab "Yozib koʻr" [ref=f6e41] [cursor=pointer]
+              - tab "Eshit va yoz" [ref=f6e44] [cursor=pointer]
+              - tab "Talaffuz" [ref=f6e48] [cursor=pointer]
+            - paragraph [ref=f6e52]: Oʻzbekcha maʼno beriladi — inglizcha soʻzni toʻgʻri imlo bilan yoz. Xato boʻlsa, avval maslahat beriladi.
+            - generic [ref=f6e53]:
+              - button "Hammasi (176)" [ref=f6e54] [cursor=pointer]
+              - button "Unit 1. Family (32)" [ref=f6e55] [cursor=pointer]
+              - button "Unit 3. Parts of the body (39)" [ref=f6e56] [cursor=pointer]
+              - button "Unit 4. Clothes (39)" [ref=f6e57] [cursor=pointer]
+              - button "Unit 5. Describing people (38)" [ref=f6e58] [cursor=pointer]
+              - button "Unit 6. Health and illness (28)" [ref=f6e59] [cursor=pointer]
+          - generic [ref=f6e62]:
+            - paragraph [ref=f6e63]: 20 ta tasodifiy soʻz · Yozib koʻr
+            - button "Boshlash" [ref=f6e64] [cursor=pointer]
+      - contentinfo [ref=f6e65]: Har kuni ozgina — dekabrda natija boʻladi 💪
+    - generic [ref=f6e66]:
+      - generic "Menyuni yopish"
+      - complementary [ref=f6e67]:
+        - link "E English Prep Elementary → IELTS" [ref=f6e68] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f6e69]: E
+          - generic [ref=f6e70]:
+            - generic [ref=f6e71]: English Prep
+            - generic [ref=f6e72]: Elementary → IELTS
+        - navigation [ref=f6e73]:
+          - list [ref=f6e75]:
+            - listitem [ref=f6e76]:
+              - link "Bosh sahifa" [ref=f6e77] [cursor=pointer]:
+                - /url: /
+          - generic [ref=f6e82]:
+            - paragraph [ref=f6e83]: Koʻnikmalar
+            - list [ref=f6e84]:
+              - listitem [ref=f6e85]:
+                - link "Grammar" [ref=f6e86] [cursor=pointer]:
+                  - /url: /grammar
+              - listitem [ref=f6e96]:
+                - link "Lugʻat" [ref=f6e97] [cursor=pointer]:
+                  - /url: /vocabulary
+              - listitem [ref=f6e103]:
+                - link "Listening" [ref=f6e104] [cursor=pointer]:
+                  - /url: /listening
+              - listitem [ref=f6e108]:
+                - link "Reading" [ref=f6e109] [cursor=pointer]:
+                  - /url: /reading
+              - listitem [ref=f6e113]:
+                - link "Writing" [ref=f6e114] [cursor=pointer]:
+                  - /url: /writing
+              - listitem [ref=f6e119]:
+                - link "Speaking" [ref=f6e120] [cursor=pointer]:
+                  - /url: /speaking
+          - generic [ref=f6e125]:
+            - paragraph [ref=f6e126]: Imtihon
+            - list [ref=f6e127]:
+              - listitem [ref=f6e128]:
+                - link "Mock imtihon" [ref=f6e129] [cursor=pointer]:
+                  - /url: /mock
+              - listitem [ref=f6e135]:
+                - link "Xatolar daftari" [ref=f6e136] [cursor=pointer]:
+                  - /url: /mistakes
+          - generic [ref=f6e140]:
+            - paragraph [ref=f6e141]: Agent
+            - list [ref=f6e142]:
+              - listitem [ref=f6e143]:
+                - link "Agent darslar" [ref=f6e144] [cursor=pointer]:
+                  - /url: /lessons
+              - listitem [ref=f6e149]:
+                - link "AI Ustoz" [ref=f6e150] [cursor=pointer]:
+                  - /url: /coach
+              - listitem [ref=f6e155]:
+                - link "Analitika" [ref=f6e156] [cursor=pointer]:
+                  - /url: /analytics
+        - generic [ref=f6e160]:
+          - generic [ref=f6e161]:
+            - generic [ref=f6e162]:
+              - generic [ref=f6e163]: Bugun
+              - generic [ref=f6e167]: boʻlim tanla
+            - paragraph [ref=f6e169]:
+              - text: 45:24
+              - generic [ref=f6e170]: / 2 soat
+            - progressbar [ref=f6e171]
+            - generic [ref=f6e172]:
+              - generic [ref=f6e173]:
+                - generic [ref=f6e174]: Lugʻat
+                - generic [ref=f6e175]: 8:04 / 15 daq
+              - progressbar [ref=f6e176]
+          - generic [ref=f6e177]:
+            - generic [ref=f6e178]:
+              - generic [ref=f6e179]: Imtihongacha
+              - generic [ref=f6e180]: 2026-12-15
+            - generic [ref=f6e181]: 17 kun
+          - generic [ref=f6e182]: AI…
+  - alert [ref=f6e183]

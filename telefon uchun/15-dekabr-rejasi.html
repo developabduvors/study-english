@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}</style>
+<title>15-dekabr rejasi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one column — countdown header, today's checklist, grammar-confidence routine, full day-by-day schedule */
+:root {
+  --bg: #f3f5fa; --surface: #ffffff; --fg: #1a2033; --muted: #5d6680; --line: #d9deea;
+  --accent: #2b4fc7; --accent-soft: #e4eafc; --ok: #1d8a52; --ok-soft: #e1f4e9; --warn: #b8660b; --warn-soft: #fbeedb;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Onest", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11141d; --surface: #1a1f2c; --fg: #e8ebf4; --muted: #9aa3bb; --line: #2c3345;
+  --accent: #7d9bff; --accent-soft: #232d4d; --ok: #4fcf8a; --ok-soft: #173326; --warn: #f0a54a; --warn-soft: #3a2a14; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11141d; --surface: #1a1f2c; --fg: #e8ebf4; --muted: #9aa3bb; --line: #2c3345;
+  --accent: #7d9bff; --accent-soft: #232d4d; --ok: #4fcf8a; --ok-soft: #173326; --warn: #f0a54a; --warn-soft: #3a2a14; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 760px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 20px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: 1.9rem; margin: 0; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 700; font-size: 1.25rem; margin: 0; text-wrap: balance; }
+.sub { color: var(--muted); margin: 4px 0 0; }
+.tag { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); }
+
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.count { text-align: right; }
+.count b { font-family: var(--display); font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.count span { display: block; color: var(--muted); font-size: 0.85rem; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.card.today { border: 2px solid var(--accent); }
+.day-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.pill { font-size: 0.78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
+.pill.lesson { background: var(--ok-soft); color: var(--ok); }
+.pill.big { background: var(--warn-soft); color: var(--warn); }
+.done-count { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.blocks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.block { display: grid; grid-template-columns: 58px 26px minmax(0, 1fr); gap: 10px; align-items: start; padding: 10px 0; border-top: 1px solid var(--line); }
+.block:first-child { border-top: 0; }
+.block .time { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
+.block input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--ok); cursor: pointer; }
+.block label { cursor: pointer; min-width: 0; }
+.block .t { font-weight: 600; display: block; }
+.block .d { color: var(--muted); font-size: 0.9rem; display: block; }
+.block.key .t { color: var(--accent); }
+.block.checked .t, .block.checked .d { text-decoration: line-through; opacity: 0.55; }
+
+.steps { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 10px; }
+.steps li::marker { font-weight: 700; color: var(--accent); }
+.steps b { font-weight: 600; }
+.note { background: var(--accent-soft); border-radius: 10px; padding: 12px 14px; font-size: 0.94rem; }
+.algo { font-family: var(--mono); font-size: 0.88rem; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; }
+
+details.day { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+details.day[open] { padding-bottom: 6px; }
+details.day summary { cursor: pointer; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; list-style: none; }
+details.day summary::-webkit-details-marker { display: none; }
+details.day summary .name { font-weight: 600; }
+details.day .blocks { padding: 0 16px; }
+details.day.past summary .name { color: var(--muted); }
+.list { display: flex; flex-direction: column; gap: 8px; }
+a { color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+  <header class="head">
+    <div>
+      <span class="tag">Qayta imtihon · 15-dekabr, seshanba</span>
+      <h1>15-dekabr rejasi</h1>
+      <p class="sub">Uyg'onish 5:00 · ingliz tili darsi Du / Chor / Ju 14:30 · uyqu 23:00</p>
+    </div>
+    <div class="count"><b id="daysLeft">16</b><span>kun qoldi</span></div>
+  </header>
+
+  <section class="card today" id="todayCard" aria-live="polite"></section>
+
+  <section class="card">
+    <span class="tag">Har kuni 5:05 — 15 daqiqa</span>
+    <h2>Grammatikaga ishonch</h2>
+    <p class="sub" style="margin:0">Sen qoidani bilasan, lekin testda ikkilanasan. Ishonch qoidani qayta o'qishdan emas, bilganingni o'zingga isbotlashdan keladi. Har ertalab shuni qil:</p>
+    <ol class="steps">
+      <li><b>Avval oson, keyin qiyin.</b> 10 ta savol yech: 5 tasi yaxshi biladigan mavzudan, 5 tasi qiyin mavzudan (linkers, conditionals, Murphy'ning yangi unitlari). Kunni g'alaba bilan boshlaysan.</li>
+      <li><b>Har javobga sabab ayt.</b> Ovoz chiqarib: "keyin gap kelyapti, demak although". Sababini ayta olsang, bilasan. Ayta olmasang, taxmin qilgansan.</li>
+      <li><b>Belgi qo'y: ✓ yoki ?</b> ✓ — aniq bilaman, ? — taxmin qildim. To'g'ri topgan bo'lsang ham, ? belgili savolni xatolar daftariga yoz. Haftadan haftaga ? kamayib boradi. Ishonch aynan shu.</li>
+      <li><b>Qoidani 2 gapda o'zbekcha tushuntir.</b> Go'yo ukangga tushuntirayotgandek. Tushuntira olgan qoidang imtihonda esdan chiqmaydi.</li>
+      <li><b>Yakshanba: o'tgan haftaning 10 ta xatosini qayta yech.</b> Bir hafta oldin xato qilgan savolingni endi to'g'ri yechayotganingni ko'rasan. O'sishni ko'z bilan ko'rish eng kuchli ishonch beradi.</li>
+    </ol>
+    <div class="note">Savollar manbasi: ustozning fayllari (<code>grammar.revision.MINDORAS</code>, <code>linkers.red.murphy</code>, <code>If.conditionals.ultimate</code>), Blue Murphy mashqlari, saytingdagi Grammar bo'limi va <a href="https://claude.ai/artifact/SrXR132Sr9nDomVLKMcP6Z">Grammar Trainer</a>.</div>
+    <span class="tag">Imtihonda har bir savolga</span>
+    <div class="algo">
+      <span>1. Bo'sh joydan keyin nima bor? Ot yoki gap?</span>
+      <span>2. Ma'nosi nima? Qarama-qarshilik / vaqt / shart / o'xshatish</span>
+      <span>3. Aniq noto'g'ri 2 ta variantni chiqarib tashla</span>
+      <span>4. Bilmasang, belgila va o't. Oxirida qaytib kel</span>
+      <span>5. Birinchi tanlovingni sababsiz o'zgartirma</span>
+    </div>
+  </section>
+
+  <section class="list" aria-label="Barcha kunlar">
+    <h2>Kunma-kun</h2>
+    <div class="list" id="allDays"></div>
+  </section>
+</div>
+
+<script>
+const EXAM = new Date(2026, 11, 15);
+const START = new Date(2026, 10, 30);
+const WEEKDAYS = ["Yakshanba", "Dushanba", "Seshanba", "Chorshanba", "Payshanba", "Juma", "Shanba"];
+const MONTHS = ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr"];
+const STORE_KEY = "retake-plan-done";
+
+const B = (time, title, detail, key) => ({ time, title, detail, key: Boolean(key) });
+
+const MORNING_START = [
+  B("05:00", "Uyg'onish", "Sovuq suv bilan yuv, 1 stakan suv ich. Telefonni ochma."),
+  B("05:05", "Grammatikaga ishonch", "10 savol: 5 oson + 5 qiyin. Har biriga sabab ayt, ✓ yoki ? belgila.", true),
+];
+const MORNING_BREAK = B("06:00", "Tanaffus", "10 daqiqa: tur, yur, cho'zil.");
+const DAY_END = [
+  B("06:50", "So'zlarni takrorlash", "Kechagi Essential so'zlari, 10 daqiqa."),
+  B("07:00", "Avtobus", "Essential so'zlari telefonda (flashcard) yoki speaking javoblarini ichingda aytish. Yozish yo'q."),
+  B("Tanaffus", "Maktab tanaffuslari", "30 ta gapdan bir qismi yoki 3 ta speaking javobini takrorlash."),
+];
+const NAP = B("Ishdan oldin", "Mizg'ish (imkon bo'lsa)", "15–20 daqiqa ko'zingni yum. 30 daqiqadan oshirma.");
+const SLEEP = B("23:00", "Uyqu", "Uyga kelgach ovqatlan va yot. Telefonda o'tirma.");
+const LESSON = B("14:30", "Ingliz tili darsi", "Yangi vazifa ro'yxatini yozib ol.");
+
+function afterLessonDay() {
+  return [
+    ...MORNING_START,
+    B("05:20", "Blue Murphy — yangi unitlar", "Har unit: qoida 3 daqiqa, keyin mashqlar, kitob oxiridagi kalit bilan tekshir.", true),
+    MORNING_BREAK,
+    B("06:10", "Listening: Barron's Section 1", "20 daqiqa. Avval savollarni o'qi, raqam, ism va sanalarga e'tibor ber."),
+    B("06:30", "30 ta gap", "Murphy mavzusida va Essential so'zlari bilan. Qisqa gaplar. Qolganini tanaffusda yoz."),
+    ...DAY_END, NAP, SLEEP,
+  ];
+}
+function lessonDay() {
+  return [
+    ...MORNING_START,
+    B("05:20", "Reading challenge", "Mashqlarni to'liq qil. Tarjimani faqat qiyin gaplar uchun yoz. 15 ta yangi so'zni kartochkaga."),
+    MORNING_BREAK,
+    B("06:10", "Speaking: 3 ta savol", "Ustozning 6 qadamli shabloni, lekin 4–5 gap. Yozib, 2 marta ovoz chiqarib ayt.", true),
+    B("06:35", "Vazifani tekshirish", "Bugungi darsga hammasi tayyormi? Qolib ketgan qismini yakunla."),
+    ...DAY_END, LESSON, NAP, SLEEP,
+  ];
+}
+function sunday(mock) {
+  const first = mock
+    ? B("09:30", "Mock imtihon", "Saytingdagi Mock bo'limi, vaqt qo'yib, 2 soat. Natijani Claude'ga yoz.", true)
+    : B("09:30", "Essay (Task 2)", "Ustozning oxirgi mavzusi. 40 daqiqa yoz, keyin tekshirtir.", true);
+  return [
+    B("Budilniksiz", "Uyqu qarzini qaytar", "Bugun budilnik yo'q. Hafta davomida yetishmagan uyquni shu kun olasan."),
+    first,
+    B("11:30", "Qolib ketgan vazifalar", "Dushanbagi darsga kerak bo'lgan hammasi. 1 soat."),
+    B("12:30", "Haftaning 10 ta xatosi", "Xatolar daftaridan qayta yech. O'sishingni ko'rasan.", true),
+    mock ? B("13:00", "Mock xatolari", "Har bir xatoning sababini yoz. Keyingi hafta shu mavzularga ko'proq vaqt.") : B("13:00", "Speaking takrorlash", "Hafta davomida tayyorlagan javoblarni ovoz chiqarib aytib chiq."),
+    B("Keyin", "Dam ol", "Qolgan vaqt seniki. Miyaga ham dam kerak."),
+    SLEEP,
+  ];
+}
+
+const SPECIAL = {
+  "2026-11-30": { pill: ["Seoul matni", "big"], blocks: [
+    ...MORNING_START,
+    B("05:20", "Seoul matni — kalit so'zlar", "Har abzatsdan 2–3 kalit so'z yoz. Abzatsma-abzats ovoz chiqarib aytib chiq.", true),
+    MORNING_BREAK,
+    B("06:10", "Seoul — to'liq aytish", "Faqat kalit so'zlarga qarab 3 marta boshidan oxirigacha ayt. So'zma-so'z bo'lishi shart emas."),
+    B("06:40", "Vazifani tekshirish", "Bugungi darsga yana nima kerak?"),
+    B("07:00", "Avtobus", "Seoul kalit so'zlarini ichingda qaytar."),
+    B("Tanaffus", "Maktab tanaffuslari", "Seoul matnini 2 marta, 5 daqiqadan."),
+    LESSON, NAP, SLEEP,
+  ] },
+  "2026-12-06": { pill: ["Mock №1", "big"], blocks: sunday(true) },
+  "2026-12-13": { pill: ["Mock №2", "big"], blocks: sunday(true) },
+  "2026-12-14": { pill: ["Imtihon arafasi", "big"], blocks: [
+    MORNING_START[0],
+    B("05:05", "Faqat takrorlash", "Yangi mavzu yo'q. Xatolar daftari 30 daqiqa.", true),
+    B("05:40", "Speaking javoblari", "Tayyor javoblarni ovoz chiqarib aytib chiq."),
+    B("06:10", "Imtihon algoritmi", "5 qadamni bir marta o'qib chiq. Yetarli."),
+    B("07:00", "Avtobus", "Ko'zingni yumib dam ol."),
+    LESSON,
+    B("22:30", "Darrov uxla", "Ertaga 6:00 da turasan. Bugun dars yo'q.", true),
+  ] },
+  "2026-12-15": { pill: ["IMTIHON", "big"], blocks: [
+    B("06:00", "Uyg'onish", "Bugun 5:00 emas. Tiniq kalla 1 soat takrorlashdan qimmatroq."),
+    B("06:15", "Yengil takrorlash", "Faqat 20 daqiqa: xatolar daftari va imtihon algoritmi."),
+    B("07:00", "Nonushta", "Albatta ovqatlan."),
+    B("Imtihon", "Imtihon", "Har savolda algoritm. Bilmasang, belgila va o't. Shoshilma.", true),
+  ] },
+};
+
+function iso(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
+function label(d) { return `${d.getDate()}-${MONTHS[d.getMonth()]}, ${WEEKDAYS[d.getDay()].toLowerCase()}`; }
+
+function planFor(d) {
+  const key = iso(d);
+  if (SPECIAL[key]) return SPECIAL[key];
+  const dow = d.getDay();
+  if (dow === 0) return { pill: ["Essay kuni", ""], blocks: sunday(false) };
+  if (dow === 1 || dow === 3 || dow === 5) return { pill: ["Dars kuni", "lesson"], blocks: lessonDay() };
+  return { pill: ["Murphy kuni", ""], blocks: afterLessonDay() };
+}
+
+function loadDone() { try { return JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); } catch { return {}; } }
+function saveDone() { try { localStorage.setItem(STORE_KEY, JSON.stringify(done)); } catch {} }
+let done = loadDone();
+
+function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]); }
+
+function blocksHTML(d, blocks, prefix) {
+  const key = iso(d);
+  return `<ol class="blocks">${blocks.map((b, i) => {
+    const id = `${prefix}-${key}-${i}`; const checked = Boolean(done[`${key}-${i}`]);
+    return `<li class="block${b.key ? " key" : ""}${checked ? " checked" : ""}">
+      <span class="time">${esc(b.time)}</span>
+      <input type="checkbox" id="${id}" data-k="${key}-${i}" ${checked ? "checked" : ""}>
+      <label for="${id}"><span class="t">${esc(b.title)}</span><span class="d">${esc(b.detail)}</span></label>
+    </li>`;
+  }).join("")}</ol>`;
+}
+
+function doneCount(d, blocks) { const key = iso(d); return blocks.filter((_, i) => done[`${key}-${i}`]).length; }
+
+function today() { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); }
+
+function render() {
+  const now = today();
+  const left = Math.max(0, Math.round((EXAM - now) / 86400000));
+  document.getElementById("daysLeft").textContent = left;
+
+  const focus = now < START ? START : now > EXAM ? EXAM : now;
+  const p = planFor(focus);
+  const prefix = now < START ? "Ertaga" : now > EXAM ? "Imtihon kuni" : "Bugun";
+  document.getElementById("todayCard").innerHTML = `
+    <div class="day-title"><div><span class="tag">${prefix}</span><h2>${esc(label(focus))}</h2></div>
+    <span class="pill ${p.pill[1]}">${esc(p.pill[0])}</span></div>
+    <span class="done-count">${doneCount(focus, p.blocks)} / ${p.blocks.length} bajarildi</span>
+    ${blocksHTML(focus, p.blocks, "t")}`;
+
+  const all = document.getElementById("allDays"); const openKeys = new Set([...all.querySelectorAll("details[open]")].map((x) => x.dataset.day));
+  all.innerHTML = "";
+  for (let d = new Date(START); d <= EXAM; d.setDate(d.getDate() + 1)) {
+    const day = new Date(d); const pl = planFor(day); const key = iso(day);
+    const el = document.createElement("details"); el.className = "day" + (day < now ? " past" : ""); el.dataset.day = key;
+    if (openKeys.has(key)) el.open = true;
+    el.innerHTML = `<summary><span class="name">${esc(label(day))}</span>
+      <span style="display:flex;gap:8px;align-items:center"><span class="done-count">${doneCount(day, pl.blocks)}/${pl.blocks.length}</span><span class="pill ${pl.pill[1]}">${esc(pl.pill[0])}</span></span></summary>
+      ${blocksHTML(day, pl.blocks, "a")}`;
+    all.appendChild(el);
+  }
+}
+
+document.addEventListener("change", (e) => {
+  const t = e.target; if (!(t instanceof HTMLInputElement) || !t.dataset.k) return;
+  if (t.checked) done[t.dataset.k] = true; else delete done[t.dataset.k];
+  saveDone(); render();
+});
+
+render();
+</script>
+
+</html>
