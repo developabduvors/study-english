@@ -317,7 +317,6 @@ export function LessonsHub(): ReactNode {
           </div>
           <p className="text-xs text-base-content/60">
             Har bir dars: hayotiy hikoya → qoida → esda qoladigan misollar → eslab qolish usuli → koʻp xatolar → mashq → xulosa.
-            {status?.obsidian ? " Dars Obsidian'ga “Darslar/” papkasiga saqlanadi." : ""}
           </p>
           {error ? (
             <p className="flex items-center gap-1 text-sm text-error">

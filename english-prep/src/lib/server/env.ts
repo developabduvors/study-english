@@ -15,8 +15,6 @@ const envSchema = z.object({
   GEMINI_FAST_MODEL: z.preprocess((v) => (v === "" ? undefined : v), z.string().trim().min(1).default("gemini-flash-lite-latest")),
   GROQ_API_KEY: optionalText,
   GROQ_MODEL: z.preprocess((v) => (v === "" ? undefined : v), z.string().trim().min(1).default("openai/gpt-oss-120b")),
-  OBSIDIAN_VAULT_PATH: optionalText,
-  OBSIDIAN_FOLDER: z.preprocess((v) => (v === "" ? undefined : v), z.string().trim().min(1).default("English Prep")),
 });
 
 export type Env = z.infer<typeof envSchema>;

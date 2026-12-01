@@ -9,7 +9,6 @@ import { useNow } from "@/lib/hooks";
 import { DEFAULT_SETTINGS, SETTINGS_KEY, type Settings } from "@/lib/progress";
 import { NAV_GROUPS, SECTIONS } from "@/lib/skills";
 import { useStored } from "@/lib/storage";
-import { MemorySync } from "./MemorySync";
 import { GoalToast, StudyTracker } from "./study/StudyTracker";
 import { StudyWidget } from "./study/StudyWidget";
 import { AutoPlanner } from "./study/AutoPlanner";
@@ -41,7 +40,6 @@ function AiChip(): ReactNode {
       <span className={`badge badge-sm gap-1 ${status.provider ? "badge-success badge-soft" : "badge-ghost"}`}>
         <Sparkles className="size-3" /> {status.provider ? `AI: ${status.provider}` : "AI oʻchiq"}
       </span>
-      <span className={`badge badge-sm ${status.obsidian ? "badge-info badge-soft" : "badge-ghost"}`}>{status.obsidian ? "Obsidian ✓" : "Obsidian —"}</span>
     </div>
   );
 }
@@ -117,7 +115,6 @@ export function AppShell({ children }: { children: ReactNode }): ReactNode {
           </div>
         </aside>
       </div>
-      <MemorySync />
       <StudyTracker />
       <GoalToast />
       <AutoPlanner />

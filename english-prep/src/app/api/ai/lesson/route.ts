@@ -3,7 +3,6 @@ import { TEACHER_CONTEXT } from "@/data/teacher";
 import { generatedChoiceSchema, lessonRequestSchema, lessonSchema } from "@/lib/ai/schemas";
 import { handleError, isRateLimited, jsonError, parseBody } from "@/lib/server/http";
 import { LlmError, generateStructured } from "@/lib/server/llm";
-import { memoryRoot, safeFileName, writeNote } from "@/lib/server/obsidian";
 
 const MIN_PRACTICE = 4;
 
@@ -48,42 +47,7 @@ Return JSON:
       return parsed.success && parsed.data.topic === topic ? [parsed.data] : [];
     });
     if (practice.length < MIN_PRACTICE) throw new LlmError("AI dars mashqlarini notoʻgʻri yozdi. Qayta urin.", 502);
-    const lesson = { ...raw, practice };
-
-    if (memoryRoot()) {
-      const note = `---
-tags: [english-prep, dars]
-mavzu: ${topic}
-sana: ${new Date().toISOString().slice(0, 10)}
----
-
-# 📘 ${lesson.title}
-
-## Hikoya
-${lesson.storyUz}
-
-## Qoida
-${lesson.ruleUz}
-
-\`${lesson.formula}\`
-
-## Misollar
-${lesson.examples.map((e) => `- **${e.en}** — ${e.uz} _(${e.noteUz})_`).join("\n")}
-
-## 🧠 Eslab qolish usuli
-${lesson.memoryTrickUz}
-
-## Koʻp uchraydigan xatolar
-${lesson.mistakes.map((m) => `- ❌ ${m.wrong} → ✅ ${m.right} — ${m.whyUz}`).join("\n")}
-
-## Xulosa
-${lesson.summaryUz}
-
-Bogʻliq: [[Profil]]
-`;
-      await writeNote(`Darslar/${safeFileName(info.title)}.md`, note);
-    }
-    return Response.json(lesson);
+    return Response.json({ ...raw, practice });
   } catch (error) {
     return handleError(error);
   }

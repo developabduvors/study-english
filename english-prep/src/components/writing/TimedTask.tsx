@@ -27,7 +27,6 @@ const EMPTY_WRITINGS: SavedWriting[] = [];
 const MIN_LINKING = 4;
 const MIN_STRUCTURES = 2;
 const MAX_HISTORY = 20;
-const PARAGRAPH_BREAK = "\n\n";
 
 interface CheckItem {
   ok: boolean;
@@ -74,16 +73,6 @@ export function TimedTask(): ReactNode {
       const result = await ai.writingFeedback(`${task.prompt} Cover: ${task.points.join("; ")}. ${task.minWords}-${task.maxWords} words.`, text, all.map((s) => s.pattern));
       setFeedback(result);
       setFeedbackState("idle");
-      if (status?.obsidian) {
-        const markdown = [
-          `**Baho:** ${result.score}/10`,
-          result.summaryUz,
-          `**Topshiriq:** ${result.taskUz}`,
-          ...result.errors.map((e) => `- ❌ “${e.quote}” → ✅ ${e.correction} — ${e.hintUz}`),
-          `**Keyingi qadam:** ${result.nextStepUz}`,
-        ].join(PARAGRAPH_BREAK);
-        void ai.saveWriting({ title: `${task.title} (AI tekshiruv)`, prompt: task.prompt, text, feedback: markdown }).catch(() => undefined);
-      }
     } catch (error) {
       setFeedbackState("error");
       setFeedbackError(error instanceof AiError ? error.message : "AI xatosi");
@@ -107,11 +96,8 @@ export function TimedTask(): ReactNode {
       setHistory((prev) =>
         [{ id: `${Date.now()}`, taskId: task.id, date: new Date().toLocaleString("en-GB"), words: result.words, text }, ...prev].slice(0, MAX_HISTORY),
       );
-      if (status?.obsidian && !status.provider) {
-        void ai.saveWriting({ title: task.title, prompt: task.prompt, text }).catch(() => undefined);
-      }
     },
-    [all, setHistory, status, task, text],
+    [all, setHistory, task, text],
   );
 
   const onTimeUp = useCallback(() => finish(true), [finish]);

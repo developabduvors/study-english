@@ -224,43 +224,6 @@ export const tutorRequestSchema = z.object({
 
 export type TutorReply = z.infer<typeof tutorReplySchema>;
 
-// ---------- Memory sync (Obsidian) ----------
-
-const statSchema = z.object({ correct: z.number().int().min(0), total: z.number().int().min(0) });
-
-export const memorySyncSchema = z.object({
-  examDate: z.string().max(20),
-  skills: z.record(z.string().max(20), statSchema),
-  topics: z.record(z.string().max(40), statSchema),
-  days: z.array(z.string().max(20)).max(400),
-  mistakes: z
-    .array(
-      z.object({
-        skill: z.string().max(20),
-        topic: z.string().max(40),
-        prompt: z.string().max(400),
-        correct: z.string().max(400),
-        yourAnswer: z.string().max(400),
-      }),
-    )
-    .max(300),
-  mocks: z
-    .array(z.object({ date: z.string().max(20), listening: z.number(), reading: z.number(), grammar: z.number(), total: z.number() }))
-    .max(100),
-  /** Seconds studied today per section, and the daily goals in minutes. */
-  studyToday: z.record(z.string().max(20), z.number().min(0).max(86_400)).optional(),
-  goals: z.record(z.string().max(20), z.number().min(0).max(600)).optional(),
-});
-
-export const writingNoteSchema = z.object({
-  title: z.string().trim().min(1).max(120),
-  prompt: z.string().max(600),
-  text: z.string().min(1).max(6000),
-  feedback: z.string().max(6000).optional(),
-});
-
-export type MemorySync = z.infer<typeof memorySyncSchema>;
-
 // ---------- Agent lessons ----------
 
 export const lessonSchema = z.object({

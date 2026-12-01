@@ -29,7 +29,6 @@ import {
   type QuizItem,
   type RecitationFeedback,
   type WordInfo,
-  type MemorySync,
   type SpeakingFeedback,
   type TranslationCheck,
   type WritingFeedback,
@@ -38,10 +37,9 @@ import {
 export interface AiStatus {
   provider: "gemini" | "groq" | null;
   model: string | null;
-  obsidian: boolean;
 }
 
-const OFFLINE: AiStatus = { provider: null, model: null, obsidian: false };
+const OFFLINE: AiStatus = { provider: null, model: null };
 
 let status: AiStatus | null = null;
 let loading = false;
@@ -166,12 +164,7 @@ export const ai = {
   wordInfo: async (word: string): Promise<WordInfo> => parseOrThrow(wordInfoSchema, await post("/api/ai/word-info", { word })),
 
   tutor: async (messages: { role: "user" | "assistant"; content: string }[], snapshot: string, memories: string[]) => {
-    const data = await post("/api/ai/tutor", { messages, snapshot, memories });
-    const parsed = parseOrThrow(tutorReplySchema, data);
-    const savedToVault = typeof data === "object" && data !== null && "savedToVault" in data && data.savedToVault === true;
-    return { reply: parsed.reply, memory: parsed.memory ?? null, savedToVault };
+    const parsed = parseOrThrow(tutorReplySchema, await post("/api/ai/tutor", { messages, snapshot, memories }));
+    return { reply: parsed.reply, memory: parsed.memory ?? null };
   },
-
-  syncMemory: async (payload: MemorySync) => post("/api/memory/sync", payload),
-  saveWriting: async (note: { title: string; prompt: string; text: string; feedback?: string }) => post("/api/memory/writing", note),
 };

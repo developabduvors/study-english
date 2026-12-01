@@ -255,7 +255,7 @@ export function CoachChat(): ReactNode {
               </ul>
             )}
             <p className="text-xs text-base-content/50">
-              {status?.obsidian ? "📓 Obsidian'ga ham yoziladi: English Prep/Agent xotirasi.md" : "Obsidian ulanmagan — xotira faqat brauzerda."}
+              Xotira shu brauzerda saqlanadi.
             </p>
           </div>
         </div>
