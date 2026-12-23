@@ -1,7 +1,7 @@
 import "server-only";
 import { RESET_CODE_MAX_ATTEMPTS, RESET_CODE_TTL_SECONDS } from "@/lib/auth/shared";
 import { getAuthEnv } from "./auth-env";
-import { findProfile } from "./profiles";
+import { bindTelegramUser, findProfile, type Profile } from "./profiles";
 import { issueResetCode } from "./reset-codes";
 import { sendTelegramMessage, type TelegramMessage, type UrlButton } from "./telegram";
 
@@ -16,6 +16,9 @@ function notLinkedText(telegramUsername: string): string {
   return `@${telegramUsername} hech qaysi akkauntga bogʻlanmagan.
 Saytda roʻyxatdan oʻtishda aynan shu Telegram username yozilgan boʻlishi kerak.`;
 }
+
+const OTHER_ACCOUNT_TEXT = `Bu login boshqa Telegram akkauntga bogʻlangan, shuning uchun kod bu yerga yuborilmaydi.
+Yordam kerak boʻlsa, sizni taklif qilgan odamga yozing.`;
 
 function codeText(code: string, username: string): string {
   return `🔑 Parolni tiklash kodi: <code>${code}</code>
@@ -40,30 +43,41 @@ function siteButton(username: string): UrlButton | undefined {
   return { text: "Saytga qaytish", url: url.toString() };
 }
 
+type Recipient = { ok: true; profile: Profile } | { ok: false; reply: string };
+
 /**
- * Start or /kod: gives a reset code, but only to the Telegram account whose username
- * was saved at signup. Telegram vouches for `from.username`, so nobody can ask for
- * someone else's code.
+ * Finds whose code this chat may receive. The numeric Telegram id is the real identity:
+ * a username can be dropped and claimed by someone else, the id cannot. The first request
+ * from the username saved at signup binds that id; afterwards only that id gets codes.
  */
+async function findRecipient(telegramUserId: number, telegramUsername: string | undefined): Promise<Recipient> {
+  const bound = await findProfile("telegram_user_id", telegramUserId);
+  if (bound) return { ok: true, profile: bound };
+  if (!telegramUsername) return { ok: false, reply: NO_USERNAME_TEXT };
+
+  const byName = await findProfile("telegram_username", telegramUsername);
+  if (!byName) return { ok: false, reply: notLinkedText(telegramUsername) };
+  if (byName.telegram_user_id !== null) return { ok: false, reply: OTHER_ACCOUNT_TEXT };
+  if (!(await bindTelegramUser(byName.id, telegramUserId))) return { ok: false, reply: OTHER_ACCOUNT_TEXT };
+  return { ok: true, profile: byName };
+}
+
+/** Start or /kod: sends a reset code to the Telegram account tied to the user's profile. */
 export async function handleBotMessage(message: TelegramMessage): Promise<void> {
   const chatId = message.chat.id;
   if (!message.text || !isCodeCommand(message.text)) {
     await sendTelegramMessage(chatId, HELP_TEXT);
     return;
   }
+  if (!message.from) return;
 
-  const telegramUsername = message.from?.username?.toLowerCase();
-  if (!telegramUsername) {
-    await sendTelegramMessage(chatId, NO_USERNAME_TEXT);
+  const recipient = await findRecipient(message.from.id, message.from.username?.toLowerCase());
+  if (!recipient.ok) {
+    await sendTelegramMessage(chatId, recipient.reply);
     return;
   }
 
-  const profile = await findProfile("telegram_username", telegramUsername);
-  if (!profile) {
-    await sendTelegramMessage(chatId, notLinkedText(telegramUsername));
-    return;
-  }
-
+  const { profile } = recipient;
   const issued = issueResetCode(profile.id);
   if (!issued.ok) {
     await sendTelegramMessage(chatId, `Kod hozirgina yuborildi. ${issued.retryInSeconds} soniyadan keyin qayta soʻrang.`);

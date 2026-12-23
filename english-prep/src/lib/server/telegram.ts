@@ -10,7 +10,7 @@ export const telegramUpdateSchema = z.object({
     .object({
       text: z.string().optional(),
       chat: z.object({ id: z.number(), type: z.string() }),
-      from: z.object({ username: z.string().optional() }).optional(),
+      from: z.object({ id: z.number(), username: z.string().optional() }).optional(),
     })
     .optional(),
 });
