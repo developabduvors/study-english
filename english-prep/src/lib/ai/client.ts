@@ -9,6 +9,7 @@ import {
   generatedFormSchema,
   generatedPassageSchema,
   generatedWritingTaskSchema,
+  grammarExplanationSchema,
   lessonSchema,
   listeningHelpSchema,
   modelAnswerSchema,
@@ -21,6 +22,8 @@ import {
   tutorReplySchema,
   writingFeedbackSchema,
   type GenerateRequest,
+  type GrammarExplainRequest,
+  type GrammarExplanation,
   type Lesson,
   type ListeningHelp,
   type CefrLevel,
@@ -164,6 +167,8 @@ export const ai = {
     parseOrThrow(pronunciationResultSchema, await post("/api/ai/pronunciation", { word, audio, browserHeard })),
 
   wordInfo: async (word: string): Promise<WordInfo> => parseOrThrow(wordInfoSchema, await post("/api/ai/word-info", { word })),
+  explainGrammar: async (request: GrammarExplainRequest): Promise<GrammarExplanation> =>
+    parseOrThrow(grammarExplanationSchema, await post("/api/ai/explain", request)),
 
   tutor: async (messages: { role: "user" | "assistant"; content: string }[], snapshot: string, memories: string[]) => {
     const data = await post("/api/ai/tutor", { messages, snapshot, memories });

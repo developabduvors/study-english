@@ -10,6 +10,7 @@ import { addMistake, recordAnswer } from "@/lib/progress";
 import { readStored, useStored, writeStored } from "@/lib/storage";
 import { shuffle } from "@/lib/text";
 import { Feedback } from "../ui";
+import { GrammarExplain } from "./GrammarExplain";
 
 /** Topics taken from the teacher's files in the group chat. */
 const TEACHER_TOPICS = [
@@ -286,6 +287,16 @@ export function EndlessQuiz(): ReactNode {
                     <Feedback tone={picked === current.answer ? "success" : "error"}>
                       <b>{picked === current.answer ? "Toʻgʻri!" : `Notoʻgʻri. Toʻgʻri javob: ${current.answer}.`}</b> {current.explainUz}
                     </Feedback>
+                    <GrammarExplain
+                      id={current.id}
+                      sentence={current.sentence}
+                      options={current.options}
+                      answer={current.answer}
+                      picked={picked}
+                      hintUz={current.explainUz}
+                      topic={config?.topic ? GRAMMAR_TOPICS[config.topic].title : config?.label}
+                      rule={config?.topic ? GRAMMAR_TOPICS[config.topic] : undefined}
+                    />
                     <button type="button" data-quiz-next className="btn btn-primary w-fit" onClick={() => void advance(config)}>
                       Keyingi savol (Enter)
                     </button>

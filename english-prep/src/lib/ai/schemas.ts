@@ -355,3 +355,34 @@ export const wordInfoSchema = z.object({
 
 export type PronunciationResult = z.infer<typeof pronunciationResultSchema>;
 export type WordInfo = z.infer<typeof wordInfoSchema>;
+
+// ---------- Grammar: detailed explanation of one quiz question ----------
+
+export const grammarExplainRequestSchema = z.object({
+  sentence: z.string().trim().min(3).max(400),
+  options: z.array(z.string().trim().min(1).max(120)).min(2).max(6),
+  answer: z.string().trim().min(1).max(120),
+  /** The learner's wrong pick; omitted when they answered correctly. */
+  picked: z.string().trim().min(1).max(120).optional(),
+  /** Short explanation already shipped with the question. */
+  hintUz: z.string().trim().max(400).optional(),
+  /** Topic or Murphy unit title, e.g. "Present continuous". */
+  topic: z.string().trim().max(120).optional(),
+});
+
+export type GrammarExplainRequest = z.infer<typeof grammarExplainRequestSchema>;
+
+export const grammarExplanationSchema = z.object({
+  ruleUz: z.string().trim().min(1).max(600),
+  formula: z.string().trim().min(1).max(200),
+  whyCorrectUz: shortText,
+  whyWrongUz: z.string().trim().max(300),
+  examples: z
+    .array(z.object({ en: z.string().trim().min(1).max(200), uz: z.string().trim().min(1).max(200) }))
+    .min(2)
+    .max(4),
+  mistakeUz: shortText,
+  tipUz: shortText,
+});
+
+export type GrammarExplanation = z.infer<typeof grammarExplanationSchema>;
