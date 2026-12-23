@@ -5,6 +5,7 @@ import { useState, type CSSProperties, type ReactNode } from "react";
 import { Bot, Check, Pencil, RefreshCw, Timer } from "lucide-react";
 import { useNow } from "@/lib/hooks";
 import { DEFAULT_PLANNER, PLANNER_KEY, replan, type PlannerState } from "@/lib/planner";
+import type { Skill } from "@/lib/progress";
 import { SECTIONS } from "@/lib/skills";
 import { useStored } from "@/lib/storage";
 import {
@@ -13,6 +14,8 @@ import {
   GOALS_KEY,
   GOAL_SKILLS,
   STUDY_KEY,
+  addStudySeconds,
+  announceGoal,
   daySeconds,
   formatDuration,
   formatMinutes,
@@ -27,6 +30,8 @@ const PRESET_HOURS = [1, 1.5, 2, 3];
 const MINUTE_STEP = 5;
 const MAX_SKILL_MINUTES = 240;
 const WEEKDAYS = ["Ya", "Du", "Se", "Ch", "Pa", "Ju", "Sh"];
+/** Quick-add buttons for study done away from the app (podcast at work, a book, a class). */
+const OFF_APP_MINUTES = [15, 30];
 
 /** Scales the current split to a new total, rounded to 5-minute steps. */
 function scaleGoals(goals: Goals, hours: number): Goals {
@@ -53,6 +58,20 @@ export function StudyToday(): ReactNode {
   const [goals, setGoals] = useStored<Goals>(GOALS_KEY, DEFAULT_GOALS);
   const [editing, setEditing] = useState(false);
   const [planner, setPlanner] = useStored<PlannerState>(PLANNER_KEY, DEFAULT_PLANNER);
+  const [offSkill, setOffSkill] = useState<Skill>("listening");
+  const [lastAdded, setLastAdded] = useState<{ skill: Skill; minutes: number } | null>(null);
+
+  function addOffApp(minutes: number): void {
+    const last = addStudySeconds(offSkill, minutes * 60, new Date()).at(-1);
+    if (last) announceGoal(last);
+    setLastAdded({ skill: offSkill, minutes });
+  }
+
+  function undoOffApp(): void {
+    if (!lastAdded) return;
+    addStudySeconds(lastAdded.skill, -lastAdded.minutes * 60, new Date());
+    setLastAdded(null);
+  }
 
   if (now === null) return <div className="card h-64 animate-pulse bg-base-100" />;
 
@@ -208,6 +227,39 @@ export function StudyToday(): ReactNode {
             </span>
           </div>
         ) : null}
+
+        <div className="flex flex-wrap items-center gap-2 rounded-box border border-base-300 p-3">
+          <span className="text-sm font-semibold">Ilovadan tashqari mashq</span>
+          <span className="text-xs text-base-content/60">(ishda podkast, kitob, dars)</span>
+          <select
+            className="select select-xs select-bordered w-auto"
+            value={offSkill}
+            onChange={(e) => {
+              const picked = GOAL_SKILLS.find((s) => s === e.target.value);
+              if (picked) setOffSkill(picked);
+            }}
+            aria-label="Qaysi koʻnikma"
+          >
+            {GOAL_SKILLS.map((s) => (
+              <option key={s} value={s}>
+                {SECTIONS[s].label}
+              </option>
+            ))}
+          </select>
+          {OFF_APP_MINUTES.map((m) => (
+            <button key={m} type="button" className="btn btn-xs btn-outline" onClick={() => addOffApp(m)}>
+              +{m} daq
+            </button>
+          ))}
+          {lastAdded ? (
+            <span className="text-xs text-success">
+              +{lastAdded.minutes} daq {SECTIONS[lastAdded.skill].label} qoʻshildi.{" "}
+              <button type="button" className="link" onClick={undoOffApp}>
+                Bekor qilish
+              </button>
+            </span>
+          ) : null}
+        </div>
 
         <div>
           <p className="mb-1 text-xs font-semibold text-base-content/60">Oxirgi 7 kun</p>
