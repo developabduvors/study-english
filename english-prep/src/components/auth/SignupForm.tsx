@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
 import { useState, type SubmitEvent, type ReactNode } from "react";
 import { UserPlus } from "lucide-react";
 import { Feedback } from "@/components/ui";
@@ -21,7 +20,6 @@ interface SignupFields {
 const EMPTY_FIELDS: SignupFields = { username: "", telegramUsername: "", password: "", repeat: "" };
 
 export function SignupForm(): ReactNode {
-  const invite = useSearchParams().get("invite") ?? "";
   const [fields, setFields] = useState<SignupFields>(EMPTY_FIELDS);
   const [error, setError] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
@@ -32,7 +30,7 @@ export function SignupForm(): ReactNode {
 
   async function submit(event: SubmitEvent<HTMLFormElement>): Promise<void> {
     event.preventDefault();
-    const parsed = signupRequestSchema.safeParse({ invite, username: fields.username, password: fields.password, telegramUsername: fields.telegramUsername });
+    const parsed = signupRequestSchema.safeParse({ username: fields.username, password: fields.password, telegramUsername: fields.telegramUsername });
     if (!parsed.success) {
       setError(firstIssue(parsed));
       return;
@@ -51,17 +49,6 @@ export function SignupForm(): ReactNode {
     }
     writeStored(LAST_LOGIN_KEY, "", parsed.data.username);
     reloadTo("/");
-  }
-
-  if (!invite) {
-    return (
-      <AuthCard title="Roʻyxatdan oʻtish" subtitle="Faqat taklif havolasi orqali">
-        <Feedback tone="warning">Roʻyxatdan oʻtish faqat taklif havolasi orqali. Havolani sizni taklif qilgan odamdan soʻrang.</Feedback>
-        <Link className="link link-primary text-sm" href="/login">
-          Akkauntim bor — kirish
-        </Link>
-      </AuthCard>
-    );
   }
 
   return (

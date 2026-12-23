@@ -39,7 +39,6 @@ export const loginRequestSchema = z.object({
 });
 
 export const signupRequestSchema = z.object({
-  invite: z.string().trim().min(1).max(64),
   username: usernameSchema,
   password: passwordSchema,
   telegramUsername: telegramUsernameSchema,

@@ -9,7 +9,6 @@ const authEnvSchema = z.object({
   TELEGRAM_BOT_USERNAME: z.string().trim().regex(/^[A-Za-z0-9_]{5,32}$/),
   // Telegram allows only these characters in the webhook secret_token.
   TELEGRAM_WEBHOOK_SECRET: z.string().trim().regex(/^[A-Za-z0-9_-]{16,256}$/),
-  INVITE_CODE: z.string().trim().min(6),
   // On Vercel, fall back to the production domain Vercel provides at build and run time.
   APP_URL: z.preprocess(
     (value) => value || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : undefined),

@@ -60,7 +60,12 @@ export function LoginForm(): ReactNode {
         <Link className="link link-primary" href={username ? `/forgot?u=${encodeURIComponent(username.trim().toLowerCase())}` : "/forgot"}>
           Parolni unutdingizmi?
         </Link>
-        <span className="text-base-content/60">Akkaunt yoʻqmi? Roʻyxatdan oʻtish havolasini soʻrang.</span>
+        <span className="text-base-content/60">
+          Akkaunt yoʻqmi?{" "}
+          <Link className="link link-primary font-semibold" href="/signup">
+            Roʻyxatdan oʻtish
+          </Link>
+        </span>
       </div>
     </AuthCard>
   );
