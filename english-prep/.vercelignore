@@ -1,0 +1,6 @@
+# Never upload local secrets or caches; Vercel gets env vars from the project settings.
+.env*
+.bank
+.next
+node_modules
+.vercel

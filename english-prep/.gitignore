@@ -45,3 +45,4 @@ next-env.d.ts
 
 # AI question bank (local cache of generated items)
 .bank/
+.env*
