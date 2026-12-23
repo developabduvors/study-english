@@ -18,7 +18,7 @@ export async function POST(request: Request): Promise<Response> {
   try {
     const profile = await findProfile("username", username);
     if (!profile) return Response.json({ error: NEED_NEW_CODE, attemptsLeft: 0 }, { status: 400 });
-    const result = verifyResetCode(profile.id, code);
+    const result = await verifyResetCode(profile.id, code);
     if (!result.ok) {
       const message = result.reason === "wrong" && result.attemptsLeft > 0 ? `Kod notoʻgʻri. Yana ${result.attemptsLeft} ta urinish qoldi.` : NEED_NEW_CODE;
       return Response.json({ error: message, attemptsLeft: result.attemptsLeft }, { status: 400 });

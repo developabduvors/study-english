@@ -78,7 +78,7 @@ export async function handleBotMessage(message: TelegramMessage): Promise<void> 
   }
 
   const { profile } = recipient;
-  const issued = issueResetCode(profile.id);
+  const issued = await issueResetCode(profile.id);
   if (!issued.ok) {
     await sendTelegramMessage(chatId, `Kod hozirgina yuborildi. ${issued.retryInSeconds} soniyadan keyin qayta soʻrang.`);
     return;
