@@ -1,5 +1,5 @@
 import { loginEmail, resetRequestSchema } from "@/lib/auth/shared";
-import { isRateLimitedBy, jsonError, parseBody } from "@/lib/server/http";
+import { clearHits, clientKey, isRateLimitedBy, jsonError, parseBody } from "@/lib/server/http";
 import { findProfile } from "@/lib/server/profiles";
 import { verifyResetCode } from "@/lib/server/reset-codes";
 import { authFailure, createSessionClient, getAdminClient } from "@/lib/server/supabase";
@@ -29,6 +29,10 @@ export async function POST(request: Request): Promise<Response> {
       if (error.code === "weak_password") return jsonError(400, "Parol juda oddiy. Uzunroq parol tanlang.");
       throw new Error(`updateUserById failed: ${error.code ?? error.status}`);
     }
+
+    // A fresh password ends any failed-login lockout for this account (see login route keys).
+    clearHits(`login-fail:${username}`);
+    clearHits(`login-fail:${username}:${clientKey(request)}`);
 
     const session = await createSessionClient();
     const { error: signInError } = await session.auth.signInWithPassword({ email: loginEmail(username), password });

@@ -11,7 +11,7 @@ const SWEEP_EVERY_CALLS = 500;
 const hits = new Map<string, number[]>();
 let callsSinceSweep = 0;
 
-function clientKey(request: Request): string {
+export function clientKey(request: Request): string {
   // Railway's edge sets X-Real-IP to the caller's address. The left-most X-Forwarded-For
   // hop is whatever the client sent, so it is only a last resort (right-most hop).
   const realIp = request.headers.get("x-real-ip")?.trim();
@@ -38,6 +38,21 @@ export function isKeyRateLimited(key: string, max: number, windowMs: number = WI
     sweep(now);
   }
   return recent.length > max;
+}
+
+/** Hits for `key` within `windowMs`, without recording a new one. */
+export function recentHits(key: string, windowMs: number): number {
+  const now = Date.now();
+  return (hits.get(key) ?? []).filter((t) => now - t < windowMs).length;
+}
+
+/** Records one hit (e.g. a failed password) for `key`. */
+export function recordHit(key: string): void {
+  hits.set(key, [...(hits.get(key) ?? []), Date.now()]);
+}
+
+export function clearHits(key: string): void {
+  hits.delete(key);
 }
 
 /** Per-IP limiter with its own budget per bucket, e.g. stricter for login attempts. */
