@@ -5,21 +5,44 @@ import { LlmError } from "./llm";
 const WINDOW_MS = 60_000;
 const MAX_REQUESTS_PER_WINDOW = 30;
 const MAX_BODY_BYTES = 200_000;
+const LONGEST_WINDOW_MS = 15 * 60_000;
+const SWEEP_EVERY_CALLS = 500;
 
 const hits = new Map<string, number[]>();
+let callsSinceSweep = 0;
 
 function clientKey(request: Request): string {
-  return request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
+  // Railway's edge sets X-Real-IP to the caller's address. The left-most X-Forwarded-For
+  // hop is whatever the client sent, so it is only a last resort (right-most hop).
+  const realIp = request.headers.get("x-real-ip")?.trim();
+  if (realIp) return realIp;
+  const hops = request.headers.get("x-forwarded-for")?.split(",").map((hop) => hop.trim()).filter(Boolean) ?? [];
+  return hops.at(-1) ?? "local";
+}
+
+function sweep(now: number): void {
+  for (const [key, times] of hits) {
+    if (times.length === 0 || now - times[times.length - 1] > LONGEST_WINDOW_MS) hits.delete(key);
+  }
+}
+
+/** Sliding-window counter for any key; true once `max` is exceeded within `windowMs`. */
+export function isKeyRateLimited(key: string, max: number, windowMs: number = WINDOW_MS): boolean {
+  const now = Date.now();
+  const recent = (hits.get(key) ?? []).filter((t) => now - t < windowMs);
+  recent.push(now);
+  hits.set(key, recent);
+  callsSinceSweep += 1;
+  if (callsSinceSweep >= SWEEP_EVERY_CALLS) {
+    callsSinceSweep = 0;
+    sweep(now);
+  }
+  return recent.length > max;
 }
 
 /** Per-IP limiter with its own budget per bucket, e.g. stricter for login attempts. */
 export function isRateLimitedBy(request: Request, bucket: string, maxPerMinute: number): boolean {
-  const key = `${bucket}:${clientKey(request)}`;
-  const now = Date.now();
-  const recent = (hits.get(key) ?? []).filter((t) => now - t < WINDOW_MS);
-  recent.push(now);
-  hits.set(key, recent);
-  return recent.length > maxPerMinute;
+  return isKeyRateLimited(`${bucket}:${clientKey(request)}`, maxPerMinute);
 }
 
 /** Small in-memory limiter: protects the free AI quota from runaway loops. */

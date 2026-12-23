@@ -63,8 +63,19 @@ export function isPublicPath(pathname: string): boolean {
   return isAuthPage(pathname) || PUBLIC_API_ROUTES.some((route) => pathname === route);
 }
 
-/** Only same-site relative paths, so `?next=` can never send someone to another site. */
+// Placeholder origin for parsing relative paths exactly the way the browser will.
+const SAME_ORIGIN_BASE = "http://same-origin.invalid";
+
+/** Only same-site paths, so `?next=` can never send someone to another site. */
 export function safeNextPath(value: string | null): string {
-  if (!value || !value.startsWith("/") || value.startsWith("//") || value.startsWith("/\\")) return "/";
-  return value;
+  if (!value) return "/";
+  try {
+    // The URL parser drops tabs/newlines and reads a backslash as "/", so tricks like "/<tab>/evil.com" resolve off-site here too.
+    const url = new URL(value, SAME_ORIGIN_BASE);
+    if (url.origin !== SAME_ORIGIN_BASE) return "/";
+    const path = `${url.pathname}${url.search}${url.hash}`;
+    return path.startsWith("//") ? "/" : path;
+  } catch {
+    return "/";
+  }
 }
