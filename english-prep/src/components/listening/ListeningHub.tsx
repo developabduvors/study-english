@@ -9,10 +9,11 @@ import { useStored } from "@/lib/storage";
 import { AiButton } from "../AiButton";
 import { VoicePicker } from "../VoicePicker";
 import { FormTaskView } from "./FormTaskView";
+import { ListeningResources } from "./ListeningResources";
 import { MapTaskView } from "./MapTaskView";
 import { NumberDrill } from "./NumberDrill";
 
-type Section = "drill" | "form" | "map";
+type Section = "drill" | "form" | "map" | "free";
 type Mode = "exam" | "practice";
 
 const PRACTICE_PLAYS = 2;
@@ -50,6 +51,9 @@ export function ListeningHub(): ReactNode {
           </button>
           <button type="button" role="tab" className={`tab ${section === "map" ? "tab-active" : ""}`} onClick={() => setSection("map")}>
             🗺️ Map labelling
+          </button>
+          <button type="button" role="tab" className={`tab ${section === "free" ? "tab-active" : ""}`} onClick={() => setSection("free")}>
+            📚 Bepul manbalar
           </button>
         </div>
         <div className="flex flex-wrap items-center gap-3">
@@ -94,6 +98,8 @@ export function ListeningHub(): ReactNode {
           <FormTaskView key={`${forms[safeFormIndex].id}-${modeKey}`} task={forms[safeFormIndex]} maxPlays={maxPlays} rate={rate} />
         </div>
       ) : null}
+
+      {section === "free" ? <ListeningResources /> : null}
 
       {section === "map" ? (
         <div className="space-y-3">
