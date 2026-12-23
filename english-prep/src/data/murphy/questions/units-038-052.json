@@ -1,0 +1,2326 @@
+[
+  {
+    "id": "u038-01",
+    "unit": 38,
+    "q": "I'm not going to buy that coat. If I ___ it, I wouldn't have enough money for the rent.",
+    "options": [
+      "would buy",
+      "will buy",
+      "bought",
+      "buy"
+    ],
+    "answer": "bought",
+    "explainUz": "Bu xayoliy holat (sotib olmayman), shuning uchun if + past simple, asosiy gapda would ishlatiladi."
+  },
+  {
+    "id": "u038-02",
+    "unit": 38,
+    "q": "Don't worry. If the train is late, I ___ you a message.",
+    "options": [
+      "would send",
+      "sent",
+      "send",
+      "will send"
+    ],
+    "answer": "will send",
+    "explainUz": "Poyezd kechikishi real ehtimol, shuning uchun if + present simple va asosiy gapda will ishlatiladi."
+  },
+  {
+    "id": "u038-03",
+    "unit": 38,
+    "q": "What would you do if somebody ___ you a job in Australia?",
+    "options": [
+      "offered",
+      "offers",
+      "would offer",
+      "will offer"
+    ],
+    "answer": "offered",
+    "explainUz": "Asosiy gapda would bor — bu xayoliy vaziyat, shuning uchun if qismida past simple keladi."
+  },
+  {
+    "id": "u038-04",
+    "unit": 38,
+    "q": "I'd be very surprised if Anna ___ the exam. She's the best student in the class.",
+    "options": [
+      "will fail",
+      "failed",
+      "fails",
+      "would fail"
+    ],
+    "answer": "failed",
+    "explainUz": "Anna yiqilishi kutilmaydi (xayoliy holat), shuning uchun if + past simple; if qismida would ishlatilmaydi."
+  },
+  {
+    "id": "u038-05",
+    "unit": 38,
+    "q": "Imagine you're stuck on a desert island. What ___ you miss most?",
+    "options": [
+      "did",
+      "do",
+      "would",
+      "will"
+    ],
+    "answer": "would",
+    "explainUz": "Tasavvur qilingan, real boʻlmagan vaziyat haqida soʻralganda would ishlatiladi."
+  },
+  {
+    "id": "u038-06",
+    "unit": 38,
+    "q": "Sarah might come to the party tonight. If she ___, I'll introduce you.",
+    "options": [
+      "came",
+      "would come",
+      "will come",
+      "comes"
+    ],
+    "answer": "comes",
+    "explainUz": "Sarahning kelishi real ehtimol, shuning uchun if + present simple (kelajak maʼnosida ham will emas)."
+  },
+  {
+    "id": "u038-07",
+    "unit": 38,
+    "q": "It's a pity we don't have a car. We ___ visit my grandparents more often if we had one.",
+    "options": [
+      "could",
+      "can",
+      "will",
+      "are able to"
+    ],
+    "answer": "could",
+    "explainUz": "Xayoliy holatda asosiy gapda would oʻrniga could (qila olardik) ishlatish mumkin; can/will real holat uchun."
+  },
+  {
+    "id": "u038-08",
+    "unit": 38,
+    "q": "I'm not lending you my phone. If I ___ it to you, you'd never give it back.",
+    "options": [
+      "will lend",
+      "lent",
+      "lend",
+      "would lend"
+    ],
+    "answer": "lent",
+    "explainUz": "Men bermayman — demak bu xayoliy holat: if + past simple (lent), asosiy gapda would."
+  },
+  {
+    "id": "u038-09",
+    "unit": 38,
+    "q": "If you could choose, ___ you rather live in a big city or in the countryside?",
+    "options": [
+      "do",
+      "did",
+      "would",
+      "will"
+    ],
+    "answer": "would",
+    "explainUz": "If you could … — xayoliy vaziyat; bunday holatda asosiy gapda would (would rather) ishlatiladi."
+  },
+  {
+    "id": "u038-10",
+    "unit": 38,
+    "q": "There's no chance he'll win. But if he ___, it would be the biggest surprise of the year.",
+    "options": [
+      "wins",
+      "would win",
+      "will win",
+      "won"
+    ],
+    "answer": "won",
+    "explainUz": "Gapiruvchi gʻalabani deyarli imkonsiz deb biladi, shuning uchun if + past simple va would."
+  },
+  {
+    "id": "u038-11",
+    "unit": 38,
+    "q": "If you don't hurry up, we ___ the bus.",
+    "options": [
+      "will miss",
+      "would miss",
+      "missed",
+      "miss"
+    ],
+    "answer": "will miss",
+    "explainUz": "Bu real ehtimol (shoshilmasang), shuning uchun if + present simple va asosiy gapda will."
+  },
+  {
+    "id": "u038-12",
+    "unit": 38,
+    "q": "We'd save a lot of money if we ___ to work instead of driving.",
+    "options": [
+      "will cycle",
+      "cycled",
+      "cycle",
+      "would cycle"
+    ],
+    "answer": "cycled",
+    "explainUz": "Asosiy gapda would bor, demak if qismida past simple; if qismiga would qoʻyilmaydi."
+  },
+  {
+    "id": "u039-01",
+    "unit": 39,
+    "q": "I don't know his address. If I ___ it, I would send him an invitation.",
+    "options": [
+      "will know",
+      "knew",
+      "know",
+      "would know"
+    ],
+    "answer": "knew",
+    "explainUz": "Hozir bilmayman — hozirgi real boʻlmagan holat uchun if + past simple ishlatiladi."
+  },
+  {
+    "id": "u039-02",
+    "unit": 39,
+    "q": "I'm too short to reach the top shelf. I wish I ___ taller.",
+    "options": [
+      "would be",
+      "will be",
+      "were",
+      "am"
+    ],
+    "answer": "were",
+    "explainUz": "Hozirgi holatdan afsuslanganda wish + past ishlatiladi; be feʼlida were (yoki was) keladi."
+  },
+  {
+    "id": "u039-03",
+    "unit": 39,
+    "q": "We live in a tiny flat. I wish we ___ a garden.",
+    "options": [
+      "have",
+      "would have",
+      "will have",
+      "had"
+    ],
+    "answer": "had",
+    "explainUz": "Hozir bogʻimiz yoʻq — hozirgi holat haqida istak: wish + past simple."
+  },
+  {
+    "id": "u039-04",
+    "unit": 39,
+    "q": "If I were you, I ___ that job. The salary is terrible.",
+    "options": [
+      "wouldn't take",
+      "won't take",
+      "didn't take",
+      "don't take"
+    ],
+    "answer": "wouldn't take",
+    "explainUz": "If I were you — maslahat beruvchi xayoliy shart; asosiy gapda would/wouldn't ishlatiladi."
+  },
+  {
+    "id": "u039-05",
+    "unit": 39,
+    "q": "If she ___ so much coffee, she wouldn't have trouble sleeping.",
+    "options": [
+      "won't drink",
+      "didn't drink",
+      "doesn't drink",
+      "wouldn't drink"
+    ],
+    "answer": "didn't drink",
+    "explainUz": "U hozir koʻp qahva ichadi; hozirgi real boʻlmagan holat uchun if + past simple (didn't drink)."
+  },
+  {
+    "id": "u039-06",
+    "unit": 39,
+    "q": "I can't play the guitar, but I wish I ___.",
+    "options": [
+      "would",
+      "will",
+      "could",
+      "can"
+    ],
+    "answer": "could",
+    "explainUz": "Hozirgi qobiliyat haqida istak bildirilganda wish + could ishlatiladi."
+  },
+  {
+    "id": "u039-07",
+    "unit": 39,
+    "q": "Many people would be healthier if they ___ more exercise.",
+    "options": [
+      "do",
+      "would do",
+      "will do",
+      "did"
+    ],
+    "answer": "did",
+    "explainUz": "Asosiy gapda would bor, shuning uchun if qismida past simple (did); if qismida would boʻlmaydi."
+  },
+  {
+    "id": "u039-08",
+    "unit": 39,
+    "q": "My brother finds his small town boring. He wishes he ___ in a bigger city.",
+    "options": [
+      "lived",
+      "lives",
+      "would live",
+      "will live"
+    ],
+    "answer": "lived",
+    "explainUz": "Hozirgi holatdan norozilik: wish + past simple; wish dan keyin bu maʼnoda would ishlatilmaydi."
+  },
+  {
+    "id": "u039-09",
+    "unit": 39,
+    "q": "If the weather ___ better, we could have lunch in the garden.",
+    "options": [
+      "will be",
+      "were",
+      "is",
+      "would be"
+    ],
+    "answer": "were",
+    "explainUz": "Hozir havo yomon — xayoliy holat; if + past (were), asosiy gapda could."
+  },
+  {
+    "id": "u039-10",
+    "unit": 39,
+    "q": "If this car ___ less, I'd buy it today.",
+    "options": [
+      "would cost",
+      "will cost",
+      "cost",
+      "costs"
+    ],
+    "answer": "cost",
+    "explainUz": "Asosiy gapda I'd (would) — xayoliy holat, shuning uchun if + past simple (cost ning oʻtgan shakli ham cost)."
+  },
+  {
+    "id": "u039-11",
+    "unit": 39,
+    "q": "I wish I ___ the answer, but I've got no idea.",
+    "options": [
+      "know",
+      "would know",
+      "will know",
+      "knew"
+    ],
+    "answer": "knew",
+    "explainUz": "Hozir bilmaslikdan afsuslanish: wish + past simple (knew)."
+  },
+  {
+    "id": "u039-12",
+    "unit": 39,
+    "q": "What would you do if you ___ lost in a foreign city without a phone?",
+    "options": [
+      "got",
+      "get",
+      "would get",
+      "will get"
+    ],
+    "answer": "got",
+    "explainUz": "Savolda would bor — bu tasavvur qilingan vaziyat, shuning uchun if + past simple (got)."
+  },
+  {
+    "id": "u040-01",
+    "unit": 40,
+    "q": "I didn't know you were in hospital. If I ___, I would have visited you.",
+    "options": [
+      "had known",
+      "knew",
+      "would know",
+      "have known"
+    ],
+    "answer": "had known",
+    "explainUz": "Oʻtmishdagi real boʻlmagan holat uchun if + past perfect (had known), asosiy gapda would have ishlatiladi."
+  },
+  {
+    "id": "u040-02",
+    "unit": 40,
+    "q": "We missed the flight. If we had left home earlier, we ___ it.",
+    "options": [
+      "caught",
+      "would have caught",
+      "would catch",
+      "had caught"
+    ],
+    "answer": "would have caught",
+    "explainUz": "If qismida past perfect — oʻtmish haqida xayol; asosiy gapda would have + V3 keladi."
+  },
+  {
+    "id": "u040-03",
+    "unit": 40,
+    "q": "Everyone says the concert last night was fantastic. I wish I ___ to it.",
+    "options": [
+      "would go",
+      "have gone",
+      "had gone",
+      "went"
+    ],
+    "answer": "had gone",
+    "explainUz": "Oʻtmishdagi voqeadan afsuslanish uchun wish + past perfect (had gone) ishlatiladi."
+  },
+  {
+    "id": "u040-04",
+    "unit": 40,
+    "q": "If he ___ more careful, he wouldn't have broken his leg.",
+    "options": [
+      "was",
+      "would be",
+      "would have been",
+      "had been"
+    ],
+    "answer": "had been",
+    "explainUz": "Oyogʻini sindirgan — oʻtmish; if qismida past perfect (had been), would have esa faqat asosiy gapda."
+  },
+  {
+    "id": "u040-05",
+    "unit": 40,
+    "q": "She was lucky. If the driver hadn't stopped in time, he ___ her.",
+    "options": [
+      "might have hit",
+      "might hit",
+      "had hit",
+      "hits"
+    ],
+    "answer": "might have hit",
+    "explainUz": "Oʻtmishdagi ehtimolni bildirishda asosiy gapda might have + V3 ishlatiladi."
+  },
+  {
+    "id": "u040-06",
+    "unit": 40,
+    "q": "I feel terrible today. I wish I ___ so much at the party.",
+    "options": [
+      "haven't eaten",
+      "hadn't eaten",
+      "didn't eat",
+      "wouldn't eat"
+    ],
+    "answer": "hadn't eaten",
+    "explainUz": "Kecha boʻlgan ishdan afsuslanish: wish + past perfect (hadn't eaten)."
+  },
+  {
+    "id": "u040-07",
+    "unit": 40,
+    "q": "If I ___ your number, I could have called you.",
+    "options": [
+      "would have",
+      "have had",
+      "had had",
+      "had"
+    ],
+    "answer": "had had",
+    "explainUz": "Oʻtmish uchun if + past perfect: have feʼlining past perfect shakli had had boʻladi."
+  },
+  {
+    "id": "u040-08",
+    "unit": 40,
+    "q": "Why didn't you tell me about the problem? I ___ you if you had asked.",
+    "options": [
+      "could help",
+      "can help",
+      "had helped",
+      "could have helped"
+    ],
+    "answer": "could have helped",
+    "explainUz": "Oʻtmishdagi imkoniyat haqida: if + past perfect, asosiy gapda could have + V3."
+  },
+  {
+    "id": "u040-09",
+    "unit": 40,
+    "q": "The taxi was really expensive. If we ___ the bus, we would have saved money.",
+    "options": [
+      "had taken",
+      "took",
+      "would take",
+      "would have taken"
+    ],
+    "answer": "had taken",
+    "explainUz": "Oʻtmishdagi xayoliy shart: if + had + V3; would have faqat asosiy gapda ishlatiladi."
+  },
+  {
+    "id": "u040-10",
+    "unit": 40,
+    "q": "You should have been honest with me. I wish you ___ me the truth from the start.",
+    "options": [
+      "have told",
+      "had told",
+      "told",
+      "would have told"
+    ],
+    "answer": "had told",
+    "explainUz": "Oʻtmishdagi ish haqida afsus: wish + past perfect (had told)."
+  },
+  {
+    "id": "u040-11",
+    "unit": 40,
+    "q": "The match was cancelled because of the rain. If it ___, we would have won.",
+    "options": [
+      "wouldn't rain",
+      "wouldn't have rained",
+      "hadn't rained",
+      "didn't rain"
+    ],
+    "answer": "hadn't rained",
+    "explainUz": "Yomgʻir oʻtmishda yogʻgan; teskari xayol uchun if + past perfect (hadn't rained)."
+  },
+  {
+    "id": "u040-12",
+    "unit": 40,
+    "q": "I'm not sure, but if you'd asked her politely, she ___ said yes.",
+    "options": [
+      "might",
+      "had",
+      "would",
+      "might have"
+    ],
+    "answer": "might have",
+    "explainUz": "Oʻtmishdagi noaniq natija: might have + V3 (might have said)."
+  },
+  {
+    "id": "u041-01",
+    "unit": 41,
+    "q": "Good luck in your exams! I ___ you all the best.",
+    "options": [
+      "want",
+      "wish",
+      "hope"
+    ],
+    "answer": "wish",
+    "explainUz": "Birovga omad, baxt tilaganda wish somebody something (I wish you all the best) ishlatiladi."
+  },
+  {
+    "id": "u041-02",
+    "unit": 41,
+    "q": "I ___ you have a safe journey home.",
+    "options": [
+      "hope",
+      "wish"
+    ],
+    "answer": "hope",
+    "explainUz": "Kelajakda boʻlishi mumkin boʻlgan narsani istaganda hope + present ishlatiladi, wish emas."
+  },
+  {
+    "id": "u041-03",
+    "unit": 41,
+    "q": "It's been raining all week. I wish it ___ raining.",
+    "options": [
+      "will stop",
+      "would stop",
+      "is stopping",
+      "stops"
+    ],
+    "answer": "would stop",
+    "explainUz": "Biror narsa oʻzgarishini (boʻlishini) xohlaganda wish + would ishlatiladi."
+  },
+  {
+    "id": "u041-04",
+    "unit": 41,
+    "q": "I wish people ___ drop litter in the park. It looks awful.",
+    "options": [
+      "don't",
+      "hadn't",
+      "wouldn't",
+      "won't"
+    ],
+    "answer": "wouldn't",
+    "explainUz": "Odamlarning xatti-harakatidan shikoyat qilganda wish + would/wouldn't ishlatiladi."
+  },
+  {
+    "id": "u041-05",
+    "unit": 41,
+    "q": "Taking the bus every day is so tiring. I wish I ___ a car.",
+    "options": [
+      "have",
+      "had",
+      "would have"
+    ],
+    "answer": "had",
+    "explainUz": "Hozirgi holat haqida istak: wish + past simple; bu yerda would ishlatilmaydi."
+  },
+  {
+    "id": "u041-06",
+    "unit": 41,
+    "q": "My new boss is awful. I wish I ___ my old job.",
+    "options": [
+      "hadn't left",
+      "didn't leave",
+      "wouldn't leave",
+      "haven't left"
+    ],
+    "answer": "hadn't left",
+    "explainUz": "Ishni oʻtmishda tashlagan — oʻtmishdan afsuslanish: wish + past perfect."
+  },
+  {
+    "id": "u041-07",
+    "unit": 41,
+    "q": "I'd love to go snorkelling. I wish I ___ swim.",
+    "options": [
+      "can",
+      "could",
+      "would"
+    ],
+    "answer": "could",
+    "explainUz": "Qobiliyat haqida istak: wish + could; I wish I would … deyilmaydi."
+  },
+  {
+    "id": "u041-08",
+    "unit": 41,
+    "q": "I get annoyed too easily. I wish I ___ more patient with children.",
+    "options": [
+      "am",
+      "were",
+      "would be"
+    ],
+    "answer": "were",
+    "explainUz": "Oʻzimiz haqidagi hozirgi holatda wish + past (were); I wish I would … notoʻgʻri."
+  },
+  {
+    "id": "u041-09",
+    "unit": 41,
+    "q": "We flew home yesterday. Two days in Rome wasn't enough. I wish we ___ more time there.",
+    "options": [
+      "would have",
+      "had had",
+      "have had"
+    ],
+    "answer": "had had",
+    "explainUz": "Sayohat tugagan — oʻtmishdagi holatdan afsus: wish + past perfect (had had)."
+  },
+  {
+    "id": "u041-10",
+    "unit": 41,
+    "q": "I wish I ___ so tired all the time. I need more energy.",
+    "options": [
+      "am not",
+      "weren't",
+      "wouldn't be"
+    ],
+    "answer": "weren't",
+    "explainUz": "Hozirgi holatdan norozilik: wish + past (weren't); bu yerda would ishlatilmaydi."
+  },
+  {
+    "id": "u041-11",
+    "unit": 41,
+    "q": "She wishes she ___ Spanish before she moved to Madrid.",
+    "options": [
+      "would learn",
+      "had learned",
+      "learned"
+    ],
+    "answer": "had learned",
+    "explainUz": "Koʻchishdan oldin oʻrganmagan — oʻtmish haqida afsus: wish + past perfect."
+  },
+  {
+    "id": "u041-12",
+    "unit": 41,
+    "q": "I ___ I knew the answer, but I don't.",
+    "options": [
+      "wish",
+      "hope"
+    ],
+    "answer": "wish",
+    "explainUz": "Real boʻlmagan hozirgi holat (bilmayman) uchun wish + past; hope real ehtimol uchun."
+  },
+  {
+    "id": "u042-01",
+    "unit": 42,
+    "q": "This bridge ___ in 1890.",
+    "options": [
+      "is built",
+      "has built",
+      "was built",
+      "built"
+    ],
+    "answer": "was built",
+    "explainUz": "Koʻprikni kimdir qurgan; harakat obyektga qaratilgan va oʻtmishda — past passive: was + V3."
+  },
+  {
+    "id": "u042-02",
+    "unit": 42,
+    "q": "English ___ in many countries around the world.",
+    "options": [
+      "speaks",
+      "is speaking",
+      "spoke",
+      "is spoken"
+    ],
+    "answer": "is spoken",
+    "explainUz": "Umumiy fakt va passiv maʼno: present simple passive — is/are + V3."
+  },
+  {
+    "id": "u042-03",
+    "unit": 42,
+    "q": "The thieves ___ by the police yesterday afternoon.",
+    "options": [
+      "were caught",
+      "caught",
+      "are caught",
+      "have caught"
+    ],
+    "answer": "were caught",
+    "explainUz": "Oʻgʻrilarni politsiya ushlagan (by the police) va yesterday — past passive: were + V3."
+  },
+  {
+    "id": "u042-04",
+    "unit": 42,
+    "q": "How often ___ these rooms cleaned?",
+    "options": [
+      "is",
+      "are",
+      "do",
+      "have"
+    ],
+    "answer": "are",
+    "explainUz": "Present simple passive savolda: are + ega + V3 (rooms koʻplik)."
+  },
+  {
+    "id": "u042-05",
+    "unit": 42,
+    "q": "The film was directed ___ a young Brazilian woman.",
+    "options": [
+      "with",
+      "of",
+      "by",
+      "from"
+    ],
+    "answer": "by",
+    "explainUz": "Passiv gapda harakatni bajaruvchi by bilan koʻrsatiladi."
+  },
+  {
+    "id": "u042-06",
+    "unit": 42,
+    "q": "When ___ the telephone invented?",
+    "options": [
+      "did",
+      "is",
+      "has",
+      "was"
+    ],
+    "answer": "was",
+    "explainUz": "Ixtiro oʻtmishda boʻlgan va passiv: was + ega + V3; did passivda ishlatilmaydi."
+  },
+  {
+    "id": "u042-07",
+    "unit": 42,
+    "q": "Most of the cakes in this shop ___ by hand every morning.",
+    "options": [
+      "are made",
+      "make",
+      "are making",
+      "made"
+    ],
+    "answer": "are made",
+    "explainUz": "Tortlar oʻzi yasamaydi, ularni yasashadi; har kuni takrorlanadi — present passive: are + V3."
+  },
+  {
+    "id": "u042-08",
+    "unit": 42,
+    "q": "I ___ to the party, so I didn't go.",
+    "options": [
+      "haven't invited",
+      "wasn't invited",
+      "didn't invite",
+      "wasn't inviting"
+    ],
+    "answer": "wasn't invited",
+    "explainUz": "Meni taklif qilishmagan — ega harakatni qabul qiluvchi, shuning uchun past passive: wasn't + V3."
+  },
+  {
+    "id": "u042-09",
+    "unit": 42,
+    "q": "Nobody was hurt, but a window ___ by a football.",
+    "options": [
+      "has broke",
+      "breaks",
+      "was broken",
+      "broke"
+    ],
+    "answer": "was broken",
+    "explainUz": "Derazani toʻp sindirgan (by a football) — past passive: was + V3 (broken)."
+  },
+  {
+    "id": "u042-10",
+    "unit": 42,
+    "q": "The letter ___ in Spanish, so I couldn't read it.",
+    "options": [
+      "wrote",
+      "was writing",
+      "has written",
+      "was written"
+    ],
+    "answer": "was written",
+    "explainUz": "Xat oʻzi yozmaydi, uni yozishgan — past passive: was + V3."
+  },
+  {
+    "id": "u042-11",
+    "unit": 42,
+    "q": "Twenty people ___ in the accident, but nobody was killed.",
+    "options": [
+      "were injured",
+      "injured",
+      "was injured",
+      "have injured"
+    ],
+    "answer": "were injured",
+    "explainUz": "Odamlar jarohat olgan (kimdir/nimadir jarohatlagan) — past passive, koʻplikda were + V3."
+  },
+  {
+    "id": "u042-12",
+    "unit": 42,
+    "q": "The accident ___ at about six o'clock yesterday evening.",
+    "options": [
+      "has happened",
+      "happened",
+      "was happened",
+      "is happened"
+    ],
+    "answer": "happened",
+    "explainUz": "Happen — oʻtimsiz feʼl, passivga aylanmaydi; yesterday bilan past simple ishlatiladi."
+  },
+  {
+    "id": "u043-01",
+    "unit": 43,
+    "q": "This report must ___ before Friday.",
+    "options": [
+      "finish",
+      "be finished",
+      "finished",
+      "be finishing"
+    ],
+    "answer": "be finished",
+    "explainUz": "Modal feʼldan keyin passiv: modal + be + V3 (must be finished)."
+  },
+  {
+    "id": "u043-02",
+    "unit": 43,
+    "q": "When I got to the garage, my car ___ washed.",
+    "options": [
+      "is being",
+      "had",
+      "was being",
+      "has been"
+    ],
+    "answer": "was being",
+    "explainUz": "Oʻtmishdagi oʻsha paytda davom etayotgan passiv harakat: was/were being + V3."
+  },
+  {
+    "id": "u043-03",
+    "unit": 43,
+    "q": "My bike has ___ stolen! I left it here an hour ago.",
+    "options": [
+      "being",
+      "be",
+      "was",
+      "been"
+    ],
+    "answer": "been",
+    "explainUz": "Present perfect passive: have/has been + V3."
+  },
+  {
+    "id": "u043-04",
+    "unit": 43,
+    "q": "I don't like ___ told what to do.",
+    "options": [
+      "being",
+      "been",
+      "be",
+      "having"
+    ],
+    "answer": "being",
+    "explainUz": "Like kabi feʼllardan keyin -ing shakli keladi; passivda being + V3."
+  },
+  {
+    "id": "u043-05",
+    "unit": 43,
+    "q": "The new hospital will ___ next year.",
+    "options": [
+      "being opened",
+      "be opened",
+      "opened",
+      "been opened"
+    ],
+    "answer": "be opened",
+    "explainUz": "Will dan keyin passiv: will be + V3."
+  },
+  {
+    "id": "u043-06",
+    "unit": 43,
+    "q": "Have you heard the news? Ben ___ promoted.",
+    "options": [
+      "is being",
+      "had",
+      "has been",
+      "has"
+    ],
+    "answer": "has been",
+    "explainUz": "Yangi natija haqida xabar — present perfect passive: has been + V3."
+  },
+  {
+    "id": "u043-07",
+    "unit": 43,
+    "q": "We can't use the kitchen right now. The floor ___ cleaned.",
+    "options": [
+      "has",
+      "is",
+      "was being",
+      "is being"
+    ],
+    "answer": "is being",
+    "explainUz": "Ayni paytda davom etayotgan passiv harakat: am/is/are being + V3."
+  },
+  {
+    "id": "u043-08",
+    "unit": 43,
+    "q": "This problem should ___ solved weeks ago.",
+    "options": [
+      "have been",
+      "be",
+      "been",
+      "had been"
+    ],
+    "answer": "have been",
+    "explainUz": "Oʻtmishda bajarilishi kerak boʻlgan ish uchun modal + have been + V3."
+  },
+  {
+    "id": "u043-09",
+    "unit": 43,
+    "q": "I remember ___ taken to the zoo when I was a child.",
+    "options": [
+      "to be",
+      "being",
+      "been",
+      "be"
+    ],
+    "answer": "being",
+    "explainUz": "Remember + -ing oʻtmishdagi xotirani bildiradi; passivda being + V3."
+  },
+  {
+    "id": "u043-10",
+    "unit": 43,
+    "q": "This room looks different. ___ it been decorated?",
+    "options": [
+      "Was",
+      "Did",
+      "Has",
+      "Is"
+    ],
+    "answer": "Has",
+    "explainUz": "Been dan oldin have/has keladi: present perfect passive savoli — Has it been + V3?"
+  },
+  {
+    "id": "u043-11",
+    "unit": 43,
+    "q": "I can't find the documents. They might ___ thrown away by mistake.",
+    "options": [
+      "be being",
+      "been",
+      "had",
+      "have been"
+    ],
+    "answer": "have been",
+    "explainUz": "Oʻtmishdagi ehtimol (passiv): might have been + V3."
+  },
+  {
+    "id": "u043-12",
+    "unit": 43,
+    "q": "These shirts need to ___ ironed before the trip.",
+    "options": [
+      "be",
+      "been",
+      "being",
+      "have"
+    ],
+    "answer": "be",
+    "explainUz": "To dan keyin passiv infinitiv: to be + V3."
+  },
+  {
+    "id": "u044-01",
+    "unit": 44,
+    "q": "I ___ a beautiful watch for my birthday.",
+    "options": [
+      "was given",
+      "gave",
+      "was giving",
+      "have given"
+    ],
+    "answer": "was given",
+    "explainUz": "Ikki toʻldiruvchili feʼlda (give) kishi passiv gapning egasi boʻlishi mumkin: I was given …"
+  },
+  {
+    "id": "u044-02",
+    "unit": 44,
+    "q": "Where ___ you born?",
+    "options": [
+      "have",
+      "were",
+      "are",
+      "did"
+    ],
+    "answer": "were",
+    "explainUz": "Born doim passiv va oʻtmishda: was/were born."
+  },
+  {
+    "id": "u044-03",
+    "unit": 44,
+    "q": "Nobody likes ___ laughed at.",
+    "options": [
+      "been",
+      "be",
+      "being",
+      "to"
+    ],
+    "answer": "being",
+    "explainUz": "Like dan keyin -ing; passivda being + V3 (being laughed at)."
+  },
+  {
+    "id": "u044-04",
+    "unit": 44,
+    "q": "Mark ___ hurt while he was playing football.",
+    "options": [
+      "made",
+      "has",
+      "did",
+      "got"
+    ],
+    "answer": "got",
+    "explainUz": "Kutilmagan, rejasiz voqealarda be oʻrniga get + V3 ishlatish mumkin (got hurt)."
+  },
+  {
+    "id": "u044-05",
+    "unit": 44,
+    "q": "We ___ the wrong information by the receptionist.",
+    "options": [
+      "were told",
+      "told",
+      "have told",
+      "are telling"
+    ],
+    "answer": "were told",
+    "explainUz": "Bizga aytishgan (by the receptionist) — kishi ega boʻlgan passiv: were told."
+  },
+  {
+    "id": "u044-06",
+    "unit": 44,
+    "q": "My grandfather ___ in 1948.",
+    "options": [
+      "has born",
+      "was born",
+      "born",
+      "is born"
+    ],
+    "answer": "was born",
+    "explainUz": "Tugʻilish uchun doim was/were born ishlatiladi."
+  },
+  {
+    "id": "u044-07",
+    "unit": 44,
+    "q": "Each of the children was ___ a free ticket.",
+    "options": [
+      "offer",
+      "offers",
+      "offered",
+      "offering"
+    ],
+    "answer": "offered",
+    "explainUz": "Was dan keyin passiv uchun V3 kerak: was offered (ikki toʻldiruvchili feʼl)."
+  },
+  {
+    "id": "u044-08",
+    "unit": 44,
+    "q": "How many babies ___ born in this hospital every year?",
+    "options": [
+      "do",
+      "have",
+      "get",
+      "are"
+    ],
+    "answer": "are",
+    "explainUz": "Born passiv shakl; umumiy fakt uchun hozirgi zamon: are born."
+  },
+  {
+    "id": "u044-09",
+    "unit": 44,
+    "q": "I ___ the old family photos by my aunt.",
+    "options": [
+      "was shown",
+      "showed",
+      "have shown",
+      "was showing"
+    ],
+    "answer": "was shown",
+    "explainUz": "Show ikki toʻldiruvchili feʼl; menga koʻrsatishgan — I was shown …"
+  },
+  {
+    "id": "u044-10",
+    "unit": 44,
+    "q": "Be careful, or you'll ___ lost in this part of the city.",
+    "options": [
+      "make",
+      "get",
+      "got",
+      "have"
+    ],
+    "answer": "get",
+    "explainUz": "Get + V3 passivga oʻxshash maʼno beradi (get lost); will dan keyin oddiy shakl get keladi."
+  },
+  {
+    "id": "u044-11",
+    "unit": 44,
+    "q": "Hundreds of people ___ killed in the earthquake.",
+    "options": [
+      "did",
+      "had",
+      "were",
+      "was"
+    ],
+    "answer": "were",
+    "explainUz": "Koʻplikdagi ega uchun past passive: were + V3."
+  },
+  {
+    "id": "u044-12",
+    "unit": 44,
+    "q": "Have you ___ told about the change of plan?",
+    "options": [
+      "being",
+      "be",
+      "got",
+      "been"
+    ],
+    "answer": "been",
+    "explainUz": "Present perfect passive: have + been + V3."
+  },
+  {
+    "id": "u045-01",
+    "unit": 45,
+    "q": "It ___ that the old castle is haunted.",
+    "options": [
+      "is saying",
+      "has said",
+      "said",
+      "is said"
+    ],
+    "answer": "is said",
+    "explainUz": "Odamlar aytadi degan maʼnoda It is said that … tuzilmasi ishlatiladi."
+  },
+  {
+    "id": "u045-02",
+    "unit": 45,
+    "q": "The castle is said ___ over 800 years old.",
+    "options": [
+      "to be",
+      "being",
+      "that it is",
+      "be"
+    ],
+    "answer": "to be",
+    "explainUz": "Ega + is said + to-infinitiv: is said to be."
+  },
+  {
+    "id": "u045-03",
+    "unit": 45,
+    "q": "The president is reported ___ the country yesterday.",
+    "options": [
+      "left",
+      "to have left",
+      "to leave",
+      "leaving"
+    ],
+    "answer": "to have left",
+    "explainUz": "Harakat oʻtmishda (yesterday) boʻlgani uchun is reported + to have + V3."
+  },
+  {
+    "id": "u045-04",
+    "unit": 45,
+    "q": "You're ___ to wear a helmet when you ride a motorbike here.",
+    "options": [
+      "supposed",
+      "suppose",
+      "supposing"
+    ],
+    "answer": "supposed",
+    "explainUz": "Be supposed to — qoida yoki majburiyatni bildiradi (kerak)."
+  },
+  {
+    "id": "u045-05",
+    "unit": 45,
+    "q": "Let's try the new restaurant. It's supposed ___ very good.",
+    "options": [
+      "being",
+      "be",
+      "that it is",
+      "to be"
+    ],
+    "answer": "to be",
+    "explainUz": "Be supposed to — 'aytishlaricha' maʼnosida, undan keyin to-infinitiv keladi."
+  },
+  {
+    "id": "u045-06",
+    "unit": 45,
+    "q": "Shh! You ___ supposed to talk in the library.",
+    "options": [
+      "aren't",
+      "don't",
+      "haven't",
+      "isn't"
+    ],
+    "answer": "aren't",
+    "explainUz": "Taqiqni bildirish uchun be not supposed to ishlatiladi; you bilan aren't."
+  },
+  {
+    "id": "u045-07",
+    "unit": 45,
+    "q": "It is believed ___ the two men escaped through a window.",
+    "options": [
+      "which",
+      "that",
+      "to",
+      "what"
+    ],
+    "answer": "that",
+    "explainUz": "It is believed dan keyin that + toʻliq gap keladi."
+  },
+  {
+    "id": "u045-08",
+    "unit": 45,
+    "q": "The two men are believed ___ through a window last night.",
+    "options": [
+      "escaping",
+      "that escaped",
+      "to have escaped",
+      "to escape"
+    ],
+    "answer": "to have escaped",
+    "explainUz": "Ega + are believed + to have + V3, chunki qochish oʻtmishda boʻlgan."
+  },
+  {
+    "id": "u045-09",
+    "unit": 45,
+    "q": "The company is thought ___ losing a lot of money at the moment.",
+    "options": [
+      "to have",
+      "being",
+      "that is",
+      "to be"
+    ],
+    "answer": "to be",
+    "explainUz": "Hozir davom etayotgan harakat uchun is thought to be + -ing."
+  },
+  {
+    "id": "u045-10",
+    "unit": 45,
+    "q": "I ___ to phone my mother last night, but I forgot.",
+    "options": [
+      "was supposed",
+      "supposed",
+      "am supposed",
+      "was supposing"
+    ],
+    "answer": "was supposed",
+    "explainUz": "Oʻtmishdagi bajarilmagan reja/majburiyat: was supposed to."
+  },
+  {
+    "id": "u045-11",
+    "unit": 45,
+    "q": "It ___ that the price of petrol will go up next month.",
+    "options": [
+      "expected",
+      "is expected",
+      "expects",
+      "is expecting"
+    ],
+    "answer": "is expected",
+    "explainUz": "Kutilmoqda degan maʼnoda It is expected that … tuzilmasi ishlatiladi."
+  },
+  {
+    "id": "u045-12",
+    "unit": 45,
+    "q": "The train was ___ to arrive at nine, but it still isn't here.",
+    "options": [
+      "known",
+      "believed",
+      "supposed",
+      "said"
+    ],
+    "answer": "supposed",
+    "explainUz": "Be supposed to rejalashtirilgan, lekin amalga oshmagan narsani bildiradi."
+  },
+  {
+    "id": "u046-01",
+    "unit": 46,
+    "q": "I'm ___ my hair cut tomorrow.",
+    "options": [
+      "making",
+      "cutting",
+      "having",
+      "doing"
+    ],
+    "answer": "having",
+    "explainUz": "Ishni boshqa odamga qildirganda have something done ishlatiladi (I'm having my hair cut)."
+  },
+  {
+    "id": "u046-02",
+    "unit": 46,
+    "q": "We had the kitchen ___ last year.",
+    "options": [
+      "paint",
+      "to paint",
+      "painting",
+      "painted"
+    ],
+    "answer": "painted",
+    "explainUz": "Have + obyekt + V3: oshxonani boshqalarga boʻyatdik."
+  },
+  {
+    "id": "u046-03",
+    "unit": 46,
+    "q": "Where did you ___ your car repaired?",
+    "options": [
+      "have",
+      "do",
+      "make",
+      "did"
+    ],
+    "answer": "have",
+    "explainUz": "Birovga qildirish: have + obyekt + V3; did dan keyin oddiy shakl have keladi."
+  },
+  {
+    "id": "u046-04",
+    "unit": 46,
+    "q": "She ___ her passport stolen while she was on holiday.",
+    "options": [
+      "was",
+      "had",
+      "made",
+      "did"
+    ],
+    "answer": "had",
+    "explainUz": "Have something done kishi bilan yoqimsiz voqea sodir boʻlganini ham bildiradi (had her passport stolen)."
+  },
+  {
+    "id": "u046-05",
+    "unit": 46,
+    "q": "You keep getting headaches. You should ___ your eyes tested.",
+    "options": [
+      "do",
+      "take",
+      "get",
+      "make"
+    ],
+    "answer": "get",
+    "explainUz": "Have something done oʻrniga get something done ham ishlatiladi."
+  },
+  {
+    "id": "u046-06",
+    "unit": 46,
+    "q": "Did you paint the house yourself? — No, we ___.",
+    "options": [
+      "painted it",
+      "had painted it",
+      "have it painted",
+      "had it painted"
+    ],
+    "answer": "had it painted",
+    "explainUz": "Oʻzimiz emas, boshqalarga qildirdik: had + it + V3."
+  },
+  {
+    "id": "u046-07",
+    "unit": 46,
+    "q": "How often do you have your teeth ___?",
+    "options": [
+      "checked",
+      "check",
+      "to check",
+      "checking"
+    ],
+    "answer": "checked",
+    "explainUz": "Have + obyekt + V3 (checked): tishlarni shifokorga tekshirtirish."
+  },
+  {
+    "id": "u046-08",
+    "unit": 46,
+    "q": "I can't send emails at the moment. I'm having my laptop ___.",
+    "options": [
+      "to repair",
+      "repaired",
+      "repair",
+      "repairing"
+    ],
+    "answer": "repaired",
+    "explainUz": "Have + obyekt + V3: noutbukni ustaga tuzattiryapman."
+  },
+  {
+    "id": "u046-09",
+    "unit": 46,
+    "q": "The watch works again because I've just ___.",
+    "options": [
+      "fixed had my watch",
+      "had fixed my watch",
+      "had my watch fixed",
+      "my watch had fixed"
+    ],
+    "answer": "had my watch fixed",
+    "explainUz": "Soʻz tartibi: have + obyekt + V3 (had my watch fixed)."
+  },
+  {
+    "id": "u046-10",
+    "unit": 46,
+    "q": "The windows are filthy. It's time to ___ them cleaned.",
+    "options": [
+      "make",
+      "do",
+      "let",
+      "get"
+    ],
+    "answer": "get",
+    "explainUz": "Get + obyekt + V3 = have something done (boshqalarga qildirish)."
+  },
+  {
+    "id": "u046-11",
+    "unit": 46,
+    "q": "Our neighbours are ___ a swimming pool built in their garden.",
+    "options": [
+      "having",
+      "doing",
+      "making",
+      "building"
+    ],
+    "answer": "having",
+    "explainUz": "Basseynni ustalar quradi, qoʻshnilar buyurtma qiladi: be having + obyekt + V3."
+  },
+  {
+    "id": "u046-12",
+    "unit": 46,
+    "q": "Did you ___ that dress made specially for the wedding?",
+    "options": [
+      "do",
+      "make",
+      "have"
+    ],
+    "answer": "have",
+    "explainUz": "Koʻylakni tikuvchiga tikdirish: have + obyekt + V3 (have it made)."
+  },
+  {
+    "id": "u047-01",
+    "unit": 47,
+    "q": "When I saw Lisa last week, she said she ___ tired, but she looks fine now.",
+    "options": [
+      "will be",
+      "was",
+      "is",
+      "has been"
+    ],
+    "answer": "was",
+    "explainUz": "Hozir holat oʻzgargan, shuning uchun said dan keyin zamon orqaga suriladi: am → was."
+  },
+  {
+    "id": "u047-02",
+    "unit": 47,
+    "q": "Tom said he ___ buy a new car, but then he changed his mind.",
+    "options": [
+      "can",
+      "does",
+      "would",
+      "will"
+    ],
+    "answer": "would",
+    "explainUz": "Reja amalga oshmadi; oʻzlashtirma gapda will → would boʻladi."
+  },
+  {
+    "id": "u047-03",
+    "unit": 47,
+    "q": "Mark said he ___ the film before, so he didn't want to see it again.",
+    "options": [
+      "has seen",
+      "saw",
+      "sees",
+      "had seen"
+    ],
+    "answer": "had seen",
+    "explainUz": "Oʻzlashtirma gapda present perfect (have seen) → past perfect (had seen) boʻladi."
+  },
+  {
+    "id": "u047-04",
+    "unit": 47,
+    "q": "Anna didn't come to the party last Saturday. She said she ___ come because she was working.",
+    "options": [
+      "couldn't",
+      "can't",
+      "won't",
+      "doesn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "Oʻtmishdagi voqea haqida: can't → couldn't."
+  },
+  {
+    "id": "u047-05",
+    "unit": 47,
+    "q": "Paul has just phoned. He says he ___ at the station and needs a lift.",
+    "options": [
+      "would be",
+      "is",
+      "was",
+      "had been"
+    ],
+    "answer": "is",
+    "explainUz": "Kiritish feʼli hozirgi zamonda (says) boʻlsa, zamon oʻzgarmaydi."
+  },
+  {
+    "id": "u047-06",
+    "unit": 47,
+    "q": "Oh, you're here! Jane told me you ___ in Paris.",
+    "options": [
+      "will be",
+      "have",
+      "were",
+      "are"
+    ],
+    "answer": "were",
+    "explainUz": "Aytilgan gap haqiqatga toʻgʻri kelmasa (u shu yerda), albatta oʻtgan zamon ishlatiladi."
+  },
+  {
+    "id": "u047-07",
+    "unit": 47,
+    "q": "Kate said she ___ working at the bank for ten years before she retired.",
+    "options": [
+      "has been",
+      "is",
+      "was being",
+      "had been"
+    ],
+    "answer": "had been",
+    "explainUz": "Nafaqadan oldingi davr — oʻtmishdan oldingi davom: past perfect continuous (had been working)."
+  },
+  {
+    "id": "u047-08",
+    "unit": 47,
+    "q": "He promised he ___ me back the next day.",
+    "options": [
+      "would pay",
+      "will pay",
+      "pays",
+      "paid"
+    ],
+    "answer": "would pay",
+    "explainUz": "Oʻtmishda va'da qilingan kelajak: will → would."
+  },
+  {
+    "id": "u047-09",
+    "unit": 47,
+    "q": "The doctor said I ___ stay in bed for a few days.",
+    "options": [
+      "will",
+      "should",
+      "shall",
+      "am"
+    ],
+    "answer": "should",
+    "explainUz": "Shifokor maslahati oʻzlashtirma gapda should bilan beriladi."
+  },
+  {
+    "id": "u047-10",
+    "unit": 47,
+    "q": "I told her yesterday that I ___ her the following week.",
+    "options": [
+      "call",
+      "am calling",
+      "would call",
+      "will call"
+    ],
+    "answer": "would call",
+    "explainUz": "Kecha aytilgan va the following week — oʻtmishdan qaraganda kelajak: would call."
+  },
+  {
+    "id": "u047-11",
+    "unit": 47,
+    "q": "Sam said he ___ the keys, so we couldn't get in.",
+    "options": [
+      "has lost",
+      "loses",
+      "will lose",
+      "had lost"
+    ],
+    "answer": "had lost",
+    "explainUz": "Kalitni aytishdan oldin yoʻqotgan: has lost → had lost."
+  },
+  {
+    "id": "u047-12",
+    "unit": 47,
+    "q": "When I phoned Lee last night, he said he ___ watching a match on TV.",
+    "options": [
+      "was",
+      "is",
+      "has",
+      "had"
+    ],
+    "answer": "was",
+    "explainUz": "Kecha aytilgan: am watching → was watching (past continuous)."
+  },
+  {
+    "id": "u048-01",
+    "unit": 48,
+    "q": "She ___ me that she was leaving the company.",
+    "options": [
+      "told",
+      "said",
+      "spoke",
+      "talked"
+    ],
+    "answer": "told",
+    "explainUz": "Kimga aytilgani koʻrsatilsa (me), tell ishlatiladi: tell somebody."
+  },
+  {
+    "id": "u048-02",
+    "unit": 48,
+    "q": "He ___ that he would be a bit late.",
+    "options": [
+      "spoke",
+      "said",
+      "told",
+      "talked"
+    ],
+    "answer": "said",
+    "explainUz": "Kishi koʻrsatilmasa, say ishlatiladi: say that …"
+  },
+  {
+    "id": "u048-03",
+    "unit": 48,
+    "q": "What did the teacher ___ to you after the lesson?",
+    "options": [
+      "say",
+      "tell",
+      "speak"
+    ],
+    "answer": "say",
+    "explainUz": "Say something to somebody — kishidan oldin to keladi; tell dan keyin to boʻlmaydi."
+  },
+  {
+    "id": "u048-04",
+    "unit": 48,
+    "q": "My mum told me ___ my room before dinner.",
+    "options": [
+      "tidy",
+      "tidying",
+      "that tidy",
+      "to tidy"
+    ],
+    "answer": "to tidy",
+    "explainUz": "Buyruqni oʻzlashtirishda tell somebody to do something ishlatiladi."
+  },
+  {
+    "id": "u048-05",
+    "unit": 48,
+    "q": "The doctor told him ___ smoke.",
+    "options": [
+      "not to",
+      "don't",
+      "didn't",
+      "no"
+    ],
+    "answer": "not to",
+    "explainUz": "Inkor buyruq: tell somebody not to do something."
+  },
+  {
+    "id": "u048-06",
+    "unit": 48,
+    "q": "I asked the waiter ___ us the menu.",
+    "options": [
+      "brought",
+      "to bring",
+      "bring",
+      "bringing"
+    ],
+    "answer": "to bring",
+    "explainUz": "Iltimosni oʻzlashtirish: ask somebody to do something."
+  },
+  {
+    "id": "u048-07",
+    "unit": 48,
+    "q": "Can you ___ me the way to the station?",
+    "options": [
+      "explain",
+      "speak",
+      "tell",
+      "say"
+    ],
+    "answer": "tell",
+    "explainUz": "Tell somebody the way — kishi va narsa bilan tell ishlatiladi; explain me deyilmaydi."
+  },
+  {
+    "id": "u048-08",
+    "unit": 48,
+    "q": "Jack ___ goodbye and left the room.",
+    "options": [
+      "told",
+      "spoke",
+      "talked",
+      "said"
+    ],
+    "answer": "said",
+    "explainUz": "Goodbye, hello, thank you kabi iboralar bilan say ishlatiladi."
+  },
+  {
+    "id": "u048-09",
+    "unit": 48,
+    "q": "The customer was angry and asked ___ the manager.",
+    "options": [
+      "to see",
+      "seeing",
+      "see",
+      "that she see"
+    ],
+    "answer": "to see",
+    "explainUz": "Ask to do something — 'qilishni soʻramoq' maʼnosida to-infinitiv keladi."
+  },
+  {
+    "id": "u048-10",
+    "unit": 48,
+    "q": "Please don't ___ anybody what I told you.",
+    "options": [
+      "talk",
+      "tell",
+      "say",
+      "speak"
+    ],
+    "answer": "tell",
+    "explainUz": "Tell somebody something — kishi toʻgʻridan-toʻgʻri keladi; say anybody deyilmaydi."
+  },
+  {
+    "id": "u048-11",
+    "unit": 48,
+    "q": "The guide ___ us not to touch anything in the museum.",
+    "options": [
+      "told",
+      "said",
+      "spoke"
+    ],
+    "answer": "told",
+    "explainUz": "Tell + kishi + not to do: buyruq yoki ogohlantirish."
+  },
+  {
+    "id": "u048-12",
+    "unit": 48,
+    "q": "Nobody ___ anything to me about the meeting.",
+    "options": [
+      "said",
+      "told",
+      "talked"
+    ],
+    "answer": "said",
+    "explainUz": "Say something to somebody; tell dan keyin to boʻlmaydi (told me anything)."
+  },
+  {
+    "id": "u049-01",
+    "unit": 49,
+    "q": "What time ___ the film start?",
+    "options": [
+      "is",
+      "do",
+      "has",
+      "does"
+    ],
+    "answer": "does",
+    "explainUz": "Present simple savolda does + ega + feʼl ishlatiladi (the film — birlik)."
+  },
+  {
+    "id": "u049-02",
+    "unit": 49,
+    "q": "Who ___ you this beautiful scarf?",
+    "options": [
+      "gave",
+      "did give",
+      "did gave",
+      "give"
+    ],
+    "answer": "gave",
+    "explainUz": "Who ega boʻlib kelsa (kim berdi?), do/did ishlatilmaydi: Who gave …?"
+  },
+  {
+    "id": "u049-03",
+    "unit": 49,
+    "q": "Who ___ you invite to your birthday party last year?",
+    "options": [
+      "were",
+      "did",
+      "have",
+      "was"
+    ],
+    "answer": "did",
+    "explainUz": "Who toʻldiruvchi (kimni?) boʻlsa, oddiy savol tartibi: did + ega + feʼl."
+  },
+  {
+    "id": "u049-04",
+    "unit": 49,
+    "q": "What ___ to your car? It's got a big scratch.",
+    "options": [
+      "was happened",
+      "has happen",
+      "happened",
+      "did happen"
+    ],
+    "answer": "happened",
+    "explainUz": "What ega boʻlganda did ishlatilmaydi; happen passivga aylanmaydi."
+  },
+  {
+    "id": "u049-05",
+    "unit": 49,
+    "q": "Where ___ your parents live?",
+    "options": [
+      "does",
+      "are",
+      "is",
+      "do"
+    ],
+    "answer": "do",
+    "explainUz": "Ega koʻplikda (parents), present simple savolda do ishlatiladi."
+  },
+  {
+    "id": "u049-06",
+    "unit": 49,
+    "q": "Who are you talking ___?",
+    "options": [
+      "to",
+      "at",
+      "of",
+      "for"
+    ],
+    "answer": "to",
+    "explainUz": "Savollarda predlog odatda gap oxirida qoladi: talk to somebody → Who are you talking to?"
+  },
+  {
+    "id": "u049-07",
+    "unit": 49,
+    "q": "What is this machine used ___?",
+    "options": [
+      "with",
+      "for",
+      "to",
+      "by"
+    ],
+    "answer": "for",
+    "explainUz": "Used for something — nima uchun ishlatiladi; predlog oxirida qoladi."
+  },
+  {
+    "id": "u049-08",
+    "unit": 49,
+    "q": "I rang the doorbell three times! ___ you hear it?",
+    "options": [
+      "Weren't",
+      "Haven't",
+      "Didn't",
+      "Don't"
+    ],
+    "answer": "Didn't",
+    "explainUz": "Hayronlikni bildiruvchi inkor savol; oʻtmish voqea uchun Didn't you …?"
+  },
+  {
+    "id": "u049-09",
+    "unit": 49,
+    "q": "Which bus ___ to the city centre?",
+    "options": [
+      "does go",
+      "go",
+      "is go",
+      "goes"
+    ],
+    "answer": "goes",
+    "explainUz": "Which bus ega boʻlganda yordamchi feʼl ishlatilmaydi: Which bus goes …?"
+  },
+  {
+    "id": "u049-10",
+    "unit": 49,
+    "q": "How long ___ you been waiting?",
+    "options": [
+      "have",
+      "are",
+      "did",
+      "do"
+    ],
+    "answer": "have",
+    "explainUz": "Been dan oldin have keladi: present perfect continuous savoli."
+  },
+  {
+    "id": "u049-11",
+    "unit": 49,
+    "q": "___ it a lovely morning? Let's go for a walk.",
+    "options": [
+      "Don't",
+      "Isn't",
+      "Doesn't",
+      "Hasn't"
+    ],
+    "answer": "Isn't",
+    "explainUz": "Tasdiq kutilgan inkor savol (Isn't it …?) — 'Qanday ajoyib!' maʼnosida; be feʼli bilan isn't."
+  },
+  {
+    "id": "u049-12",
+    "unit": 49,
+    "q": "What ___ your new flat like?",
+    "options": [
+      "has",
+      "do",
+      "is",
+      "does"
+    ],
+    "answer": "is",
+    "explainUz": "What is something like? — biror narsaning qandayligini soʻrash; be feʼli ishlatiladi."
+  },
+  {
+    "id": "u050-01",
+    "unit": 50,
+    "q": "Do you know where ___?",
+    "options": [
+      "lives Anna",
+      "Anna does live",
+      "Anna lives",
+      "does Anna live"
+    ],
+    "answer": "Anna lives",
+    "explainUz": "Bilvosita savolda (Do you know …) oddiy darak tartib boʻladi va does ishlatilmaydi."
+  },
+  {
+    "id": "u050-02",
+    "unit": 50,
+    "q": "Could you tell me what time ___?",
+    "options": [
+      "does the bank open",
+      "opens the bank",
+      "the bank does open",
+      "the bank opens"
+    ],
+    "answer": "the bank opens",
+    "explainUz": "Could you tell me … dan keyin ega + feʼl tartibi keladi, does tushib qoladi."
+  },
+  {
+    "id": "u050-03",
+    "unit": 50,
+    "q": "I wonder why ___ so upset yesterday.",
+    "options": [
+      "Ben was",
+      "was Ben",
+      "did Ben be",
+      "Ben did be"
+    ],
+    "answer": "Ben was",
+    "explainUz": "I wonder … dan keyin savol tartibi emas, darak tartibi: Ben was."
+  },
+  {
+    "id": "u050-04",
+    "unit": 50,
+    "q": "Do you know ___ there's a pharmacy near here?",
+    "options": [
+      "does",
+      "if",
+      "that",
+      "what"
+    ],
+    "answer": "if",
+    "explainUz": "Ha/yoʻq savolini bilvosita berishda if yoki whether ishlatiladi."
+  },
+  {
+    "id": "u050-05",
+    "unit": 50,
+    "q": "She asked me ___ I was enjoying my new job.",
+    "options": [
+      "what",
+      "does",
+      "whether",
+      "that"
+    ],
+    "answer": "whether",
+    "explainUz": "Ha/yoʻq savolini oʻzlashtirishda whether/if ishlatiladi."
+  },
+  {
+    "id": "u050-06",
+    "unit": 50,
+    "q": "The police officer asked me where ___.",
+    "options": [
+      "was I going",
+      "did I go",
+      "I did go",
+      "I was going"
+    ],
+    "answer": "I was going",
+    "explainUz": "Oʻzlashtirma savolda darak tartib va zamon orqaga suriladi: where I was going."
+  },
+  {
+    "id": "u050-07",
+    "unit": 50,
+    "q": "Have you any idea how much ___?",
+    "options": [
+      "this camera costs",
+      "does this camera cost",
+      "costs this camera",
+      "this camera does cost"
+    ],
+    "answer": "this camera costs",
+    "explainUz": "Have you any idea … dan keyin darak tartib: ega + feʼl (costs)."
+  },
+  {
+    "id": "u050-08",
+    "unit": 50,
+    "q": "Can you remember where ___ the car?",
+    "options": [
+      "we did park",
+      "we parked",
+      "did we park",
+      "parked we"
+    ],
+    "answer": "we parked",
+    "explainUz": "Bilvosita savolda did ishlatilmaydi: where we parked."
+  },
+  {
+    "id": "u050-09",
+    "unit": 50,
+    "q": "He asked me how long ___ in London.",
+    "options": [
+      "did I live",
+      "I did live",
+      "I had lived",
+      "had I lived"
+    ],
+    "answer": "I had lived",
+    "explainUz": "Oʻzlashtirma savolda ega feʼldan oldin keladi va zamon orqaga suriladi (had lived)."
+  },
+  {
+    "id": "u050-10",
+    "unit": 50,
+    "q": "I don't know ___ the meeting will finish.",
+    "options": [
+      "which",
+      "does",
+      "did",
+      "what time"
+    ],
+    "answer": "what time",
+    "explainUz": "Bilvosita savol savol soʻzi bilan boshlanadi (what time), keyin darak tartib."
+  },
+  {
+    "id": "u050-11",
+    "unit": 50,
+    "q": "Do you know if ___ this weekend?",
+    "options": [
+      "the shops are open",
+      "are the shops open",
+      "the shops open are",
+      "open are the shops"
+    ],
+    "answer": "the shops are open",
+    "explainUz": "If dan keyin darak tartib: ega + feʼl (the shops are)."
+  },
+  {
+    "id": "u050-12",
+    "unit": 50,
+    "q": "Just tell me what ___ to do.",
+    "options": [
+      "you do want",
+      "you want",
+      "do you want",
+      "want you"
+    ],
+    "answer": "you want",
+    "explainUz": "Tell me what … — bilvosita savol, shuning uchun do ishlatilmaydi: what you want."
+  },
+  {
+    "id": "u051-01",
+    "unit": 51,
+    "q": "Are you coming to the meeting tonight? — I hope ___.",
+    "options": [
+      "that",
+      "so",
+      "it",
+      "yes"
+    ],
+    "answer": "so",
+    "explainUz": "Ijobiy javob uchun I hope so ishlatiladi (so oldingi gap oʻrnida keladi)."
+  },
+  {
+    "id": "u051-02",
+    "unit": 51,
+    "q": "Is it going to rain tomorrow? — I hope ___.",
+    "options": [
+      "don't",
+      "so not",
+      "not",
+      "no"
+    ],
+    "answer": "not",
+    "explainUz": "Inkor javobda I hope not deyiladi (I don't hope so emas)."
+  },
+  {
+    "id": "u051-03",
+    "unit": 51,
+    "q": "I don't like horror films. — Neither ___ I.",
+    "options": [
+      "am",
+      "don't",
+      "like",
+      "do"
+    ],
+    "answer": "do",
+    "explainUz": "Neither + yordamchi feʼl + ega; like feʼli present simple da, shuning uchun do."
+  },
+  {
+    "id": "u051-04",
+    "unit": 51,
+    "q": "I'm really hungry. — So ___ I.",
+    "options": [
+      "am",
+      "do",
+      "have",
+      "is"
+    ],
+    "answer": "am",
+    "explainUz": "So + yordamchi feʼl + ega: I'm hungry → So am I."
+  },
+  {
+    "id": "u051-05",
+    "unit": 51,
+    "q": "Sam has finished his homework. — So ___ Lucy.",
+    "options": [
+      "did",
+      "has",
+      "does",
+      "is"
+    ],
+    "answer": "has",
+    "explainUz": "Oldingi gapdagi yordamchi feʼl takrorlanadi: has finished → So has Lucy."
+  },
+  {
+    "id": "u051-06",
+    "unit": 51,
+    "q": "I can't swim very well. — ___ can I.",
+    "options": [
+      "Either",
+      "Also",
+      "Neither",
+      "So"
+    ],
+    "answer": "Neither",
+    "explainUz": "Inkor gapga 'men ham' deb qoʻshilganda Neither can I ishlatiladi."
+  },
+  {
+    "id": "u051-07",
+    "unit": 51,
+    "q": "Will the shop be open on Sunday? — I don't think ___.",
+    "options": [
+      "it",
+      "that",
+      "not",
+      "so"
+    ],
+    "answer": "so",
+    "explainUz": "I don't think so — 'yoʻq deb oʻylayman' degan tabiiy inkor javob."
+  },
+  {
+    "id": "u051-08",
+    "unit": 51,
+    "q": "You didn't lock the door! — Yes, I ___. Look, here's the key.",
+    "options": [
+      "did",
+      "do",
+      "didn't",
+      "locked"
+    ],
+    "answer": "did",
+    "explainUz": "Eʼtiroz bildirganda yordamchi feʼl takrorlanadi: Yes, I did."
+  },
+  {
+    "id": "u051-09",
+    "unit": 51,
+    "q": "I've never been to Japan. — Really? I ___. I went there last year.",
+    "options": [
+      "did",
+      "have",
+      "am",
+      "do"
+    ],
+    "answer": "have",
+    "explainUz": "Oldingi gapdagi yordamchi feʼl (have been) javobda takrorlanadi: I have."
+  },
+  {
+    "id": "u051-10",
+    "unit": 51,
+    "q": "Is there any milk left? — I'm afraid ___.",
+    "options": [
+      "don't",
+      "so",
+      "not",
+      "no"
+    ],
+    "answer": "not",
+    "explainUz": "Afsus bilan inkor javob: I'm afraid not."
+  },
+  {
+    "id": "u051-11",
+    "unit": 51,
+    "q": "I didn't enjoy the party. — Nor ___ I.",
+    "options": [
+      "do",
+      "was",
+      "didn't",
+      "did"
+    ],
+    "answer": "did",
+    "explainUz": "Nor/Neither + yordamchi feʼl + ega; past simple uchun did (inkor shaklsiz)."
+  },
+  {
+    "id": "u051-12",
+    "unit": 51,
+    "q": "Mike says he doesn't eat meat, but he ___. I've seen him eat chicken.",
+    "options": [
+      "does",
+      "do",
+      "is",
+      "has"
+    ],
+    "answer": "does",
+    "explainUz": "Feʼlni takrorlamaslik uchun yordamchi feʼl ishlatiladi: he does (= he eats meat)."
+  },
+  {
+    "id": "u052-01",
+    "unit": 52,
+    "q": "You're a student, ___?",
+    "options": [
+      "aren't you",
+      "are you",
+      "don't you",
+      "isn't it"
+    ],
+    "answer": "aren't you",
+    "explainUz": "Tasdiq gapdan keyin inkor teg keladi va oʻsha yordamchi feʼl takrorlanadi: are → aren't you."
+  },
+  {
+    "id": "u052-02",
+    "unit": 52,
+    "q": "Your sister lives in Rome, ___?",
+    "options": [
+      "didn't she",
+      "doesn't she",
+      "isn't she",
+      "does she"
+    ],
+    "answer": "doesn't she",
+    "explainUz": "Present simple tasdiq gap (lives) → doesn't she."
+  },
+  {
+    "id": "u052-03",
+    "unit": 52,
+    "q": "You haven't seen my glasses, ___?",
+    "options": [
+      "did you",
+      "do you",
+      "have you",
+      "haven't you"
+    ],
+    "answer": "have you",
+    "explainUz": "Inkor gapdan keyin tasdiq teg: haven't → have you."
+  },
+  {
+    "id": "u052-04",
+    "unit": 52,
+    "q": "It was a great match, ___?",
+    "options": [
+      "isn't it",
+      "didn't it",
+      "was it",
+      "wasn't it"
+    ],
+    "answer": "wasn't it",
+    "explainUz": "Tasdiq gap, feʼl was → teg wasn't it."
+  },
+  {
+    "id": "u052-05",
+    "unit": 52,
+    "q": "Let's have a coffee, ___?",
+    "options": [
+      "shall we",
+      "will we",
+      "don't we",
+      "let we"
+    ],
+    "answer": "shall we",
+    "explainUz": "Let's … dan keyin teg doim shall we boʻladi."
+  },
+  {
+    "id": "u052-06",
+    "unit": 52,
+    "q": "Open the window, ___? It's really hot in here.",
+    "options": [
+      "aren't you",
+      "will you",
+      "do you",
+      "don't you"
+    ],
+    "answer": "will you",
+    "explainUz": "Buyruq gapdan keyin iltimos maʼnosida will you ishlatiladi."
+  },
+  {
+    "id": "u052-07",
+    "unit": 52,
+    "q": "I'm late again, ___?",
+    "options": [
+      "isn't I",
+      "don't I",
+      "aren't I",
+      "am not I"
+    ],
+    "answer": "aren't I",
+    "explainUz": "I'm … dan keyingi teg istisno: aren't I."
+  },
+  {
+    "id": "u052-08",
+    "unit": 52,
+    "q": "Nobody called while I was out, ___?",
+    "options": [
+      "didn't they",
+      "did it",
+      "didn't he",
+      "did they"
+    ],
+    "answer": "did they",
+    "explainUz": "Nobody inkor maʼnoli, shuning uchun teg tasdiq; nobody uchun they ishlatiladi: did they."
+  },
+  {
+    "id": "u052-09",
+    "unit": 52,
+    "q": "Tom will help us, ___?",
+    "options": [
+      "won't he",
+      "will he",
+      "doesn't he",
+      "isn't he"
+    ],
+    "answer": "won't he",
+    "explainUz": "Tasdiq gapda will → teg won't he."
+  },
+  {
+    "id": "u052-10",
+    "unit": 52,
+    "q": "You can drive, ___?",
+    "options": [
+      "aren't you",
+      "can't you",
+      "don't you",
+      "can you"
+    ],
+    "answer": "can't you",
+    "explainUz": "Modal can takrorlanadi, tasdiq gapdan keyin inkor: can't you."
+  },
+  {
+    "id": "u052-11",
+    "unit": 52,
+    "q": "They'd already left when you arrived, ___?",
+    "options": [
+      "didn't they",
+      "had they",
+      "hadn't they",
+      "wouldn't they"
+    ],
+    "answer": "hadn't they",
+    "explainUz": "Bu yerda 'd = had (already left — past perfect), shuning uchun teg hadn't they."
+  },
+  {
+    "id": "u052-12",
+    "unit": 52,
+    "q": "There isn't much traffic today, ___?",
+    "options": [
+      "isn't there",
+      "is it",
+      "isn't it",
+      "is there"
+    ],
+    "answer": "is there",
+    "explainUz": "There is gaplarida tegda there takrorlanadi; inkor gapdan keyin tasdiq: is there."
+  }
+]

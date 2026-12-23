@@ -1,0 +1,1559 @@
+[
+  {
+    "id": "u111-01",
+    "unit": 111,
+    "q": "Is Dilnoza ___ working at the bank, or has she changed jobs?",
+    "options": [
+      "any more",
+      "still",
+      "yet",
+      "already"
+    ],
+    "answer": "still",
+    "explainUz": "still — harakat hali ham davom etayotganini bildiradi; savol 'hali ham oʻsha yerda ishlaydimi?' degan maʼnoda."
+  },
+  {
+    "id": "u111-02",
+    "unit": 111,
+    "q": "I've been waiting for an hour and the bus ___ hasn't come.",
+    "options": [
+      "already",
+      "no longer",
+      "still",
+      "yet"
+    ],
+    "answer": "still",
+    "explainUz": "Inkor feʼldan oldin turganda still ishlatiladi (still hasn't come) — kutilgan narsa hali ham boʻlmagani, sabrsizlik ohangi bilan. yet esa gap oxirida keladi."
+  },
+  {
+    "id": "u111-03",
+    "unit": 111,
+    "q": "Has the post arrived ___? I'm expecting a letter.",
+    "options": [
+      "still",
+      "any more",
+      "no longer",
+      "yet"
+    ],
+    "answer": "yet",
+    "explainUz": "Soʻroq gaplarda 'shu paytgacha boʻldimi?' maʼnosida yet ishlatiladi va u odatda gap oxirida turadi."
+  },
+  {
+    "id": "u111-04",
+    "unit": 111,
+    "q": "Rustam used to play football every weekend, but he doesn't play ___.",
+    "options": [
+      "any more",
+      "still",
+      "yet",
+      "already"
+    ],
+    "answer": "any more",
+    "explainUz": "not … any more — oldin boʻlgan, endi esa toʻxtagan holat uchun; u gap oxirida keladi."
+  },
+  {
+    "id": "u111-05",
+    "unit": 111,
+    "q": "We ___ live in that flat — we moved out last spring.",
+    "options": [
+      "yet",
+      "no longer",
+      "any more",
+      "still"
+    ],
+    "answer": "no longer",
+    "explainUz": "no longer feʼldan oldin turadi va 'endi … emas' maʼnosini beradi; any more esa inkor feʼl bilan gap oxirida ishlatiladi."
+  },
+  {
+    "id": "u111-06",
+    "unit": 111,
+    "q": "Don't tell Sara about the party — she doesn't know ___.",
+    "options": [
+      "no longer",
+      "still",
+      "yet",
+      "already"
+    ],
+    "answer": "yet",
+    "explainUz": "Inkor gap oxirida yet — 'hali … emas' (lekin keyin bilishi kutiladi). still inkor bilan feʼldan oldin keladi, oxirida emas."
+  },
+  {
+    "id": "u111-07",
+    "unit": 111,
+    "q": "'Shall I book the tickets?' 'No need — I've ___ booked them.'",
+    "options": [
+      "yet",
+      "still",
+      "any more",
+      "already"
+    ],
+    "answer": "already",
+    "explainUz": "already — biror narsa kutilganidan oldin boʻlib boʻlganini bildiradi va odatda yordamchi feʼldan keyin turadi."
+  },
+  {
+    "id": "u111-08",
+    "unit": 111,
+    "q": "I told the children to go to sleep an hour ago, but they're ___ talking in their room.",
+    "options": [
+      "still",
+      "already",
+      "yet",
+      "any more"
+    ],
+    "answer": "still",
+    "explainUz": "Harakat toʻxtashi kerak edi, lekin davom etyapti — bunday holatda tasdiq gapda still ishlatiladi."
+  },
+  {
+    "id": "u111-09",
+    "unit": 111,
+    "q": "The shop has ___ closed, even though it's only five o'clock.",
+    "options": [
+      "any more",
+      "already",
+      "yet",
+      "still"
+    ],
+    "answer": "already",
+    "explainUz": "Doʻkon kutilganidan erta yopilgan — 'allaqachon' maʼnosi already bilan beriladi; tasdiq gapda yet ishlatilmaydi."
+  },
+  {
+    "id": "u111-10",
+    "unit": 111,
+    "q": "Ten years have passed, but I ___ remember the day we met.",
+    "options": [
+      "yet",
+      "any more",
+      "still",
+      "already"
+    ],
+    "answer": "still",
+    "explainUz": "Vaqt oʻtgan boʻlsa ham holat oʻzgarmagan — 'hali ham' maʼnosida still keladi."
+  },
+  {
+    "id": "u111-11",
+    "unit": 111,
+    "q": "I haven't decided what to study at university ___.",
+    "options": [
+      "still",
+      "already",
+      "no longer",
+      "yet"
+    ],
+    "answer": "yet",
+    "explainUz": "Present perfect inkor gap oxirida yet — 'hali qaror qilmadim, lekin qilaman' degan maʼno."
+  },
+  {
+    "id": "u111-12",
+    "unit": 111,
+    "q": "This printer is so old that the shop can't repair it ___.",
+    "options": [
+      "any longer",
+      "still",
+      "yet",
+      "already"
+    ],
+    "answer": "any longer",
+    "explainUz": "not … any longer = not … any more: oldin mumkin boʻlgan, endi esa mumkin emas; gap oxirida keladi."
+  },
+  {
+    "id": "u112-01",
+    "unit": 112,
+    "q": "Everyone in my family likes football — ___ my grandmother watches every match.",
+    "options": [
+      "even",
+      "also",
+      "still",
+      "yet"
+    ],
+    "answer": "even",
+    "explainUz": "even kutilmagan, gʻayrioddiy narsani taʼkidlaydi: buvisining futbol koʻrishi ajablanarli."
+  },
+  {
+    "id": "u112-02",
+    "unit": 112,
+    "q": "The flat was completely empty. There wasn't ___ a chair to sit on.",
+    "options": [
+      "too",
+      "even",
+      "also",
+      "still"
+    ],
+    "answer": "even",
+    "explainUz": "not even — 'hatto … ham yoʻq': eng oddiy narsa ham yoʻqligini taʼkidlaydi."
+  },
+  {
+    "id": "u112-03",
+    "unit": 112,
+    "q": "Yesterday was cold, but today it's ___ colder.",
+    "options": [
+      "more",
+      "too",
+      "even",
+      "very"
+    ],
+    "answer": "even",
+    "explainUz": "Qiyosiy daraja (colder) oldidan even 'yanada' maʼnosini beradi; very va too qiyosiy shakl bilan ishlatilmaydi."
+  },
+  {
+    "id": "u112-04",
+    "unit": 112,
+    "q": "I'll go to the meeting ___ I have to take a taxi there.",
+    "options": [
+      "even",
+      "if even",
+      "even so",
+      "even if"
+    ],
+    "answer": "even if",
+    "explainUz": "even if + gap — 'hatto … boʻlsa ham' (shart): taksi olishim kerak boʻlsa ham boraman. even yolgʻiz holda ikki gapni bogʻlay olmaydi."
+  },
+  {
+    "id": "u112-05",
+    "unit": 112,
+    "q": "She didn't ___ say goodbye when she left the party.",
+    "options": [
+      "even",
+      "also",
+      "still",
+      "yet"
+    ],
+    "answer": "even",
+    "explainUz": "didn't even + feʼl — kutilgan eng oddiy harakat ham qilinmaganini bildiradi."
+  },
+  {
+    "id": "u112-06",
+    "unit": 112,
+    "q": "Our teacher is very strict. She ___ checks our spelling in maths tests.",
+    "options": [
+      "yet",
+      "even",
+      "ever",
+      "evenly"
+    ],
+    "answer": "even",
+    "explainUz": "even feʼldan oldin turib, gʻayrioddiy narsani taʼkidlaydi: matematika testida imloni tekshirish ajablanarli."
+  },
+  {
+    "id": "u112-07",
+    "unit": 112,
+    "q": "We enjoyed the walk ___ the weather was terrible.",
+    "options": [
+      "even so",
+      "even if",
+      "even though",
+      "even"
+    ],
+    "answer": "even though",
+    "explainUz": "even though haqiqiy fakt bilan ishlatiladi (havo rostdan yomon edi); even if esa faraz/shart uchun."
+  },
+  {
+    "id": "u112-08",
+    "unit": 112,
+    "q": "He speaks so fast that ___ his own brother can't understand him.",
+    "options": [
+      "too",
+      "also",
+      "only",
+      "even"
+    ],
+    "answer": "even",
+    "explainUz": "even ot oldida turib, kutilmagan holatni taʼkidlaydi: hatto akasi ham tushunmaydi."
+  },
+  {
+    "id": "u112-09",
+    "unit": 112,
+    "q": "I'd never lend him my car, ___ he asked me nicely.",
+    "options": [
+      "even if",
+      "even though",
+      "even",
+      "even so"
+    ],
+    "answer": "even if",
+    "explainUz": "Bu faraziy holat (u hali soʻramagan) — shuning uchun even if. even though faqat haqiqiy fakt uchun."
+  },
+  {
+    "id": "u112-10",
+    "unit": 112,
+    "q": "The exam was so hard that ___ the best students failed it.",
+    "options": [
+      "still",
+      "even",
+      "ever",
+      "yet"
+    ],
+    "answer": "even",
+    "explainUz": "even + ot — 'hatto eng yaxshi talabalar ham': kutilmagan natijani taʼkidlaydi."
+  },
+  {
+    "id": "u112-11",
+    "unit": 112,
+    "q": "I'm so tired that I ___ want to eat dinner.",
+    "options": [
+      "not even",
+      "even not",
+      "don't even",
+      "even don't"
+    ],
+    "answer": "don't even",
+    "explainUz": "even inkor gapda yordamchi feʼldan keyin keladi: don't even want. 'even don't' notoʻgʻri tartib."
+  },
+  {
+    "id": "u112-12",
+    "unit": 112,
+    "q": "My sister likes all kinds of music, ___ opera.",
+    "options": [
+      "only",
+      "ever",
+      "still",
+      "even"
+    ],
+    "answer": "even",
+    "explainUz": "even kutilmagan misolni qoʻshadi: hamma musiqani yoqtiradi, hatto operani ham."
+  },
+  {
+    "id": "u113-01",
+    "unit": 113,
+    "q": "___ it was late, we decided to walk home.",
+    "options": [
+      "In spite of",
+      "Despite",
+      "Because",
+      "Although"
+    ],
+    "answer": "Although",
+    "explainUz": "Although dan keyin toʻliq gap (ega + feʼl) keladi: it was late. In spite of / despite dan keyin esa ot yoki -ing."
+  },
+  {
+    "id": "u113-02",
+    "unit": 113,
+    "q": "___ the heavy traffic, we arrived on time.",
+    "options": [
+      "In spite of",
+      "Although",
+      "Even though",
+      "Because"
+    ],
+    "answer": "In spite of",
+    "explainUz": "in spite of dan keyin ot birikmasi keladi (the heavy traffic); although/even though dan keyin gap kerak."
+  },
+  {
+    "id": "u113-03",
+    "unit": 113,
+    "q": "We arrived on time despite ___ late.",
+    "options": [
+      "leave",
+      "leaving",
+      "we left",
+      "to leave"
+    ],
+    "answer": "leaving",
+    "explainUz": "despite predlog, shuning uchun undan keyin feʼl -ing shaklida keladi."
+  },
+  {
+    "id": "u113-04",
+    "unit": 113,
+    "q": "The house wasn't very nice. I liked the garden, ___.",
+    "options": [
+      "even though",
+      "despite",
+      "though",
+      "although"
+    ],
+    "answer": "though",
+    "explainUz": "Gap oxirida faqat though ishlatiladi ('baribir, lekin' maʼnosida); although gap oxirida kelmaydi."
+  },
+  {
+    "id": "u113-05",
+    "unit": 113,
+    "q": "She got the job in spite ___ she had no experience.",
+    "options": [
+      "the fact that",
+      "that",
+      "of",
+      "of the fact that"
+    ],
+    "answer": "of the fact that",
+    "explainUz": "in spite of dan keyin gap qoʻyish uchun 'the fact that' kerak: in spite of the fact that + gap."
+  },
+  {
+    "id": "u113-06",
+    "unit": 113,
+    "q": "___ the fact that he's lived in London for years, his English isn't very good.",
+    "options": [
+      "Despite",
+      "Although",
+      "Even though",
+      "In spite"
+    ],
+    "answer": "Despite",
+    "explainUz": "despite the fact that + gap toʻgʻri; 'In spite' dan keyin of kerak, although esa 'the fact' bilan ishlatilmaydi."
+  },
+  {
+    "id": "u113-07",
+    "unit": 113,
+    "q": "I didn't get the job ___ I had all the necessary qualifications.",
+    "options": [
+      "because of",
+      "although",
+      "despite",
+      "in spite of"
+    ],
+    "answer": "although",
+    "explainUz": "Kutilmagan natija + toʻliq gap (I had …) — although. despite/in spite of dan keyin gap toʻgʻridan-toʻgʻri kelmaydi."
+  },
+  {
+    "id": "u113-08",
+    "unit": 113,
+    "q": "___ having a bad cold, Jasur went to work.",
+    "options": [
+      "Even though",
+      "However",
+      "Despite",
+      "Although"
+    ],
+    "answer": "Despite",
+    "explainUz": "having (-ing shakli) bilan despite ishlatiladi; although/even though dan keyin ega + feʼl kerak."
+  },
+  {
+    "id": "u113-09",
+    "unit": 113,
+    "q": "He kept running ___ the pain in his knee.",
+    "options": [
+      "although",
+      "though",
+      "even though",
+      "despite"
+    ],
+    "answer": "despite",
+    "explainUz": "the pain — ot, shuning uchun despite. although/though dan keyin gap keladi."
+  },
+  {
+    "id": "u113-10",
+    "unit": 113,
+    "q": "___ I'd been there before, I couldn't find the restaurant.",
+    "options": [
+      "Even though",
+      "Despite",
+      "In spite of",
+      "Unless"
+    ],
+    "answer": "Even though",
+    "explainUz": "even though + gap — 'garchi … boʻlsa ham' (kuchliroq although). Despite dan keyin gap kelmaydi."
+  },
+  {
+    "id": "u113-11",
+    "unit": 113,
+    "q": "___ the rain, the concert went ahead outdoors.",
+    "options": [
+      "Although",
+      "Despite",
+      "Despite of",
+      "In spite"
+    ],
+    "answer": "Despite",
+    "explainUz": "despite dan keyin of qoʻyilmaydi; in spite esa of siz ishlatilmaydi. Although dan keyin ot emas, gap keladi."
+  },
+  {
+    "id": "u113-12",
+    "unit": 113,
+    "q": "In spite of ___, we enjoyed our holiday.",
+    "options": [
+      "it rained a lot",
+      "the bad weather",
+      "the weather was bad"
+    ],
+    "answer": "the bad weather",
+    "explainUz": "in spite of predlog — undan keyin ot birikmasi keladi, toʻliq gap emas."
+  },
+  {
+    "id": "u114-01",
+    "unit": 114,
+    "q": "I'll write down your number ___ I forget it.",
+    "options": [
+      "unless",
+      "so",
+      "in case",
+      "if"
+    ],
+    "answer": "in case",
+    "explainUz": "in case — 'ehtimol unutib qolsam' deb oldindan chora koʻrish; raqamni hozir yozib qoʻyaman. if esa 'faqat unutsam' degan shart boʻlardi."
+  },
+  {
+    "id": "u114-02",
+    "unit": 114,
+    "q": "Take some snacks with you ___ you get hungry on the train.",
+    "options": [
+      "if",
+      "unless",
+      "when",
+      "in case"
+    ],
+    "answer": "in case",
+    "explainUz": "Ochqab qolish ehtimoli uchun oldindan tayyorgarlik — in case. Ovqatni hozir olasiz, ochqasangiz emas."
+  },
+  {
+    "id": "u114-03",
+    "unit": 114,
+    "q": "I'll leave a key with my neighbour in case I ___ mine.",
+    "options": [
+      "lose",
+      "will lose",
+      "would lose",
+      "lost"
+    ],
+    "answer": "lose",
+    "explainUz": "in case dan keyin kelasi zamon maʼnosida ham present simple ishlatiladi, will emas."
+  },
+  {
+    "id": "u114-04",
+    "unit": 114,
+    "q": "I'll call you ___ I need help — otherwise I won't bother you.",
+    "options": [
+      "although",
+      "if",
+      "in case",
+      "unless"
+    ],
+    "answer": "if",
+    "explainUz": "Qoʻngʻiroq faqat yordam kerak boʻlgandagina boʻladi — bu shart, shuning uchun if. in case oldindan chora koʻrish uchun."
+  },
+  {
+    "id": "u114-05",
+    "unit": 114,
+    "q": "I bought an extra charger in case my phone ___ during the trip.",
+    "options": [
+      "dies",
+      "would die",
+      "died",
+      "will die"
+    ],
+    "answer": "died",
+    "explainUz": "Oʻtgan zamondagi ehtiyot chorasi haqida gapirganda in case dan keyin past simple keladi (in case it died)."
+  },
+  {
+    "id": "u114-06",
+    "unit": 114,
+    "q": "We should buy travel insurance ___ something goes wrong abroad.",
+    "options": [
+      "unless",
+      "if not",
+      "although",
+      "in case"
+    ],
+    "answer": "in case",
+    "explainUz": "Sugʻurtani oldindan olamiz, chunki nimadir notoʻgʻri ketishi mumkin — bu in case."
+  },
+  {
+    "id": "u114-07",
+    "unit": 114,
+    "q": "___ fire, use the stairs, not the lift.",
+    "options": [
+      "In case of",
+      "In case",
+      "If",
+      "Unless"
+    ],
+    "answer": "In case of",
+    "explainUz": "in case of + ot = 'agar … boʻlsa' (rasmiy ogohlantirishlarda). in case dan keyin gap keladi, ot emas."
+  },
+  {
+    "id": "u114-08",
+    "unit": 114,
+    "q": "Write your name on your bag ___ it gets lost.",
+    "options": [
+      "unless",
+      "in case",
+      "if",
+      "so that"
+    ],
+    "answer": "in case",
+    "explainUz": "Sumka yoʻqolib qolishi ehtimoli uchun ismni hozir yozasiz — in case. so that 'yoʻqolsin deb' degan notoʻgʻri maʼno beradi."
+  },
+  {
+    "id": "u114-09",
+    "unit": 114,
+    "q": "She took her passport with her ___ someone asked for ID.",
+    "options": [
+      "unless",
+      "as long as",
+      "in case",
+      "if"
+    ],
+    "answer": "in case",
+    "explainUz": "Pasportni ehtiyot uchun olgan — kimdir soʻrab qolishi mumkin edi. Bu in case (oʻtgan zamonda ham)."
+  },
+  {
+    "id": "u114-10",
+    "unit": 114,
+    "q": "I'll give you my address ___ you are ever in Tashkent.",
+    "options": [
+      "unless",
+      "although",
+      "as soon as",
+      "in case"
+    ],
+    "answer": "in case",
+    "explainUz": "Manzilni hozir beraman, ehtimol bir kun Toshkentga kelib qolarsiz — in case."
+  },
+  {
+    "id": "u114-11",
+    "unit": 114,
+    "q": "Let's not book a table — we'll only go to the restaurant ___ we finish work early.",
+    "options": [
+      "if",
+      "in case",
+      "although",
+      "unless"
+    ],
+    "answer": "if",
+    "explainUz": "Restoranga borish ishni erta tugatish shartiga bogʻliq — bu if. in case esa oldindan qilinadigan chora uchun."
+  },
+  {
+    "id": "u114-12",
+    "unit": 114,
+    "q": "Just ___, bring a warm jacket. It might get cold in the mountains.",
+    "options": [
+      "in case of",
+      "in case",
+      "if",
+      "unless"
+    ],
+    "answer": "in case",
+    "explainUz": "just in case — 'har ehtimolga qarshi' degan turgʻun ibora; undan keyin gap boʻlmasa ham ishlatiladi."
+  },
+  {
+    "id": "u115-01",
+    "unit": 115,
+    "q": "You can't go on the trip ___ your parents sign the form.",
+    "options": [
+      "provided",
+      "unless",
+      "if",
+      "as long as"
+    ],
+    "answer": "unless",
+    "explainUz": "unless = except if: ota-onang imzolamasa, bora olmaysan. Inkor gapda 'faqat … boʻlsa' maʼnosi unless bilan beriladi."
+  },
+  {
+    "id": "u115-02",
+    "unit": 115,
+    "q": "You can borrow my laptop ___ you're careful with it.",
+    "options": [
+      "in case",
+      "although",
+      "as long as",
+      "unless"
+    ],
+    "answer": "as long as",
+    "explainUz": "as long as = 'sharti bilan': ehtiyot boʻlsang, olishing mumkin."
+  },
+  {
+    "id": "u115-03",
+    "unit": 115,
+    "q": "I won't help you ___ you ask me politely.",
+    "options": [
+      "if",
+      "provided",
+      "as long as",
+      "unless"
+    ],
+    "answer": "unless",
+    "explainUz": "unless = if … not: xushmuomalalik bilan soʻramasang, yordam bermayman."
+  },
+  {
+    "id": "u115-04",
+    "unit": 115,
+    "q": "Unless you ___ harder, you won't pass the exam.",
+    "options": [
+      "work",
+      "will work",
+      "don't work",
+      "would work"
+    ],
+    "answer": "work",
+    "explainUz": "unless allaqachon inkor maʼnosini beradi va undan keyin kelasi zamon uchun present simple keladi; 'don't' qoʻshilmaydi."
+  },
+  {
+    "id": "u115-05",
+    "unit": 115,
+    "q": "We'll go swimming tomorrow ___ the weather is good.",
+    "options": [
+      "although",
+      "provided",
+      "unless",
+      "in case"
+    ],
+    "answer": "provided",
+    "explainUz": "provided = only if: havo yaxshi boʻlsagina suzishga boramiz."
+  },
+  {
+    "id": "u115-06",
+    "unit": 115,
+    "q": "___ we leave now, we'll miss the last bus.",
+    "options": [
+      "Provided",
+      "As long as",
+      "Unless",
+      "If"
+    ],
+    "answer": "Unless",
+    "explainUz": "Hozir ketmasak, oxirgi avtobusdan qolamiz — 'if … not' maʼnosi unless bilan."
+  },
+  {
+    "id": "u115-07",
+    "unit": 115,
+    "q": "Providing the train ___ on time, we'll reach Samarkand by noon.",
+    "options": [
+      "will arrive",
+      "would arrive",
+      "arrived",
+      "arrives"
+    ],
+    "answer": "arrives",
+    "explainUz": "providing/provided dan keyin kelasi zamon uchun present simple ishlatiladi, will emas."
+  },
+  {
+    "id": "u115-08",
+    "unit": 115,
+    "q": "Don't call me after ten ___ it's an emergency.",
+    "options": [
+      "unless",
+      "if",
+      "provided",
+      "as long as"
+    ],
+    "answer": "unless",
+    "explainUz": "unless = except if: faqat favqulodda holat boʻlsagina qoʻngʻiroq qil."
+  },
+  {
+    "id": "u115-09",
+    "unit": 115,
+    "q": "I'll lend you the money ___ you pay it back next month.",
+    "options": [
+      "in case",
+      "providing",
+      "unless",
+      "although"
+    ],
+    "answer": "providing",
+    "explainUz": "providing = only if: keyingi oy qaytarish sharti bilan qarz beraman."
+  },
+  {
+    "id": "u115-10",
+    "unit": 115,
+    "q": "The dog won't bite you ___ you annoy it.",
+    "options": [
+      "as long as",
+      "provided",
+      "unless",
+      "if"
+    ],
+    "answer": "unless",
+    "explainUz": "unless = if … not: uni bezovta qilmasang, tishlamaydi."
+  },
+  {
+    "id": "u115-11",
+    "unit": 115,
+    "q": "Unless it ___, we'll have lunch in the garden.",
+    "options": [
+      "doesn't rain",
+      "will rain",
+      "won't rain",
+      "rains"
+    ],
+    "answer": "rains",
+    "explainUz": "unless oʻzi inkor maʼnoli (= if it doesn't rain), shuning uchun keyingi feʼl tasdiq shaklda va present simple."
+  },
+  {
+    "id": "u115-12",
+    "unit": 115,
+    "q": "You can stay with us ___ you don't mind sleeping on the sofa.",
+    "options": [
+      "as long as",
+      "unless",
+      "in case",
+      "even though"
+    ],
+    "answer": "as long as",
+    "explainUz": "as long as = 'sharti bilan': divanda uxlashga qarshi boʻlmasangiz, qolishingiz mumkin."
+  },
+  {
+    "id": "u116-01",
+    "unit": 116,
+    "q": "___ I was getting out of the taxi, I dropped my wallet.",
+    "options": [
+      "As",
+      "Unless",
+      "Like",
+      "Despite"
+    ],
+    "answer": "As",
+    "explainUz": "as + past continuous — bir harakat boshqasining oʻrtasida sodir boʻlganini bildiradi (= when/while)."
+  },
+  {
+    "id": "u116-02",
+    "unit": 116,
+    "q": "We decided to stay at home ___ it was snowing heavily.",
+    "options": [
+      "despite",
+      "as",
+      "like",
+      "unless"
+    ],
+    "answer": "as",
+    "explainUz": "Bu yerda as = because: qor qattiq yogʻgani uchun uyda qoldik."
+  },
+  {
+    "id": "u116-03",
+    "unit": 116,
+    "q": "___ I got to the office, I made myself a cup of tea.",
+    "options": [
+      "While",
+      "During",
+      "When",
+      "As"
+    ],
+    "answer": "When",
+    "explainUz": "Harakatlar ketma-ket boʻlgani uchun when ishlatiladi; as faqat ikki narsa bir vaqtda boʻlganda."
+  },
+  {
+    "id": "u116-04",
+    "unit": 116,
+    "q": "The phone rang just ___ I was getting into the bath.",
+    "options": [
+      "like",
+      "during",
+      "unless",
+      "as"
+    ],
+    "answer": "as",
+    "explainUz": "just as = 'aynan oʻsha paytda': telefon aynan vannaga tushayotganimda jiringladi."
+  },
+  {
+    "id": "u116-05",
+    "unit": 116,
+    "q": "___ the evening went on, the party got louder and louder.",
+    "options": [
+      "As",
+      "During",
+      "Like",
+      "Despite"
+    ],
+    "answer": "As",
+    "explainUz": "as bilan ikki narsa uzoqroq vaqt davomida birga oʻzgarayotganini aytamiz: kech oʻtgan sari ziyofat shovqinliroq boʻldi."
+  },
+  {
+    "id": "u116-06",
+    "unit": 116,
+    "q": "Sevara wasn't at the meeting ___ she was ill.",
+    "options": [
+      "despite",
+      "as",
+      "like",
+      "during"
+    ],
+    "answer": "as",
+    "explainUz": "as = because: u kasal boʻlgani uchun majlisda yoʻq edi."
+  },
+  {
+    "id": "u116-07",
+    "unit": 116,
+    "q": "___ it's your birthday, I'll pay for dinner.",
+    "options": [
+      "During",
+      "Despite",
+      "As",
+      "Like"
+    ],
+    "answer": "As",
+    "explainUz": "as = because (gap boshida ham keladi): tugʻilgan kuning boʻlgani uchun kechlikni men toʻlayman."
+  },
+  {
+    "id": "u116-08",
+    "unit": 116,
+    "q": "I lost my keys ___ I was on holiday in Turkey.",
+    "options": [
+      "despite",
+      "like",
+      "during",
+      "when"
+    ],
+    "answer": "when",
+    "explainUz": "Taʼtil paytida degan vaqt maʼnosi uchun when + gap ishlatiladi. during va despite dan keyin gap emas, ot keladi; like vaqt bildirmaydi."
+  },
+  {
+    "id": "u116-09",
+    "unit": 116,
+    "q": "Please lock the door ___ you leave.",
+    "options": [
+      "as",
+      "like",
+      "during",
+      "despite"
+    ],
+    "answer": "as",
+    "explainUz": "as = at the same time as: chiqib ketayotganingizda eshikni qulflang."
+  },
+  {
+    "id": "u116-10",
+    "unit": 116,
+    "q": "I started to enjoy the city more ___ I got to know it better.",
+    "options": [
+      "unless",
+      "as",
+      "like",
+      "during"
+    ],
+    "answer": "as",
+    "explainUz": "as ikki jarayon bir vaqtda rivojlanganini bildiradi: shaharni bilgan sari koʻproq yoqa boshladi."
+  },
+  {
+    "id": "u116-11",
+    "unit": 116,
+    "q": "___ we don't have any milk, I'll drink my coffee black.",
+    "options": [
+      "During",
+      "Despite",
+      "As",
+      "Like"
+    ],
+    "answer": "As",
+    "explainUz": "as = because: sut yoʻqligi uchun kofeni sutsiz ichaman."
+  },
+  {
+    "id": "u116-12",
+    "unit": 116,
+    "q": "___ the film finished, we went out for a pizza.",
+    "options": [
+      "As",
+      "While",
+      "During",
+      "When"
+    ],
+    "answer": "When",
+    "explainUz": "Film tugadi, keyin pitssaga chiqdik — ketma-ket harakatlar, shuning uchun when, as emas."
+  },
+  {
+    "id": "u117-01",
+    "unit": 117,
+    "q": "This bag is so heavy — it feels ___ a box of bricks.",
+    "options": [
+      "as",
+      "as if",
+      "such",
+      "like"
+    ],
+    "answer": "like",
+    "explainUz": "like = 'oʻxshash' (predlog) va undan keyin ot keladi; as bu maʼnoda ishlatilmaydi."
+  },
+  {
+    "id": "u117-02",
+    "unit": 117,
+    "q": "Your shoes are exactly the same ___ mine.",
+    "options": [
+      "as",
+      "like",
+      "than",
+      "that"
+    ],
+    "answer": "as",
+    "explainUz": "Turgʻun ibora: the same as (the same like emas)."
+  },
+  {
+    "id": "u117-03",
+    "unit": 117,
+    "q": "Before she became a writer, she worked ___ a nurse for ten years.",
+    "options": [
+      "how",
+      "as",
+      "like",
+      "such"
+    ],
+    "answer": "as",
+    "explainUz": "as + kasb = 'sifatida' — u haqiqatan hamshira boʻlgan. like esa 'hamshiraga oʻxshab' degan boshqa maʼno."
+  },
+  {
+    "id": "u117-04",
+    "unit": 117,
+    "q": "My uncle isn't a chef, but he cooks ___ a professional.",
+    "options": [
+      "such as",
+      "same",
+      "like",
+      "as"
+    ],
+    "answer": "like",
+    "explainUz": "U professional emas, faqat unga oʻxshab pishiradi — shuning uchun like. as 'professional sifatida' degan maʼno berardi."
+  },
+  {
+    "id": "u117-05",
+    "unit": 117,
+    "q": "You're late, ___ usual.",
+    "options": [
+      "like",
+      "so",
+      "such",
+      "as"
+    ],
+    "answer": "as",
+    "explainUz": "Turgʻun ibora: as usual (like usual emas)."
+  },
+  {
+    "id": "u117-06",
+    "unit": 117,
+    "q": "I enjoy outdoor activities, ___ hiking and camping.",
+    "options": [
+      "such as",
+      "as",
+      "same as",
+      "so as"
+    ],
+    "answer": "such as",
+    "explainUz": "Misol keltirish uchun such as (= for example) ishlatiladi; yolgʻiz as bu maʼnoni bermaydi."
+  },
+  {
+    "id": "u117-07",
+    "unit": 117,
+    "q": "___ you know, the office will be closed on Friday.",
+    "options": [
+      "Such",
+      "As",
+      "Like",
+      "So"
+    ],
+    "answer": "As",
+    "explainUz": "as you know = 'bilganingizdek'; bu iborada like odatda ishlatilmaydi."
+  },
+  {
+    "id": "u117-08",
+    "unit": 117,
+    "q": "I hate days ___ this — grey, cold and wet.",
+    "options": [
+      "so",
+      "such",
+      "like",
+      "as"
+    ],
+    "answer": "like",
+    "explainUz": "like this (= shunga oʻxshash); 'as this' deyilmaydi, chunki as dan keyin ot/olmosh emas, gap keladi."
+  },
+  {
+    "id": "u117-09",
+    "unit": 117,
+    "q": "Do it ___ this — hold the brush lightly and move it slowly.",
+    "options": [
+      "as",
+      "as if",
+      "so",
+      "like"
+    ],
+    "answer": "like",
+    "explainUz": "like this = 'mana bunday qilib'; as dan keyin toʻgʻridan-toʻgʻri this kelmaydi."
+  },
+  {
+    "id": "u117-10",
+    "unit": 117,
+    "q": "The news of his resignation came ___ a complete surprise to everyone.",
+    "options": [
+      "as",
+      "like",
+      "such",
+      "so"
+    ],
+    "answer": "as",
+    "explainUz": "come as a surprise — as predlog sifatida 'shaklida, boʻlib' maʼnosida keladi."
+  },
+  {
+    "id": "u117-11",
+    "unit": 117,
+    "q": "The old hotel is now used ___ a museum.",
+    "options": [
+      "how",
+      "as",
+      "like",
+      "such"
+    ],
+    "answer": "as",
+    "explainUz": "Bino haqiqatan muzey vazifasini bajaradi — 'sifatida' maʼnosida as."
+  },
+  {
+    "id": "u117-12",
+    "unit": 117,
+    "q": "It's your day off. You can do ___ you like.",
+    "options": [
+      "such",
+      "so",
+      "as",
+      "like"
+    ],
+    "answer": "as",
+    "explainUz": "do as you like = 'xohlaganingizni qiling'; bu yerda as + ega + feʼl ishlatiladi."
+  },
+  {
+    "id": "u118-01",
+    "unit": 118,
+    "q": "You look ___ you haven't slept for days.",
+    "options": [
+      "like as",
+      "so",
+      "as if",
+      "as"
+    ],
+    "answer": "as if",
+    "explainUz": "look as if + gap — tashqi koʻrinishdan xulosa chiqarish: 'xuddi … dek koʻrinasan'."
+  },
+  {
+    "id": "u118-02",
+    "unit": 118,
+    "q": "You look ___. Why don't you sit down for a minute?",
+    "options": [
+      "like tired",
+      "as if tired",
+      "as tired",
+      "tired"
+    ],
+    "answer": "tired",
+    "explainUz": "look + sifat (look tired); like/as if dan keyin esa ot yoki toʻliq gap keladi."
+  },
+  {
+    "id": "u118-03",
+    "unit": 118,
+    "q": "Listen to that noise next door. It sounds ___ they're moving furniture.",
+    "options": [
+      "like",
+      "as",
+      "so",
+      "how"
+    ],
+    "answer": "like",
+    "explainUz": "it sounds like + gap — eshitilgan narsaga qarab taxmin qilish."
+  },
+  {
+    "id": "u118-04",
+    "unit": 118,
+    "q": "He talks about the city ___ he had lived there all his life, but he's only been there twice.",
+    "options": [
+      "so",
+      "as if",
+      "as",
+      "even if"
+    ],
+    "answer": "as if",
+    "explainUz": "as if dan keyin oʻtgan zamon (had lived) haqiqiy boʻlmagan holatni bildiradi — aslida u u yerda yashamagan."
+  },
+  {
+    "id": "u118-05",
+    "unit": 118,
+    "q": "The sky is very dark. It looks as if it ___ to rain.",
+    "options": [
+      "went",
+      "will going",
+      "is going",
+      "goes"
+    ],
+    "answer": "is going",
+    "explainUz": "Hozirgi belgilarga qarab bashorat: it looks as if it is going to rain."
+  },
+  {
+    "id": "u118-06",
+    "unit": 118,
+    "q": "Kamila treats her cat as if it ___ a baby.",
+    "options": [
+      "will be",
+      "be",
+      "has been",
+      "were"
+    ],
+    "answer": "were",
+    "explainUz": "Mushuk chaqaloq emas — noreal holat, shuning uchun as if + past (were/was)."
+  },
+  {
+    "id": "u118-07",
+    "unit": 118,
+    "q": "After the argument, she carried on working ___ nothing had happened.",
+    "options": [
+      "as if",
+      "as",
+      "like as",
+      "so that"
+    ],
+    "answer": "as if",
+    "explainUz": "as if boshqa feʼllar bilan ham 'xuddi … dek' maʼnosida keladi; nothing had happened noreal holat."
+  },
+  {
+    "id": "u118-08",
+    "unit": 118,
+    "q": "I don't feel ___ I've had a weekend at all.",
+    "options": [
+      "how",
+      "as though",
+      "as",
+      "so"
+    ],
+    "answer": "as though",
+    "explainUz": "feel as though/as if + gap — 'xuddi … dek his qilmayapman'. as though = as if."
+  },
+  {
+    "id": "u118-09",
+    "unit": 118,
+    "q": "Your voice sounds strange. You sound ___ you've got a cold.",
+    "options": [
+      "so",
+      "such",
+      "like",
+      "as"
+    ],
+    "answer": "like",
+    "explainUz": "sound like + gap — ovozga qarab taxmin: 'shamollaganga oʻxshaysan'."
+  },
+  {
+    "id": "u118-10",
+    "unit": 118,
+    "q": "Malika ran ___ she was being chased by a dog.",
+    "options": [
+      "as",
+      "so",
+      "than",
+      "as if"
+    ],
+    "answer": "as if",
+    "explainUz": "as if biror ishni qanday qilganini tasvirlaydi: 'xuddi it quvayotgandek yugurdi'."
+  },
+  {
+    "id": "u118-11",
+    "unit": 118,
+    "q": "Why are you looking at me ___ I'd said something terrible?",
+    "options": [
+      "as though",
+      "as",
+      "so",
+      "though"
+    ],
+    "answer": "as though",
+    "explainUz": "look at somebody as though … — 'xuddi … dek qarab'. Yolgʻiz though bu maʼnoni bermaydi."
+  },
+  {
+    "id": "u118-12",
+    "unit": 118,
+    "q": "My neighbour always gives me advice, ___ I didn't know how to run my own life!",
+    "options": [
+      "like as",
+      "as if",
+      "even if",
+      "as"
+    ],
+    "answer": "as if",
+    "explainUz": "as if + past (didn't know) — noreal holat: men aslida oʻz hayotimni boshqarishni bilaman."
+  },
+  {
+    "id": "u119-01",
+    "unit": 119,
+    "q": "I fell asleep ___ the lecture.",
+    "options": [
+      "since",
+      "during",
+      "while",
+      "for"
+    ],
+    "answer": "during",
+    "explainUz": "during + ot — maʼruza davomidagi bir paytda. while dan keyin ega + feʼl kerak."
+  },
+  {
+    "id": "u119-02",
+    "unit": 119,
+    "q": "We lived in Istanbul ___ three years.",
+    "options": [
+      "while",
+      "since",
+      "for",
+      "during"
+    ],
+    "answer": "for",
+    "explainUz": "for + davomiylik (three years) — qancha vaqt? during bilan davomiylik aytilmaydi."
+  },
+  {
+    "id": "u119-03",
+    "unit": 119,
+    "q": "My phone rang ___ I was having a shower.",
+    "options": [
+      "during",
+      "for",
+      "by",
+      "while"
+    ],
+    "answer": "while",
+    "explainUz": "while + ega + feʼl (I was having); during dan keyin faqat ot keladi."
+  },
+  {
+    "id": "u119-04",
+    "unit": 119,
+    "q": "It snowed ___ the night, so the roads were white in the morning.",
+    "options": [
+      "during",
+      "while",
+      "for",
+      "by"
+    ],
+    "answer": "during",
+    "explainUz": "during + vaqt soʻzi (the night) — tun davomida qachondir."
+  },
+  {
+    "id": "u119-05",
+    "unit": 119,
+    "q": "Someone stole my bag ___ I was looking at the menu.",
+    "options": [
+      "until",
+      "while",
+      "during",
+      "for"
+    ],
+    "answer": "while",
+    "explainUz": "Ikkinchi qismda gap bor (I was looking), shuning uchun while."
+  },
+  {
+    "id": "u119-06",
+    "unit": 119,
+    "q": "I'll look after your plants ___ you're away.",
+    "options": [
+      "for",
+      "by",
+      "while",
+      "during"
+    ],
+    "answer": "while",
+    "explainUz": "while + ega + feʼl; kelasi zamon maʼnosida ham while dan keyin present ishlatiladi."
+  },
+  {
+    "id": "u119-07",
+    "unit": 119,
+    "q": "Please don't use your phone ___ the exam.",
+    "options": [
+      "while",
+      "for",
+      "by",
+      "during"
+    ],
+    "answer": "during",
+    "explainUz": "the exam — ot, shuning uchun during (qachon?)."
+  },
+  {
+    "id": "u119-08",
+    "unit": 119,
+    "q": "I'm going to Andijan next month. I'll visit my aunt while I ___ there.",
+    "options": [
+      "am",
+      "will be",
+      "would be",
+      "was"
+    ],
+    "answer": "am",
+    "explainUz": "Kelasi zamon haqida gapirganda while dan keyin will emas, present simple ishlatiladi."
+  },
+  {
+    "id": "u119-09",
+    "unit": 119,
+    "q": "The road was closed ___ six hours after the accident.",
+    "options": [
+      "by",
+      "for",
+      "during",
+      "while"
+    ],
+    "answer": "for",
+    "explainUz": "Qancha vaqt? — for + vaqt oraligʻi. 'during six hours' deyilmaydi."
+  },
+  {
+    "id": "u119-10",
+    "unit": 119,
+    "q": "Nobody spoke ___ the meal.",
+    "options": [
+      "for",
+      "during",
+      "while"
+    ],
+    "answer": "during",
+    "explainUz": "the meal — ot, shuning uchun during; while dan keyin gap kerak, for esa davomiylik uchun."
+  },
+  {
+    "id": "u119-11",
+    "unit": 119,
+    "q": "'How long did you wait?' '___ about forty minutes.'",
+    "options": [
+      "While",
+      "For",
+      "During"
+    ],
+    "answer": "For",
+    "explainUz": "How long? savoliga javob for + davomiylik bilan beriladi."
+  },
+  {
+    "id": "u119-12",
+    "unit": 119,
+    "q": "Javohir read the newspaper ___ his wife was cooking dinner.",
+    "options": [
+      "while",
+      "during",
+      "for",
+      "by"
+    ],
+    "answer": "while",
+    "explainUz": "Ikki harakat bir vaqtda, ikkinchisi toʻliq gap (his wife was cooking) — while."
+  },
+  {
+    "id": "u120-01",
+    "unit": 120,
+    "q": "Please send me the report ___ Friday at the latest.",
+    "options": [
+      "by",
+      "until",
+      "since",
+      "during"
+    ],
+    "answer": "by",
+    "explainUz": "by = not later than: juma kunidan kechiktirmay. Harakat bir marta bajariladi, davom etmaydi."
+  },
+  {
+    "id": "u120-02",
+    "unit": 120,
+    "q": "Let's wait ___ the rain stops.",
+    "options": [
+      "since",
+      "until",
+      "by",
+      "by the time"
+    ],
+    "answer": "until",
+    "explainUz": "until — holat (kutish) qachongacha davom etishini bildiradi."
+  },
+  {
+    "id": "u120-03",
+    "unit": 120,
+    "q": "I didn't go to bed ___ two o'clock last night.",
+    "options": [
+      "since",
+      "for",
+      "until",
+      "by"
+    ],
+    "answer": "until",
+    "explainUz": "not … until = 'faqat soat ikkida': ungacha uxlamadim."
+  },
+  {
+    "id": "u120-04",
+    "unit": 120,
+    "q": "___ we got to the station, our train had already left.",
+    "options": [
+      "Until",
+      "By",
+      "While",
+      "By the time"
+    ],
+    "answer": "By the time",
+    "explainUz": "by the time + gap — biz yetib borgunimizcha poyezd allaqachon ketgan edi. By dan keyin gap emas, ot keladi."
+  },
+  {
+    "id": "u120-05",
+    "unit": 120,
+    "q": "The shop is open ___ 9 p.m., so we've got plenty of time.",
+    "options": [
+      "until",
+      "by",
+      "since",
+      "during"
+    ],
+    "answer": "until",
+    "explainUz": "Doʻkonning ochiq turishi davom etadigan holat — qachongacha? until."
+  },
+  {
+    "id": "u120-06",
+    "unit": 120,
+    "q": "I'll be at work ___ six, so I can't meet you before then.",
+    "options": [
+      "for",
+      "until",
+      "by",
+      "since"
+    ],
+    "answer": "until",
+    "explainUz": "Ishda boʻlish soat oltigacha davom etadi — until. by six esa 'oltidan kechiktirmay yetib kelaman' degan boshqa maʼno."
+  },
+  {
+    "id": "u120-07",
+    "unit": 120,
+    "q": "I'll have finished this book ___ the weekend.",
+    "options": [
+      "during",
+      "since",
+      "by",
+      "until"
+    ],
+    "answer": "by",
+    "explainUz": "Future perfect bilan by — 'dam olish kunlarigacha (kechiktirmay) tugataman'."
+  },
+  {
+    "id": "u120-08",
+    "unit": 120,
+    "q": "Where's Bekzod? He should be here ___ now.",
+    "options": [
+      "until",
+      "since",
+      "for",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "by now = 'hozirgacha allaqachon': u allaqachon shu yerda boʻlishi kerak edi."
+  },
+  {
+    "id": "u120-09",
+    "unit": 120,
+    "q": "Hurry up! By the time we get to the stadium, the match ___.",
+    "options": [
+      "will already have started",
+      "has already started",
+      "already starts",
+      "would already start"
+    ],
+    "answer": "will already have started",
+    "explainUz": "Kelajakdagi paytdan oldin tugagan harakat uchun by the time bilan future perfect (will have started)."
+  },
+  {
+    "id": "u120-10",
+    "unit": 120,
+    "q": "It was a long journey. I was exhausted ___ I got home.",
+    "options": [
+      "during",
+      "by the time",
+      "until",
+      "by"
+    ],
+    "answer": "by the time",
+    "explainUz": "by the time + gap — uyga yetib kelgunimcha juda charchab boʻlgan edim."
+  },
+  {
+    "id": "u120-11",
+    "unit": 120,
+    "q": "My brother will be away ___ Monday, so he'll miss your party on Saturday.",
+    "options": [
+      "since",
+      "for",
+      "until",
+      "by"
+    ],
+    "answer": "until",
+    "explainUz": "Uzoqda boʻlish dushanbagacha davom etadi — until (dushanba kuni qaytadi)."
+  },
+  {
+    "id": "u120-12",
+    "unit": 120,
+    "q": "She finally arrived at eleven, but ___ then everyone had gone home.",
+    "options": [
+      "until",
+      "since",
+      "till",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "by then = by that time: u kelgan paytga kelib hamma allaqachon ketgan edi."
+  }
+]

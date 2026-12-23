@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "u001-01",
+    "unit": 1,
+    "q": "Can you turn the radio down? Ali ___ on the phone.",
+    "options": [
+      "talks",
+      "talked",
+      "is talking",
+      "has talked"
+    ],
+    "answer": "is talking",
+    "explainUz": "Ayni shu daqiqada davom etayotgan ish uchun present continuous (am/is/are + -ing) ishlatiladi."
+  },
+  {
+    "id": "u001-02",
+    "unit": 1,
+    "q": "Look! It ___ again. Take your umbrella.",
+    "options": [
+      "rains",
+      "rain",
+      "was raining",
+      "is raining"
+    ],
+    "answer": "is raining",
+    "explainUz": "\"Look!\" hozir koʻz oldimizda boʻlayotgan holatni bildiradi, shuning uchun present continuous kerak."
+  },
+  {
+    "id": "u001-03",
+    "unit": 1,
+    "q": "I ___ a really good book at the moment. I'll lend it to you when I finish.",
+    "options": [
+      "read",
+      "have read",
+      "'m reading",
+      "was reading"
+    ],
+    "answer": "'m reading",
+    "explainUz": "Kitob hozirgi davrda oʻqilmoqda, lekin tugamagan; \"at the moment\" bilan present continuous ishlatiladi."
+  },
+  {
+    "id": "u001-04",
+    "unit": 1,
+    "q": "My sister ___ for a new job these days, but she hasn't found anything yet.",
+    "options": [
+      "looks",
+      "looked",
+      "look",
+      "is looking"
+    ],
+    "answer": "is looking",
+    "explainUz": "\"These days\" – hozirgi vaqt atrofidagi, hali tugamagan jarayon, shuning uchun present continuous."
+  },
+  {
+    "id": "u001-05",
+    "unit": 1,
+    "q": "We ___ at my uncle's flat this month while our kitchen is being repaired.",
+    "options": [
+      "stay",
+      "stays",
+      "stayed",
+      "are staying"
+    ],
+    "answer": "are staying",
+    "explainUz": "Vaqtincha holat (\"this month\") uchun present continuous ishlatiladi."
+  },
+  {
+    "id": "u001-06",
+    "unit": 1,
+    "q": "Look at the sky. It ___ dark. We should go home.",
+    "options": [
+      "gets",
+      "get",
+      "got",
+      "is getting"
+    ],
+    "answer": "is getting",
+    "explainUz": "Hozir oʻzgarib borayotgan holat (get darker, get dark) present continuous bilan ifodalanadi."
+  },
+  {
+    "id": "u001-07",
+    "unit": 1,
+    "q": "The population of this city ___ quickly at the moment.",
+    "options": [
+      "grows",
+      "grow",
+      "is growing",
+      "grew"
+    ],
+    "answer": "is growing",
+    "explainUz": "Hozirgi paytda oʻzgarib, oʻsib borayotgan jarayon uchun present continuous kerak."
+  },
+  {
+    "id": "u001-08",
+    "unit": 1,
+    "q": "You can turn off the TV. I ___ it.",
+    "options": [
+      "don't watch",
+      "not watching",
+      "am not watch",
+      "'m not watching"
+    ],
+    "answer": "'m not watching",
+    "explainUz": "Hozir qilinmayotgan ish: am/is/are + not + -ing. Yordamchi fe'l \"am\" tushib qolmasligi kerak."
+  },
+  {
+    "id": "u001-09",
+    "unit": 1,
+    "q": "What ___ you doing here? I thought you were in London.",
+    "options": [
+      "do",
+      "are",
+      "did",
+      "have"
+    ],
+    "answer": "are",
+    "explainUz": "Present continuous soʻroq gapda am/is/are egadan oldin keladi: What are you doing?"
+  },
+  {
+    "id": "u001-10",
+    "unit": 1,
+    "q": "Shh! The baby ___ in the next room.",
+    "options": [
+      "sleeps",
+      "sleep",
+      "is sleep",
+      "is sleeping"
+    ],
+    "answer": "is sleeping",
+    "explainUz": "Hozir davom etayotgan ish: is + fe'l-ing (sleeping); \"is sleep\" notoʻgʻri shakl."
+  },
+  {
+    "id": "u001-11",
+    "unit": 1,
+    "q": "I ___ to work this week because my car is at the garage.",
+    "options": [
+      "walk",
+      "walks",
+      "'m walking",
+      "walking"
+    ],
+    "answer": "'m walking",
+    "explainUz": "\"This week\" – vaqtinchalik holat, shuning uchun am + -ing."
+  },
+  {
+    "id": "u001-12",
+    "unit": 1,
+    "q": "The climate ___ , and summers are becoming hotter.",
+    "options": [
+      "is changing",
+      "changes",
+      "change",
+      "has change"
+    ],
+    "answer": "is changing",
+    "explainUz": "Asta-sekin oʻzgarib borayotgan holatlar uchun present continuous ishlatiladi."
+  },
+  {
+    "id": "u002-01",
+    "unit": 2,
+    "q": "Water ___ at 100 degrees Celsius.",
+    "options": [
+      "is boiling",
+      "boils",
+      "boil",
+      "boiled"
+    ],
+    "answer": "boils",
+    "explainUz": "Umumiy haqiqat va tabiat qonunlari present simple bilan aytiladi; he/she/it bilan -s qoʻshiladi."
+  },
+  {
+    "id": "u002-02",
+    "unit": 2,
+    "q": "Most shops in our town ___ at 9 o'clock in the morning.",
+    "options": [
+      "opens",
+      "are opening",
+      "open",
+      "opening"
+    ],
+    "answer": "open",
+    "explainUz": "Doimiy, odatiy holat – present simple; koʻplikdagi ega (shops) bilan -s qoʻshilmaydi."
+  },
+  {
+    "id": "u002-03",
+    "unit": 2,
+    "q": "How often ___ you go to the gym?",
+    "options": [
+      "are",
+      "does",
+      "have",
+      "do"
+    ],
+    "answer": "do",
+    "explainUz": "Present simple soʻroq gap do/does bilan tuziladi; \"you\" bilan \"do\" ishlatiladi."
+  },
+  {
+    "id": "u002-04",
+    "unit": 2,
+    "q": "Kamola ___ coffee. She prefers tea.",
+    "options": [
+      "don't drink",
+      "isn't drinking",
+      "doesn't drink",
+      "not drinks"
+    ],
+    "answer": "doesn't drink",
+    "explainUz": "Umumiy odat haqida inkor: he/she/it + doesn't + fe'lning asosiy shakli."
+  },
+  {
+    "id": "u002-05",
+    "unit": 2,
+    "q": "'What ___ your father do?' 'He's a doctor.'",
+    "options": [
+      "do",
+      "is",
+      "did",
+      "does"
+    ],
+    "answer": "does",
+    "explainUz": "Kasb haqida soʻrash – doimiy holat, present simple: What does he do? (he bilan does)."
+  },
+  {
+    "id": "u002-06",
+    "unit": 2,
+    "q": "The sun always ___ in the west.",
+    "options": [
+      "is setting",
+      "set",
+      "sets",
+      "setting"
+    ],
+    "answer": "sets",
+    "explainUz": "Doimo takrorlanadigan tabiat hodisasi present simple bilan ifodalanadi; \"it\" bilan -s."
+  },
+  {
+    "id": "u002-07",
+    "unit": 2,
+    "q": "I ___ I won't be late again.",
+    "options": [
+      "'m promising",
+      "promise",
+      "promised",
+      "promises"
+    ],
+    "answer": "promise",
+    "explainUz": "Gapirayotgan paytda va'da berish (I promise, I agree) present simple bilan aytiladi."
+  },
+  {
+    "id": "u002-08",
+    "unit": 2,
+    "q": "'Shall we take a taxi?' 'No, I ___ we walk. It's only ten minutes.'",
+    "options": [
+      "'m suggesting",
+      "suggests",
+      "suggest",
+      "suggested"
+    ],
+    "answer": "suggest",
+    "explainUz": "Taklif qilish harakatining oʻzi – I suggest; bunday fe'llar present simple da ishlatiladi."
+  },
+  {
+    "id": "u002-09",
+    "unit": 2,
+    "q": "My aunt ___ her car every Sunday morning.",
+    "options": [
+      "washes",
+      "washs",
+      "is washing",
+      "wash"
+    ],
+    "answer": "washes",
+    "explainUz": "Takrorlanadigan odat (every Sunday) – present simple; -sh bilan tugagan fe'lga -es qoʻshiladi."
+  },
+  {
+    "id": "u002-10",
+    "unit": 2,
+    "q": "My grandparents ___ TV in the evenings; they read instead.",
+    "options": [
+      "don't watch",
+      "doesn't watch",
+      "aren't watching",
+      "not watch"
+    ],
+    "answer": "don't watch",
+    "explainUz": "Odat haqida inkor: they + don't + fe'l. \"Grandparents\" koʻplik, shuning uchun don't."
+  },
+  {
+    "id": "u002-11",
+    "unit": 2,
+    "q": "___ this train go to Samarkand?",
+    "options": [
+      "Does",
+      "Do",
+      "Is",
+      "Has"
+    ],
+    "answer": "Does",
+    "explainUz": "Present simple soʻrogʻi: Does + it (this train) + fe'lning asosiy shakli (go)."
+  },
+  {
+    "id": "u002-12",
+    "unit": 2,
+    "q": "How much ___ it cost to send a parcel to Tashkent?",
+    "options": [
+      "do",
+      "is",
+      "has",
+      "does"
+    ],
+    "answer": "does",
+    "explainUz": "Narx – umumiy fakt; \"it\" bilan present simple soʻroq gapda \"does\" ishlatiladi."
+  },
+  {
+    "id": "u003-01",
+    "unit": 3,
+    "q": "'Where's Sardor?' 'In the kitchen. He ___ dinner.'",
+    "options": [
+      "cooks",
+      "is cooking",
+      "cook",
+      "cooking"
+    ],
+    "answer": "is cooking",
+    "explainUz": "U hozir oshxonada ovqat pishirmoqda – ayni paytdagi ish, shuning uchun present continuous."
+  },
+  {
+    "id": "u003-02",
+    "unit": 3,
+    "q": "My mum ___ plov for the whole family every Friday.",
+    "options": [
+      "is cooking",
+      "cooks",
+      "cook",
+      "cooking"
+    ],
+    "answer": "cooks",
+    "explainUz": "Har juma takrorlanadigan odat present simple bilan ifodalanadi."
+  },
+  {
+    "id": "u003-03",
+    "unit": 3,
+    "q": "I ___ with friends until I find a flat of my own.",
+    "options": [
+      "'m living",
+      "live",
+      "lives",
+      "lived"
+    ],
+    "answer": "'m living",
+    "explainUz": "Vaqtinchalik holat (oʻz uyimni topgunimcha) – present continuous."
+  },
+  {
+    "id": "u003-04",
+    "unit": 3,
+    "q": "My parents ___ in a small village near Bukhara. They've never wanted to move.",
+    "options": [
+      "are living",
+      "live",
+      "lives",
+      "living"
+    ],
+    "answer": "live",
+    "explainUz": "Doimiy holat uchun present simple ishlatiladi; ular u yerda doim yashashadi."
+  },
+  {
+    "id": "u003-05",
+    "unit": 3,
+    "q": "Can you hear that noise? Someone ___ the piano upstairs.",
+    "options": [
+      "plays",
+      "play",
+      "is playing",
+      "played"
+    ],
+    "answer": "is playing",
+    "explainUz": "Hozir eshitilayotgan ovoz – ayni paytdagi harakat, present continuous."
+  },
+  {
+    "id": "u003-06",
+    "unit": 3,
+    "q": "'___ you speak any other languages?' 'Yes, Russian and a little Turkish.'",
+    "options": [
+      "Are",
+      "Does",
+      "Do",
+      "Is"
+    ],
+    "answer": "Do",
+    "explainUz": "Qobiliyat va umumiy holat haqida soʻrashda present simple: Do you speak…?"
+  },
+  {
+    "id": "u003-07",
+    "unit": 3,
+    "q": "He's always ___ my pen without asking. It drives me crazy.",
+    "options": [
+      "take",
+      "taking",
+      "takes",
+      "took"
+    ],
+    "answer": "taking",
+    "explainUz": "\"always\" + present continuous – kishini asabiylashtiradigan, tez-tez takrorlanadigan ishni bildiradi."
+  },
+  {
+    "id": "u003-08",
+    "unit": 3,
+    "q": "The Thames ___ through London.",
+    "options": [
+      "is flowing",
+      "flows",
+      "flow",
+      "flowed"
+    ],
+    "answer": "flows",
+    "explainUz": "Daryoning qayerdan oqishi – doimiy fakt, present simple."
+  },
+  {
+    "id": "u003-09",
+    "unit": 3,
+    "q": "'Are you busy?' 'Not really. I ___ anything important.'",
+    "options": [
+      "don't do",
+      "doesn't do",
+      "not do",
+      "'m not doing"
+    ],
+    "answer": "'m not doing",
+    "explainUz": "Savol hozirgi payt haqida (Are you busy?), shuning uchun javob ham present continuous."
+  },
+  {
+    "id": "u003-10",
+    "unit": 3,
+    "q": "Usually I drive to work, but this week I ___ the bus.",
+    "options": [
+      "'m taking",
+      "take",
+      "takes",
+      "taking"
+    ],
+    "answer": "'m taking",
+    "explainUz": "\"Usually\" doimiy odat, \"this week\" esa vaqtinchalik holat – vaqtinchalik ish uchun present continuous."
+  },
+  {
+    "id": "u003-11",
+    "unit": 3,
+    "q": "What ___ you usually do at weekends these days?",
+    "options": [
+      "are",
+      "did",
+      "do",
+      "have"
+    ],
+    "answer": "do",
+    "explainUz": "\"usually\" odatni bildiradi – present simple soʻrogʻi: What do you usually do?"
+  },
+  {
+    "id": "u003-12",
+    "unit": 3,
+    "q": "Why ___ at me like that? Have I said something wrong?",
+    "options": [
+      "do you look",
+      "you look",
+      "are you looking",
+      "you are looking"
+    ],
+    "answer": "are you looking",
+    "explainUz": "Gapirish paytida boʻlayotgan harakat: soʻroqda are + you + -ing tartibi."
+  },
+  {
+    "id": "u004-01",
+    "unit": 4,
+    "q": "I ___ what you mean, but I don't agree.",
+    "options": [
+      "'m understanding",
+      "understands",
+      "am understand",
+      "understand"
+    ],
+    "answer": "understand",
+    "explainUz": "\"understand\" – holat fe'li, odatda continuous shaklda ishlatilmaydi."
+  },
+  {
+    "id": "u004-02",
+    "unit": 4,
+    "q": "This bag ___ to my brother, not to me.",
+    "options": [
+      "is belonging",
+      "belong",
+      "belongs",
+      "belonging"
+    ],
+    "answer": "belongs",
+    "explainUz": "\"belong\" egalikni bildiradigan holat fe'li, shuning uchun present simple."
+  },
+  {
+    "id": "u004-03",
+    "unit": 4,
+    "q": "'You look worried. What ___ about?' 'My exam tomorrow.'",
+    "options": [
+      "do you think",
+      "are you thinking",
+      "you think",
+      "think you"
+    ],
+    "answer": "are you thinking",
+    "explainUz": "\"think about\" = oʻylab turmoq (jarayon) – bu ma'noda continuous ishlatiladi."
+  },
+  {
+    "id": "u004-04",
+    "unit": 4,
+    "q": "I ___ this film is too long. What's your opinion?",
+    "options": [
+      "'m thinking",
+      "thinks",
+      "think",
+      "am think"
+    ],
+    "answer": "think",
+    "explainUz": "\"think\" fikr bildirish (= believe) ma'nosida continuous boʻlmaydi."
+  },
+  {
+    "id": "u004-05",
+    "unit": 4,
+    "q": "I ___ of selling my car. Do you want to buy it?",
+    "options": [
+      "think",
+      "'m thinking",
+      "thinks",
+      "am think"
+    ],
+    "answer": "'m thinking",
+    "explainUz": "\"think of/about doing\" = hozir koʻrib chiqyapman, rejalashtiryapman – bu ma'noda continuous mumkin."
+  },
+  {
+    "id": "u004-06",
+    "unit": 4,
+    "q": "This soup ___ delicious. What's in it?",
+    "options": [
+      "is tasting",
+      "tastes",
+      "taste",
+      "tasting"
+    ],
+    "answer": "tastes",
+    "explainUz": "\"taste\" = ta'mi bor (holat) ma'nosida present simple ishlatiladi."
+  },
+  {
+    "id": "u004-07",
+    "unit": 4,
+    "q": "Right now the chef ___ the sauce to see if it needs more salt.",
+    "options": [
+      "tastes",
+      "taste",
+      "is tasting",
+      "tasting"
+    ],
+    "answer": "is tasting",
+    "explainUz": "\"taste\" = tatib koʻrmoq (harakat) ma'nosida continuous boʻla oladi; \"right now\" bunga ishora."
+  },
+  {
+    "id": "u004-08",
+    "unit": 4,
+    "q": "We ___ a car at the moment, so we use public transport.",
+    "options": [
+      "don't have",
+      "aren't having",
+      "doesn't have",
+      "not have"
+    ],
+    "answer": "don't have",
+    "explainUz": "\"have\" = egalik qilmoq ma'nosida continuous shaklda ishlatilmaydi."
+  },
+  {
+    "id": "u004-09",
+    "unit": 4,
+    "q": "We ___ a great time here in Samarkand. Wish you were here!",
+    "options": [
+      "have",
+      "'re having",
+      "has",
+      "had"
+    ],
+    "answer": "'re having",
+    "explainUz": "\"have a good time\" – harakat ma'nosida, hozir davom etayotgani uchun continuous mumkin."
+  },
+  {
+    "id": "u004-10",
+    "unit": 4,
+    "q": "I can't understand why he ___ so unfriendly today. He's normally very nice.",
+    "options": [
+      "'s being",
+      "be",
+      "being",
+      "does be"
+    ],
+    "answer": "'s being",
+    "explainUz": "\"is being\" – kimdir aynan hozir oʻzini qandaydir tutayotganini bildiradi (odatda unday emas)."
+  },
+  {
+    "id": "u004-11",
+    "unit": 4,
+    "q": "I ___ what you mean now. Thanks for explaining.",
+    "options": [
+      "'m seeing",
+      "see",
+      "sees",
+      "am see"
+    ],
+    "answer": "see",
+    "explainUz": "\"see\" = tushunmoq ma'nosida holat fe'li, continuous ishlatilmaydi."
+  },
+  {
+    "id": "u004-12",
+    "unit": 4,
+    "q": "I ___ some help with this box. It's too heavy.",
+    "options": [
+      "need",
+      "'m needing",
+      "needs",
+      "am need"
+    ],
+    "answer": "need",
+    "explainUz": "\"need\" – holat fe'li, odatda present simple da qoladi."
+  },
+  {
+    "id": "u005-01",
+    "unit": 5,
+    "q": "Last night we ___ to the cinema and saw a comedy.",
+    "options": [
+      "go",
+      "have gone",
+      "were going",
+      "went"
+    ],
+    "answer": "went",
+    "explainUz": "Tugagan oʻtgan vaqtdagi ish (last night) – past simple; \"go\" ning oʻtgan shakli \"went\"."
+  },
+  {
+    "id": "u005-02",
+    "unit": 5,
+    "q": "Alisher Navoi ___ his famous poems in the 15th century.",
+    "options": [
+      "writes",
+      "has written",
+      "wrote",
+      "was writing"
+    ],
+    "answer": "wrote",
+    "explainUz": "Tugagan oʻtgan davr (15-asr) haqida past simple ishlatiladi; \"write – wrote\"."
+  },
+  {
+    "id": "u005-03",
+    "unit": 5,
+    "q": "I ___ my keys this morning, so I couldn't get into the house.",
+    "options": [
+      "losed",
+      "lost",
+      "have lost",
+      "lose"
+    ],
+    "answer": "lost",
+    "explainUz": "Oʻtgan voqealar ketma-ketligi past simple bilan; \"lose\" notoʻgʻri fe'l: lost."
+  },
+  {
+    "id": "u005-04",
+    "unit": 5,
+    "q": "___ you enjoy the party on Saturday?",
+    "options": [
+      "Did",
+      "Were",
+      "Do",
+      "Have"
+    ],
+    "answer": "Did",
+    "explainUz": "Past simple soʻroq gapi: Did + ega + fe'lning asosiy shakli (enjoy)."
+  },
+  {
+    "id": "u005-05",
+    "unit": 5,
+    "q": "She ___ a word during the whole meeting.",
+    "options": [
+      "didn't say",
+      "didn't said",
+      "not said",
+      "wasn't say"
+    ],
+    "answer": "didn't say",
+    "explainUz": "Past simple inkor: didn't + asosiy shakl. \"didn't\" dan keyin fe'l oʻzgarmaydi."
+  },
+  {
+    "id": "u005-06",
+    "unit": 5,
+    "q": "When ___ your grandparents get married?",
+    "options": [
+      "did",
+      "were",
+      "have",
+      "do"
+    ],
+    "answer": "did",
+    "explainUz": "\"When\" bilan aniq oʻtgan vaqt soʻraladi – Did + asosiy fe'l (get)."
+  },
+  {
+    "id": "u005-07",
+    "unit": 5,
+    "q": "The weather was terrible, so we ___ at home all weekend.",
+    "options": [
+      "stayed",
+      "stay",
+      "have stayed",
+      "were stay"
+    ],
+    "answer": "stayed",
+    "explainUz": "Oʻtgan dam olish kunlari – tugagan vaqt; toʻgʻri fe'lga -ed qoʻshiladi."
+  },
+  {
+    "id": "u005-08",
+    "unit": 5,
+    "q": "I ___ tired, so I went to bed early.",
+    "options": [
+      "was",
+      "were",
+      "did",
+      "am"
+    ],
+    "answer": "was",
+    "explainUz": "\"be\" ning past simple shakli: I/he/she/it – was."
+  },
+  {
+    "id": "u005-09",
+    "unit": 5,
+    "q": "My phone ___ 300 dollars when I bought it.",
+    "options": [
+      "costed",
+      "costs",
+      "cost",
+      "has cost"
+    ],
+    "answer": "cost",
+    "explainUz": "\"cost\" – notoʻgʻri fe'l, oʻtgan shakli ham \"cost\"."
+  },
+  {
+    "id": "u005-10",
+    "unit": 5,
+    "q": "They ___ the match yesterday because their best player was injured.",
+    "options": [
+      "lost",
+      "lose",
+      "loosed",
+      "have lost"
+    ],
+    "answer": "lost",
+    "explainUz": "\"Yesterday\" – tugagan vaqt, past simple; lose – lost."
+  },
+  {
+    "id": "u005-11",
+    "unit": 5,
+    "q": "Where ___ you yesterday afternoon? I called you twice.",
+    "options": [
+      "did",
+      "was",
+      "were",
+      "have"
+    ],
+    "answer": "were",
+    "explainUz": "\"be\" bilan soʻroqda \"did\" kerak emas: Where were you? (you – were)."
+  },
+  {
+    "id": "u005-12",
+    "unit": 5,
+    "q": "Last night I ___ a strange noise downstairs.",
+    "options": [
+      "heared",
+      "hear",
+      "have heard",
+      "heard"
+    ],
+    "answer": "heard",
+    "explainUz": "\"hear\" notoʻgʻri fe'l: hear – heard; \"last night\" past simple talab qiladi."
+  },
+  {
+    "id": "u006-01",
+    "unit": 6,
+    "q": "'I called you at eight last night, but you didn't answer.' 'Sorry, I ___ a shower.'",
+    "options": [
+      "was having",
+      "have",
+      "am having",
+      "have had"
+    ],
+    "answer": "was having",
+    "explainUz": "Oʻtgan paytdagi aniq vaqtda (soat 8 da) jarayon oʻrtasida boʻlgan ish – past continuous."
+  },
+  {
+    "id": "u006-02",
+    "unit": 6,
+    "q": "While I ___ to work, I saw an accident.",
+    "options": [
+      "drive",
+      "was driving",
+      "am driving",
+      "have driven"
+    ],
+    "answer": "was driving",
+    "explainUz": "Uzoqroq davom etgan fon harakat past continuous; uni boʻlgan qisqa voqea past simple."
+  },
+  {
+    "id": "u006-03",
+    "unit": 6,
+    "q": "Our car ___ down while we were travelling to Fergana.",
+    "options": [
+      "was breaking",
+      "breaks",
+      "has broken",
+      "broke"
+    ],
+    "answer": "broke",
+    "explainUz": "Davom etayotgan jarayon ichida sodir boʻlgan qisqa voqea past simple bilan aytiladi."
+  },
+  {
+    "id": "u006-04",
+    "unit": 6,
+    "q": "The sun ___ and the birds were singing when we left the house.",
+    "options": [
+      "shines",
+      "was shining",
+      "has shone",
+      "shining"
+    ],
+    "answer": "was shining",
+    "explainUz": "Oʻtgan voqea fonida davom etayotgan holatlar past continuous bilan tasvirlanadi."
+  },
+  {
+    "id": "u006-05",
+    "unit": 6,
+    "q": "What ___ you doing at this time yesterday?",
+    "options": [
+      "did",
+      "was",
+      "were",
+      "are"
+    ],
+    "answer": "were",
+    "explainUz": "Kechagi aniq vaqtda davom etgan ish haqida soʻroq: were + you + -ing."
+  },
+  {
+    "id": "u006-06",
+    "unit": 6,
+    "q": "Dilnoza ___ her ankle while she was playing tennis.",
+    "options": [
+      "hurt",
+      "was hurting",
+      "hurts",
+      "has hurt"
+    ],
+    "answer": "hurt",
+    "explainUz": "Tennis oʻynash – jarayon; toʻpiq jarohati – shu jarayonda yuz bergan qisqa voqea (past simple)."
+  },
+  {
+    "id": "u006-07",
+    "unit": 6,
+    "q": "We ___ TV when suddenly the lights went out.",
+    "options": [
+      "watched",
+      "watch",
+      "are watching",
+      "were watching"
+    ],
+    "answer": "were watching",
+    "explainUz": "Chiroq oʻchgan paytda biz televizor koʻrish jarayonida edik – past continuous."
+  },
+  {
+    "id": "u006-08",
+    "unit": 6,
+    "q": "I saw you in the park yesterday. You ___ with a tall man.",
+    "options": [
+      "was walking",
+      "were walking",
+      "walk",
+      "are walking"
+    ],
+    "answer": "were walking",
+    "explainUz": "Koʻrgan paytimda davom etayotgan harakat – past continuous; \"you\" bilan \"were\"."
+  },
+  {
+    "id": "u006-09",
+    "unit": 6,
+    "q": "When Bekzod saw the spider, he ___ out of the room.",
+    "options": [
+      "was running",
+      "ran",
+      "runs",
+      "has run"
+    ],
+    "answer": "ran",
+    "explainUz": "Biri ikkinchisidan keyin sodir boʻlgan voqealar ketma-ketligi past simple bilan aytiladi."
+  },
+  {
+    "id": "u006-10",
+    "unit": 6,
+    "q": "It ___ heavily when we got up, so we stayed in.",
+    "options": [
+      "rains",
+      "has rained",
+      "was raining",
+      "is raining"
+    ],
+    "answer": "was raining",
+    "explainUz": "Biz turgan paytda yomgʻir allaqachon yogʻayotgan edi – past continuous."
+  },
+  {
+    "id": "u006-11",
+    "unit": 6,
+    "q": "Sorry, what did you say? I ___ .",
+    "options": [
+      "didn't listened",
+      "don't listen",
+      "wasn't listening",
+      "weren't listening"
+    ],
+    "answer": "wasn't listening",
+    "explainUz": "Gapirgan paytingizda tinglash jarayonida emasdim – past continuous inkori; \"I\" bilan \"wasn't\"."
+  },
+  {
+    "id": "u006-12",
+    "unit": 6,
+    "q": "Where were you going when I ___ you this morning?",
+    "options": [
+      "saw",
+      "was seeing",
+      "see",
+      "have seen"
+    ],
+    "answer": "saw",
+    "explainUz": "Koʻrish – qisqa, bir lahzalik voqea, u past simple bilan; \"see\" odatda continuous boʻlmaydi."
+  },
+  {
+    "id": "u007-01",
+    "unit": 7,
+    "q": "I ___ my wallet. Can you lend me some money?",
+    "options": [
+      "'ve lost",
+      "'m losing",
+      "was losing",
+      "lose"
+    ],
+    "answer": "'ve lost",
+    "explainUz": "Oʻtgan harakatning natijasi hozir ham bor (hamyon hozir yoʻq) – present perfect."
+  },
+  {
+    "id": "u007-02",
+    "unit": 7,
+    "q": "'Is Jasur here?' 'No, he ___ out. He'll be back in an hour.'",
+    "options": [
+      "'s gone",
+      "'s been",
+      "goes",
+      "'s going"
+    ],
+    "answer": "'s gone",
+    "explainUz": "\"has gone\" – ketgan va hali qaytmagan; \"has been\" esa borib qaytganni bildiradi."
+  },
+  {
+    "id": "u007-03",
+    "unit": 7,
+    "q": "'Where have you been?' 'I ___ to the supermarket. I've bought some bread.'",
+    "options": [
+      "'ve gone",
+      "go",
+      "'m going",
+      "'ve been"
+    ],
+    "answer": "'ve been",
+    "explainUz": "Borib, endi qaytib kelgan boʻlsa \"have been (to)\" ishlatiladi."
+  },
+  {
+    "id": "u007-04",
+    "unit": 7,
+    "q": "I haven't finished my homework ___ .",
+    "options": [
+      "already",
+      "just",
+      "still",
+      "yet"
+    ],
+    "answer": "yet",
+    "explainUz": "\"yet\" inkor va soʻroq gaplarda, gap oxirida keladi: hali ham emas."
+  },
+  {
+    "id": "u007-05",
+    "unit": 7,
+    "q": "'Would you like something to eat?' 'No, thanks. I've ___ had lunch.'",
+    "options": [
+      "yet",
+      "ever",
+      "just",
+      "still"
+    ],
+    "answer": "just",
+    "explainUz": "\"just\" = hozirgina; present perfect bilan have va fe'l oraligʻida keladi."
+  },
+  {
+    "id": "u007-06",
+    "unit": 7,
+    "q": "Don't worry about the tickets. I've ___ bought them.",
+    "options": [
+      "already",
+      "yet",
+      "ever",
+      "since"
+    ],
+    "answer": "already",
+    "explainUz": "\"already\" – kutilganidan oldin bajarilganini bildiradi, have va fe'l oraligʻida turadi."
+  },
+  {
+    "id": "u007-07",
+    "unit": 7,
+    "q": "The road is closed because there ___ an accident.",
+    "options": [
+      "is",
+      "has been",
+      "have been",
+      "be"
+    ],
+    "answer": "has been",
+    "explainUz": "Yaqinda boʻlgan voqea natijasi hozir koʻrinmoqda – present perfect; \"an accident\" birlik, shuning uchun has."
+  },
+  {
+    "id": "u007-08",
+    "unit": 7,
+    "q": "Look! Somebody ___ the window.",
+    "options": [
+      "breaks",
+      "has broke",
+      "had broken",
+      "has broken"
+    ],
+    "answer": "has broken",
+    "explainUz": "Natija hozir koʻrinib turibdi – present perfect: has + V3 (broken)."
+  },
+  {
+    "id": "u007-09",
+    "unit": 7,
+    "q": "My English ___ a lot since I moved to London.",
+    "options": [
+      "improves",
+      "is improving",
+      "has improved",
+      "improved"
+    ],
+    "answer": "has improved",
+    "explainUz": "\"since\" bilan oʻtmishdan hozirgacha boʻlgan oʻzgarish present perfect bilan aytiladi."
+  },
+  {
+    "id": "u007-10",
+    "unit": 7,
+    "q": "Has Anvar ___ yet? I need to talk to him.",
+    "options": [
+      "arrive",
+      "arriving",
+      "arrived",
+      "arrives"
+    ],
+    "answer": "arrived",
+    "explainUz": "Present perfect: has + fe'lning uchinchi shakli (past participle)."
+  },
+  {
+    "id": "u007-11",
+    "unit": 7,
+    "q": "Oh no! I ___ my coffee all over my laptop.",
+    "options": [
+      "'ve spilt",
+      "spill",
+      "'m spilling",
+      "had spilt"
+    ],
+    "answer": "'ve spilt",
+    "explainUz": "Hozirgina boʻlgan, natijasi koʻrinib turgan voqea – present perfect."
+  },
+  {
+    "id": "u007-12",
+    "unit": 7,
+    "q": "'Is it still raining?' 'No, it ___ .'",
+    "options": [
+      "'s stopped",
+      "stops",
+      "'s stopping",
+      "had stopped"
+    ],
+    "answer": "'s stopped",
+    "explainUz": "Yomgʻir toʻxtagan va hozir yogʻmayapti – hozirgi natija, present perfect."
+  },
+  {
+    "id": "u008-01",
+    "unit": 8,
+    "q": "Have you ___ been to Japan?",
+    "options": [
+      "never",
+      "yet",
+      "ever",
+      "already"
+    ],
+    "answer": "ever",
+    "explainUz": "\"ever\" = hayotingizda biror marta; present perfect soʻroqlarida ishlatiladi."
+  },
+  {
+    "id": "u008-02",
+    "unit": 8,
+    "q": "This is the best pizza I ___ .",
+    "options": [
+      "'d ever eat",
+      "'ve ever eaten",
+      "'m ever eating",
+      "ever eat"
+    ],
+    "answer": "'ve ever eaten",
+    "explainUz": "Orttirma daraja (the best) dan keyin \"I've ever + V3\" ishlatiladi – shu paytgacha boʻlgan tajriba."
+  },
+  {
+    "id": "u008-03",
+    "unit": 8,
+    "q": "It's the first time she ___ a horse.",
+    "options": [
+      "rides",
+      "rode",
+      "is riding",
+      "'s ridden"
+    ],
+    "answer": "'s ridden",
+    "explainUz": "\"It's the first time…\" dan keyin present perfect keladi."
+  },
+  {
+    "id": "u008-04",
+    "unit": 8,
+    "q": "I ___ to the mountains before. This is my first trip there.",
+    "options": [
+      "never go",
+      "wasn't going",
+      "'m never",
+      "'ve never been"
+    ],
+    "answer": "'ve never been",
+    "explainUz": "Hayotdagi tajriba (hozirgacha hech qachon) present perfect + never bilan aytiladi."
+  },
+  {
+    "id": "u008-05",
+    "unit": 8,
+    "q": "I ___ much coffee today, just one cup.",
+    "options": [
+      "don't drink",
+      "wasn't drinking",
+      "haven't drunk",
+      "hasn't drunk"
+    ],
+    "answer": "haven't drunk",
+    "explainUz": "\"today\" hali tugamagan davr, shuning uchun present perfect."
+  },
+  {
+    "id": "u008-06",
+    "unit": 8,
+    "q": "We ___ three tests so far this term.",
+    "options": [
+      "had",
+      "have",
+      "'ve had",
+      "are having"
+    ],
+    "answer": "'ve had",
+    "explainUz": "\"so far\" – hozirgacha; tugamagan davr (this term) bilan present perfect ishlatiladi."
+  },
+  {
+    "id": "u008-07",
+    "unit": 8,
+    "q": "There have been a lot of changes in the company in the ___ few years.",
+    "options": [
+      "next",
+      "ago",
+      "last",
+      "since"
+    ],
+    "answer": "last",
+    "explainUz": "\"in the last few years\" – hozirgacha davom etgan davr, present perfect bilan ishlatiladi."
+  },
+  {
+    "id": "u008-08",
+    "unit": 8,
+    "q": "'Have you ever ridden a camel?' 'No, ___ .'",
+    "options": [
+      "ever",
+      "yet",
+      "already",
+      "never"
+    ],
+    "answer": "never",
+    "explainUz": "Qisqa inkor javobda \"No, never\" = hech qachon."
+  },
+  {
+    "id": "u008-09",
+    "unit": 8,
+    "q": "She has written two books ___ far.",
+    "options": [
+      "yet",
+      "still",
+      "so",
+      "ever"
+    ],
+    "answer": "so",
+    "explainUz": "\"so far\" = hozirgacha; present perfect bilan keladi."
+  },
+  {
+    "id": "u008-10",
+    "unit": 8,
+    "q": "I ___ Dilshod recently. Is he OK?",
+    "options": [
+      "don't see",
+      "wasn't seeing",
+      "haven't seen",
+      "not see"
+    ],
+    "answer": "haven't seen",
+    "explainUz": "\"recently\" yaqin oʻtmishdan hozirgacha boʻlgan davrni bildiradi – present perfect."
+  },
+  {
+    "id": "u008-11",
+    "unit": 8,
+    "q": "How many times ___ you been to Samarkand?",
+    "options": [
+      "did",
+      "have",
+      "are",
+      "were"
+    ],
+    "answer": "have",
+    "explainUz": "Hayotda necha marta boʻlganini soʻrash – present perfect: have + been."
+  },
+  {
+    "id": "u008-12",
+    "unit": 8,
+    "q": "It's the third time he ___ his phone this year!",
+    "options": [
+      "'s lost",
+      "loses",
+      "is losing",
+      "lose"
+    ],
+    "answer": "'s lost",
+    "explainUz": "\"It's the second/third time…\" dan keyin present perfect ishlatiladi."
+  },
+  {
+    "id": "u009-01",
+    "unit": 9,
+    "q": "Your eyes are red. ___ you been crying?",
+    "options": [
+      "Are",
+      "Did",
+      "Were",
+      "Have"
+    ],
+    "answer": "Have",
+    "explainUz": "Yaqinda tugagan, izi hozir koʻrinadigan jarayon – present perfect continuous: have + been + -ing."
+  },
+  {
+    "id": "u009-02",
+    "unit": 9,
+    "q": "I'm out of breath because I ___ .",
+    "options": [
+      "'m running",
+      "run",
+      "have run",
+      "'ve been running"
+    ],
+    "answer": "'ve been running",
+    "explainUz": "Hozirgina tugagan jarayonning natijasi (nafas qisishi) bor – present perfect continuous."
+  },
+  {
+    "id": "u009-03",
+    "unit": 9,
+    "q": "It ___ for hours. The streets are flooded.",
+    "options": [
+      "rains",
+      "'s been raining",
+      "'s raining",
+      "was raining"
+    ],
+    "answer": "'s been raining",
+    "explainUz": "\"for hours\" – oʻtmishda boshlanib, hozirgacha davom etgan jarayon: has been + -ing."
+  },
+  {
+    "id": "u009-04",
+    "unit": 9,
+    "q": "How long ___ you been learning English?",
+    "options": [
+      "have",
+      "are",
+      "did",
+      "do"
+    ],
+    "answer": "have",
+    "explainUz": "\"How long\" bilan hozirgacha davom etayotgan jarayon haqida: have + you + been + -ing."
+  },
+  {
+    "id": "u009-05",
+    "unit": 9,
+    "q": "She ___ in this café since she left school.",
+    "options": [
+      "works",
+      "is working",
+      "'s been working",
+      "worked"
+    ],
+    "answer": "'s been working",
+    "explainUz": "\"since\" bilan hozirgacha davom etayotgan ish uchun present perfect continuous ishlatiladi."
+  },
+  {
+    "id": "u009-06",
+    "unit": 9,
+    "q": "We've been waiting ___ forty minutes. Where is the bus?",
+    "options": [
+      "since",
+      "during",
+      "from",
+      "for"
+    ],
+    "answer": "for",
+    "explainUz": "Davomiylik (qancha vaqt) uchun \"for\" ishlatiladi."
+  },
+  {
+    "id": "u009-07",
+    "unit": 9,
+    "q": "I've been looking for my glasses ___ breakfast.",
+    "options": [
+      "since",
+      "for",
+      "ago",
+      "from"
+    ],
+    "answer": "since",
+    "explainUz": "Boshlangan nuqta (nonushtadan beri) uchun \"since\" ishlatiladi."
+  },
+  {
+    "id": "u009-08",
+    "unit": 9,
+    "q": "Why are your clothes so dirty? What ___ doing?",
+    "options": [
+      "had you",
+      "do you",
+      "have you been",
+      "you've been"
+    ],
+    "answer": "have you been",
+    "explainUz": "Kiyim iflos – yaqinda davom etgan ishning izi; soʻroqda have + you + been + -ing."
+  },
+  {
+    "id": "u009-09",
+    "unit": 9,
+    "q": "The phone ___ all morning. Why doesn't anyone answer it?",
+    "options": [
+      "rings",
+      "has been ringing",
+      "rang",
+      "is ring"
+    ],
+    "answer": "has been ringing",
+    "explainUz": "\"all morning\" – hozirgacha uzluksiz davom etayotgan jarayon: has been + -ing."
+  },
+  {
+    "id": "u009-10",
+    "unit": 9,
+    "q": "Laylo ___ Spanish for two years, so she can speak quite well.",
+    "options": [
+      "learns",
+      "is learning",
+      "has been learning",
+      "have been learning"
+    ],
+    "answer": "has been learning",
+    "explainUz": "Ikki yildan beri hozirgacha davom etayotgan jarayon; \"she\" bilan has been + -ing."
+  },
+  {
+    "id": "u009-11",
+    "unit": 9,
+    "q": "My back hurts. I ___ in the garden all afternoon.",
+    "options": [
+      "work",
+      "'ve been working",
+      "'m working",
+      "'d work"
+    ],
+    "answer": "'ve been working",
+    "explainUz": "Hozirgina tugagan uzoq ish va uning natijasi (bel ogʻrigʻi) – present perfect continuous."
+  },
+  {
+    "id": "u009-12",
+    "unit": 9,
+    "q": "Aziz ___ football every Sunday since he was ten.",
+    "options": [
+      "has been playing",
+      "plays",
+      "is playing",
+      "played"
+    ],
+    "answer": "has been playing",
+    "explainUz": "Oʻtmishdan beri takrorlanib kelayotgan ish \"since\" bilan present perfect continuous da aytiladi."
+  },
+  {
+    "id": "u010-01",
+    "unit": 10,
+    "q": "I ___ this book all week, but I haven't finished it.",
+    "options": [
+      "'ve been reading",
+      "'ve read",
+      "'d read",
+      "'m reading"
+    ],
+    "answer": "'ve been reading",
+    "explainUz": "Ish tugamagan, jarayon muhim – present perfect continuous."
+  },
+  {
+    "id": "u010-02",
+    "unit": 10,
+    "q": "I ___ three chapters of the book today.",
+    "options": [
+      "'ve been reading",
+      "'m reading",
+      "'d been reading",
+      "'ve read"
+    ],
+    "answer": "'ve read",
+    "explainUz": "Nechta/qancha bajarilganini aytganda present perfect simple ishlatiladi."
+  },
+  {
+    "id": "u010-03",
+    "unit": 10,
+    "q": "How many cups of tea ___ today?",
+    "options": [
+      "have you been drinking",
+      "are you drinking",
+      "have you drunk",
+      "do you drink"
+    ],
+    "answer": "have you drunk",
+    "explainUz": "\"How many\" – miqdor soʻraladi, shuning uchun present perfect simple."
+  },
+  {
+    "id": "u010-04",
+    "unit": 10,
+    "q": "The walls are finally blue. I ___ them myself.",
+    "options": [
+      "'ve painted",
+      "'ve been painting",
+      "paint",
+      "'m painting"
+    ],
+    "answer": "'ve painted",
+    "explainUz": "Ish tugagan va natija muhim (devorlar endi koʻk) – present perfect simple."
+  },
+  {
+    "id": "u010-05",
+    "unit": 10,
+    "q": "Nigora ___ for her keys all morning, and she still hasn't found them.",
+    "options": [
+      "'s looked",
+      "looks",
+      "'s looking",
+      "'s been looking"
+    ],
+    "answer": "'s been looking",
+    "explainUz": "Uzoq davom etgan va hali natija bermagan jarayon – present perfect continuous."
+  },
+  {
+    "id": "u010-06",
+    "unit": 10,
+    "q": "Oh good, I ___ my keys! They were under the sofa.",
+    "options": [
+      "'ve been finding",
+      "'ve found",
+      "find",
+      "'m finding"
+    ],
+    "answer": "'ve found",
+    "explainUz": "\"find\" – bir lahzalik, tugagan harakat; natija muhim, shuning uchun present perfect simple."
+  },
+  {
+    "id": "u010-07",
+    "unit": 10,
+    "q": "I ___ Rustam for ten years. We were at school together.",
+    "options": [
+      "'ve been knowing",
+      "know",
+      "'ve known",
+      "'m knowing"
+    ],
+    "answer": "'ve known",
+    "explainUz": "\"know\" holat fe'li, continuous boʻlmaydi; hozirgacha davom etgan holat – present perfect simple."
+  },
+  {
+    "id": "u010-08",
+    "unit": 10,
+    "q": "How long ___ that bike? It looks new.",
+    "options": [
+      "have you been having",
+      "do you have",
+      "are you having",
+      "have you had"
+    ],
+    "answer": "have you had",
+    "explainUz": "\"have\" = egalik ma'nosida continuous boʻlmaydi; \"How long\" bilan present perfect simple."
+  },
+  {
+    "id": "u010-09",
+    "unit": 10,
+    "q": "How many games ___ so far?",
+    "options": [
+      "have they played",
+      "have they been playing",
+      "are they playing",
+      "do they play"
+    ],
+    "answer": "have they played",
+    "explainUz": "Nechta ekanini soʻrashda (how many) present perfect simple ishlatiladi."
+  },
+  {
+    "id": "u010-10",
+    "unit": 10,
+    "q": "I ___ a lot of emails this morning, about forty.",
+    "options": [
+      "'ve been writing",
+      "'ve written",
+      "write",
+      "'m writing"
+    ],
+    "answer": "'ve written",
+    "explainUz": "Natija va son (about forty) aytilganda present perfect simple kerak."
+  },
+  {
+    "id": "u010-11",
+    "unit": 10,
+    "q": "My brother ___ his driving test three times, but he hasn't passed yet.",
+    "options": [
+      "'s been taking",
+      "takes",
+      "'s taking",
+      "'s taken"
+    ],
+    "answer": "'s taken",
+    "explainUz": "Necha marta boʻlganini aytganda (three times) continuous emas, present perfect simple ishlatiladi."
+  },
+  {
+    "id": "u010-12",
+    "unit": 10,
+    "q": "She ___ the same pair of shoes for years. She loves them.",
+    "options": [
+      "'s been having",
+      "has",
+      "'s had",
+      "'s having"
+    ],
+    "answer": "'s had",
+    "explainUz": "Egalikni bildiruvchi \"have\" holat fe'li – present perfect simple (has had)."
+  },
+  {
+    "id": "u011-01",
+    "unit": 11,
+    "q": "We ___ married for ten years. Our anniversary is next month.",
+    "options": [
+      "are",
+      "were",
+      "be",
+      "'ve been"
+    ],
+    "answer": "'ve been",
+    "explainUz": "Oʻtmishda boshlanib hozirgacha davom etayotgan holat uchun \"for\" bilan present perfect kerak, present simple emas."
+  },
+  {
+    "id": "u011-02",
+    "unit": 11,
+    "q": "'How long ___ in Tashkent?' 'Since January.'",
+    "options": [
+      "do you live",
+      "are you living",
+      "did you live",
+      "have you lived"
+    ],
+    "answer": "have you lived",
+    "explainUz": "\"How long\" + hozirgacha davom etayotgan holat – present perfect, \"do you live\" emas."
+  },
+  {
+    "id": "u011-03",
+    "unit": 11,
+    "q": "I ___ Alisher since we were children.",
+    "options": [
+      "'ve known",
+      "know",
+      "'m knowing",
+      "knew"
+    ],
+    "answer": "'ve known",
+    "explainUz": "\"since\" bilan hozirgacha davom etayotgan holat – present perfect; \"know\" continuous boʻlmaydi."
+  },
+  {
+    "id": "u011-04",
+    "unit": 11,
+    "q": "She ___ that car for five years. It's time to buy a new one.",
+    "options": [
+      "'s had",
+      "has",
+      "'s having",
+      "had"
+    ],
+    "answer": "'s had",
+    "explainUz": "Mashina hali ham uniki – oʻtmishdan hozirgacha: present perfect (has had)."
+  },
+  {
+    "id": "u011-05",
+    "unit": 11,
+    "q": "I ___ to the cinema for ages. Let's go this weekend.",
+    "options": [
+      "didn't go",
+      "haven't been",
+      "don't go",
+      "wasn't"
+    ],
+    "answer": "haven't been",
+    "explainUz": "Uzoq vaqtdan beri boʻlmagan ish inkor present perfect + for bilan aytiladi."
+  },
+  {
+    "id": "u011-06",
+    "unit": 11,
+    "q": "How long ___ waiting for me? I'm sorry I'm late.",
+    "options": [
+      "have you been",
+      "are you",
+      "do you",
+      "were you"
+    ],
+    "answer": "have you been",
+    "explainUz": "Hozirgacha davom etgan kutish haqida soʻrash: How long have you been + -ing?"
+  },
+  {
+    "id": "u011-07",
+    "unit": 11,
+    "q": "My cousin is in hospital. He ___ there since Monday.",
+    "options": [
+      "is",
+      "was",
+      "be",
+      "'s been"
+    ],
+    "answer": "'s been",
+    "explainUz": "U hali ham kasalxonada; dushanbadan hozirgacha – present perfect (has been)."
+  },
+  {
+    "id": "u011-08",
+    "unit": 11,
+    "q": "I ___ meat for three years. I'm a vegetarian now.",
+    "options": [
+      "haven't eaten",
+      "don't eat",
+      "didn't eat",
+      "'m not eating"
+    ],
+    "answer": "haven't eaten",
+    "explainUz": "Uch yildan beri hozirgacha yemaslik – inkor present perfect + for."
+  },
+  {
+    "id": "u011-09",
+    "unit": 11,
+    "q": "Nobody ___ in that old house since 2015. It's empty.",
+    "options": [
+      "has lived",
+      "lives",
+      "lived",
+      "is living"
+    ],
+    "answer": "has lived",
+    "explainUz": "\"since 2015\" dan hozirgacha davom etayotgan holat – present perfect."
+  },
+  {
+    "id": "u011-10",
+    "unit": 11,
+    "q": "'I teach maths.' 'Oh really? How long ___ a teacher?'",
+    "options": [
+      "have you been",
+      "are you",
+      "do you be",
+      "were you"
+    ],
+    "answer": "have you been",
+    "explainUz": "Hozir ham oʻqituvchi; boshlanganidan beri qancha vaqt – How long have you been…?"
+  },
+  {
+    "id": "u011-11",
+    "unit": 11,
+    "q": "'Do you still live in Bukhara?' 'Yes, I ___ there all my life.'",
+    "options": [
+      "'ve lived",
+      "live",
+      "'m living",
+      "lived"
+    ],
+    "answer": "'ve lived",
+    "explainUz": "Butun umr va hozir ham – oʻtmishdan hozirgacha: present perfect."
+  },
+  {
+    "id": "u011-12",
+    "unit": 11,
+    "q": "I ___ to my old school friend for years. I wonder how she is.",
+    "options": [
+      "don't speak",
+      "didn't speak",
+      "'m not speaking",
+      "haven't spoken"
+    ],
+    "answer": "haven't spoken",
+    "explainUz": "Koʻp yillardan beri hozirgacha gaplashmaganman – inkor present perfect + for."
+  },
+  {
+    "id": "u012-01",
+    "unit": 12,
+    "q": "I've lived here ___ 2018.",
+    "options": [
+      "since",
+      "for",
+      "ago",
+      "from"
+    ],
+    "answer": "since",
+    "explainUz": "Boshlanish nuqtasi (yil, sana) bilan \"since\" ishlatiladi."
+  },
+  {
+    "id": "u012-02",
+    "unit": 12,
+    "q": "They've been friends ___ more than twenty years.",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    "answer": "for",
+    "explainUz": "Vaqt davomiyligi (qancha vaqt) bilan \"for\" ishlatiladi."
+  },
+  {
+    "id": "u012-03",
+    "unit": 12,
+    "q": "My grandfather died ten years ___ .",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "until"
+    ],
+    "answer": "ago",
+    "explainUz": "\"ago\" = hozirdan oldin; past simple bilan va vaqt miqdoridan keyin keladi."
+  },
+  {
+    "id": "u012-04",
+    "unit": 12,
+    "q": "'___ did you start your new job?' 'Last Monday.'",
+    "options": [
+      "How long",
+      "Since",
+      "For how long",
+      "When"
+    ],
+    "answer": "When",
+    "explainUz": "Aniq oʻtgan vaqt soʻralsa \"When…?\" + past simple ishlatiladi."
+  },
+  {
+    "id": "u012-05",
+    "unit": 12,
+    "q": "It's three years ___ I last saw Dilnoza.",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "when"
+    ],
+    "answer": "since",
+    "explainUz": "\"It's + vaqt + since + past simple\" – oxirgi marta qachondan beri oʻtganini bildiradi."
+  },
+  {
+    "id": "u012-06",
+    "unit": 12,
+    "q": "I haven't had a holiday ___ ages.",
+    "options": [
+      "since",
+      "ago",
+      "for",
+      "from"
+    ],
+    "answer": "for",
+    "explainUz": "\"ages\" – davomiylik, shuning uchun \"for ages\"."
+  },
+  {
+    "id": "u012-07",
+    "unit": 12,
+    "q": "'___ have you been working here?' 'About six months.'",
+    "options": [
+      "When",
+      "What time",
+      "How often",
+      "How long"
+    ],
+    "answer": "How long",
+    "explainUz": "Javob davomiylik (olti oy), shuning uchun \"How long\" + present perfect."
+  },
+  {
+    "id": "u012-08",
+    "unit": 12,
+    "q": "We've been waiting ___ half past six.",
+    "options": [
+      "since",
+      "for",
+      "from",
+      "ago"
+    ],
+    "answer": "since",
+    "explainUz": "Aniq vaqt nuqtasi (soat oltiyarim) bilan \"since\" ishlatiladi."
+  },
+  {
+    "id": "u012-09",
+    "unit": 12,
+    "q": "Malika has been ill ___ the weekend.",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "during"
+    ],
+    "answer": "since",
+    "explainUz": "\"the weekend\" bu yerda boshlanish nuqtasi – dam olish kunlaridan beri, ya'ni \"since\"."
+  },
+  {
+    "id": "u012-10",
+    "unit": 12,
+    "q": "We got married five years ago, so we've been married ___ five years.",
+    "options": [
+      "for",
+      "since",
+      "ago",
+      "from"
+    ],
+    "answer": "for",
+    "explainUz": "\"five years\" – davomiylik, present perfect bilan \"for\"."
+  },
+  {
+    "id": "u012-11",
+    "unit": 12,
+    "q": "When ___ Sardor and Lola get married?",
+    "options": [
+      "have",
+      "did",
+      "are",
+      "has"
+    ],
+    "answer": "did",
+    "explainUz": "\"When\" bilan present perfect emas, past simple ishlatiladi: When did…?"
+  },
+  {
+    "id": "u012-12",
+    "unit": 12,
+    "q": "How long is it ___ you had a day off?",
+    "options": [
+      "since",
+      "for",
+      "ago",
+      "when"
+    ],
+    "answer": "since",
+    "explainUz": "\"How long is it since…?\" – oxirgi marta qachon boʻlganidan beri qancha vaqt oʻtganini soʻraydi."
+  },
+  {
+    "id": "u013-01",
+    "unit": 13,
+    "q": "Ali ___ to Russia in 2019, but he came back last year.",
+    "options": [
+      "has gone",
+      "goes",
+      "has been going",
+      "went"
+    ],
+    "answer": "went",
+    "explainUz": "Tugagan oʻtgan vaqt (2019) va hozir natija yoʻq (qaytib kelgan) – past simple."
+  },
+  {
+    "id": "u013-02",
+    "unit": 13,
+    "q": "'Have you heard? Nodira ___ a new job!' 'Really? Where?'",
+    "options": [
+      "gets",
+      "'s got",
+      "was getting",
+      "had got"
+    ],
+    "answer": "'s got",
+    "explainUz": "Yangi xabar berishda Britaniya ingliz tilida present perfect ishlatiladi."
+  },
+  {
+    "id": "u013-03",
+    "unit": 13,
+    "q": "'Nodira has found a new job.' 'Really? Where ___ it?'",
+    "options": [
+      "has she found",
+      "does she find",
+      "is she finding",
+      "did she find"
+    ],
+    "answer": "did she find",
+    "explainUz": "Yangilik aytilgach, tafsilotlar (qayerda, qachon) haqida past simple ishlatiladi."
+  },
+  {
+    "id": "u013-04",
+    "unit": 13,
+    "q": "I can't get into my house. I ___ my keys.",
+    "options": [
+      "'ve lost",
+      "lose",
+      "'m losing",
+      "'d lost"
+    ],
+    "answer": "'ve lost",
+    "explainUz": "Natija hozir ham bor (uyga kira olmayapman) – present perfect."
+  },
+  {
+    "id": "u013-05",
+    "unit": 13,
+    "q": "I ___ my keys, but now I've found them.",
+    "options": [
+      "'ve lost",
+      "lose",
+      "lost",
+      "'m losing"
+    ],
+    "answer": "lost",
+    "explainUz": "Kalitlar topilgan – yoʻqolish holati hozir yoʻq, shuning uchun past simple."
+  },
+  {
+    "id": "u013-06",
+    "unit": 13,
+    "q": "The weather ___ terrible last week, but it's nice now.",
+    "options": [
+      "has been",
+      "is",
+      "had been",
+      "was"
+    ],
+    "answer": "was",
+    "explainUz": "\"last week\" – tugagan vaqt, past simple ishlatiladi."
+  },
+  {
+    "id": "u013-07",
+    "unit": 13,
+    "q": "'Where's your bike?' 'Someone ___ it last night.'",
+    "options": [
+      "has stolen",
+      "steals",
+      "was stealing",
+      "stole"
+    ],
+    "answer": "stole",
+    "explainUz": "\"last night\" kabi tugagan vaqt bilan present perfect emas, past simple kerak."
+  },
+  {
+    "id": "u013-08",
+    "unit": 13,
+    "q": "Thomas Edison ___ the light bulb.",
+    "options": [
+      "has invented",
+      "invented",
+      "invents",
+      "is inventing"
+    ],
+    "answer": "invented",
+    "explainUz": "Oʻtmishda tugagan, tarixiy fakt – past simple."
+  },
+  {
+    "id": "u013-09",
+    "unit": 13,
+    "q": "My sister ___ in Paris for five years when she was young.",
+    "options": [
+      "has lived",
+      "lived",
+      "lives",
+      "has been living"
+    ],
+    "answer": "lived",
+    "explainUz": "Davr oʻtmishda tugagan (when she was young) – past simple."
+  },
+  {
+    "id": "u013-10",
+    "unit": 13,
+    "q": "Prices ___ a lot since last year.",
+    "options": [
+      "went up",
+      "have gone up",
+      "go up",
+      "are going up"
+    ],
+    "answer": "have gone up",
+    "explainUz": "\"since\" oʻtmishdan hozirgacha bogʻlaydi – present perfect."
+  },
+  {
+    "id": "u013-11",
+    "unit": 13,
+    "q": "'The plane ___ .' 'Oh good. What time did it land?'",
+    "options": [
+      "has landed",
+      "lands",
+      "had landed",
+      "land"
+    ],
+    "answer": "has landed",
+    "explainUz": "Yangi xabar (natija hozir) – present perfect; keyingi tafsilot soʻrogʻi esa past simple da."
+  },
+  {
+    "id": "u013-12",
+    "unit": 13,
+    "q": "'Did you have a good holiday?' 'Yes, thanks. We ___ a lovely time.'",
+    "options": [
+      "have",
+      "'re having",
+      "had",
+      "'d have"
+    ],
+    "answer": "had",
+    "explainUz": "Ta'til tugagan, savol ham past simple da – javob ham past simple."
+  },
+  {
+    "id": "u014-01",
+    "unit": 14,
+    "q": "I ___ Farrukh yesterday at the bus stop.",
+    "options": [
+      "'ve seen",
+      "see",
+      "saw",
+      "'ve been seeing"
+    ],
+    "answer": "saw",
+    "explainUz": "\"yesterday\" – tugagan vaqt, present perfect bilan ishlatilmaydi; past simple."
+  },
+  {
+    "id": "u014-02",
+    "unit": 14,
+    "q": "What time ___ you get home last night?",
+    "options": [
+      "have",
+      "were",
+      "did",
+      "do"
+    ],
+    "answer": "did",
+    "explainUz": "\"What time\" va \"last night\" aniq oʻtgan vaqtni soʻraydi – past simple: did + fe'l."
+  },
+  {
+    "id": "u014-03",
+    "unit": 14,
+    "q": "(It's 4 p.m.) 'Have you seen Kamila today?' 'Yes, I ___ her this morning, but not since then.'",
+    "options": [
+      "saw",
+      "'ve seen",
+      "see",
+      "'d seen"
+    ],
+    "answer": "saw",
+    "explainUz": "Ertalab tugagan (hozir kunduzi soat 4), shuning uchun \"this morning\" bilan past simple."
+  },
+  {
+    "id": "u014-04",
+    "unit": 14,
+    "q": "I ___ much work today. I'm going to do more after lunch.",
+    "options": [
+      "haven't done",
+      "wasn't doing",
+      "don't do",
+      "hadn't done"
+    ],
+    "answer": "haven't done",
+    "explainUz": "\"today\" hali tugamagan (tushlikdan keyin yana ishlayman) – present perfect."
+  },
+  {
+    "id": "u014-05",
+    "unit": 14,
+    "q": "We ___ to Spain last summer.",
+    "options": [
+      "'ve been",
+      "'ve gone",
+      "went",
+      "go"
+    ],
+    "answer": "went",
+    "explainUz": "\"last summer\" – tugagan vaqt, past simple."
+  },
+  {
+    "id": "u014-06",
+    "unit": 14,
+    "q": "There ___ a lot of rain this year, and it's only March.",
+    "options": [
+      "was",
+      "is",
+      "had been",
+      "has been"
+    ],
+    "answer": "has been",
+    "explainUz": "\"this year\" hali tugamagan davr – present perfect."
+  },
+  {
+    "id": "u014-07",
+    "unit": 14,
+    "q": "My grandparents ___ married in 1965.",
+    "options": [
+      "got",
+      "have got",
+      "get",
+      "have been"
+    ],
+    "answer": "got",
+    "explainUz": "Aniq oʻtgan yil (1965) bilan past simple ishlatiladi."
+  },
+  {
+    "id": "u014-08",
+    "unit": 14,
+    "q": "Ben ___ in a bank for twenty years. Now he's retired.",
+    "options": [
+      "has worked",
+      "works",
+      "worked",
+      "has been working"
+    ],
+    "answer": "worked",
+    "explainUz": "Ish davri oʻtmishda tugagan (hozir nafaqada) – past simple + for."
+  },
+  {
+    "id": "u014-09",
+    "unit": 14,
+    "q": "___ to Khiva? I'm going there next month.",
+    "options": [
+      "Have you ever been",
+      "Were you ever",
+      "Had you ever been",
+      "Are you ever"
+    ],
+    "answer": "Have you ever been",
+    "explainUz": "Hayotdagi tajriba (hozirgacha) haqida soʻrash – Have you ever been…?"
+  },
+  {
+    "id": "u014-10",
+    "unit": 14,
+    "q": "I'm sorry I ___ to the party last Saturday. I was ill.",
+    "options": [
+      "didn't come",
+      "haven't come",
+      "don't come",
+      "haven't came"
+    ],
+    "answer": "didn't come",
+    "explainUz": "\"last Saturday\" – tugagan vaqt, past simple inkori."
+  },
+  {
+    "id": "u014-11",
+    "unit": 14,
+    "q": "When ___ the Second World War end?",
+    "options": [
+      "has",
+      "did",
+      "was",
+      "is"
+    ],
+    "answer": "did",
+    "explainUz": "\"When…?\" bilan aniq oʻtgan vaqt soʻraladi – past simple."
+  },
+  {
+    "id": "u014-12",
+    "unit": 14,
+    "q": "Tom ___ his job three weeks ago and he's still looking for a new one.",
+    "options": [
+      "has lost",
+      "lost",
+      "loses",
+      "was losing"
+    ],
+    "answer": "lost",
+    "explainUz": "\"ago\" bilan present perfect emas, past simple ishlatiladi."
+  },
+  {
+    "id": "u015-01",
+    "unit": 15,
+    "q": "When we got to the cinema, the film ___ already started.",
+    "options": [
+      "has",
+      "had",
+      "was",
+      "did"
+    ],
+    "answer": "had",
+    "explainUz": "Oʻtmishdagi bir voqeadan ham oldinroq boʻlgan ish – past perfect: had + V3."
+  },
+  {
+    "id": "u015-02",
+    "unit": 15,
+    "q": "I didn't recognise Javlon at first. He ___ a lot.",
+    "options": [
+      "had changed",
+      "has changed",
+      "was changing",
+      "changes"
+    ],
+    "answer": "had changed",
+    "explainUz": "U koʻrgan paytimdan oldin oʻzgargan edi – oʻtmishdan oldingi oʻtmish, past perfect."
+  },
+  {
+    "id": "u015-03",
+    "unit": 15,
+    "q": "When I arrived at the party, Lola wasn't there. She ___ home.",
+    "options": [
+      "has gone",
+      "goes",
+      "had gone",
+      "was go"
+    ],
+    "answer": "had gone",
+    "explainUz": "Men kelishimdan oldin u ketib boʻlgan edi – past perfect."
+  },
+  {
+    "id": "u015-04",
+    "unit": 15,
+    "q": "It was the first time I ___ snow.",
+    "options": [
+      "have seen",
+      "see",
+      "had seen",
+      "was seeing"
+    ],
+    "answer": "had seen",
+    "explainUz": "\"It was the first time…\" (oʻtgan zamon) dan keyin past perfect keladi."
+  },
+  {
+    "id": "u015-05",
+    "unit": 15,
+    "q": "The house was very quiet when I got home. Everybody ___ to bed.",
+    "options": [
+      "had gone",
+      "has gone",
+      "goes",
+      "have gone"
+    ],
+    "answer": "had gone",
+    "explainUz": "Uyga kelishimdan oldin hamma yotib boʻlgan edi – past perfect."
+  },
+  {
+    "id": "u015-06",
+    "unit": 15,
+    "q": "The man sitting next to me on the plane was nervous. He ___ before.",
+    "options": [
+      "didn't fly",
+      "hasn't flown",
+      "hadn't flown",
+      "doesn't fly"
+    ],
+    "answer": "hadn't flown",
+    "explainUz": "Oʻsha paytgacha boʻlgan tajriba (before) – past perfect inkori."
+  },
+  {
+    "id": "u015-07",
+    "unit": 15,
+    "q": "We were hungry because we ___ anything since breakfast.",
+    "options": [
+      "didn't eat",
+      "haven't eaten",
+      "don't eat",
+      "hadn't eaten"
+    ],
+    "answer": "hadn't eaten",
+    "explainUz": "Oʻtmishdagi holatdan (och edik) oldingi davr – past perfect."
+  },
+  {
+    "id": "u015-08",
+    "unit": 15,
+    "q": "By the time the police arrived, the thieves ___ .",
+    "options": [
+      "would escape",
+      "have escaped",
+      "escape",
+      "had escaped"
+    ],
+    "answer": "had escaped",
+    "explainUz": "\"By the time\" + oʻtgan voqea: undan oldin tugagan ish past perfect bilan aytiladi."
+  },
+  {
+    "id": "u015-09",
+    "unit": 15,
+    "q": "Karim told me he ___ the film twice before, so he didn't want to see it again.",
+    "options": [
+      "has seen",
+      "had seen",
+      "sees",
+      "was seeing"
+    ],
+    "answer": "had seen",
+    "explainUz": "Gapirgan paytidan oldingi tajriba – past perfect."
+  },
+  {
+    "id": "u015-10",
+    "unit": 15,
+    "q": "When I opened the fridge, I saw that someone ___ all the milk.",
+    "options": [
+      "has drunk",
+      "drinks",
+      "was drinking",
+      "had drunk"
+    ],
+    "answer": "had drunk",
+    "explainUz": "Muzlatkichni ochishimdan oldin sutni ichib boʻlishgan – past perfect."
+  },
+  {
+    "id": "u015-11",
+    "unit": 15,
+    "q": "I ___ to Bukhara before, so I knew my way around.",
+    "options": [
+      "had been",
+      "was",
+      "have been",
+      "am"
+    ],
+    "answer": "had been",
+    "explainUz": "Oʻtmishdagi holatdan (yoʻlni bilardim) oldingi tajriba – past perfect."
+  },
+  {
+    "id": "u015-12",
+    "unit": 15,
+    "q": "We finished eating at 7.30. Bobur arrived at 8. When Bobur arrived, we ___ dinner.",
+    "options": [
+      "already have",
+      "have already had",
+      "already having",
+      "had already had"
+    ],
+    "answer": "had already had",
+    "explainUz": "Kechki ovqat Bobur kelishidan oldin tugagan – past perfect (had had)."
+  },
+  {
+    "id": "u016-01",
+    "unit": 16,
+    "q": "Her eyes were red. She ___ crying.",
+    "options": [
+      "had been",
+      "has been",
+      "was being",
+      "is"
+    ],
+    "answer": "had been",
+    "explainUz": "Oʻtmishdagi holat (koʻzlar qizil edi) undan oldin davom etgan jarayon natijasi – had been + -ing."
+  },
+  {
+    "id": "u016-02",
+    "unit": 16,
+    "q": "When I got home, the ground was wet. It ___ .",
+    "options": [
+      "has been raining",
+      "rains",
+      "had been raining",
+      "is raining"
+    ],
+    "answer": "had been raining",
+    "explainUz": "Uyga kelgunimcha yomgʻir yogʻib turgan, izi qolgan – past perfect continuous."
+  },
+  {
+    "id": "u016-03",
+    "unit": 16,
+    "q": "We ___ for two hours when the bus finally came.",
+    "options": [
+      "have been waiting",
+      "were waiting",
+      "had been waiting",
+      "wait"
+    ],
+    "answer": "had been waiting",
+    "explainUz": "Oʻtmishdagi biror paytgacha qancha vaqt davom etgani (for two hours) – had been + -ing."
+  },
+  {
+    "id": "u016-04",
+    "unit": 16,
+    "q": "Ali was tired because he ___ all night.",
+    "options": [
+      "has been studying",
+      "studies",
+      "had been studying",
+      "is studying"
+    ],
+    "answer": "had been studying",
+    "explainUz": "Charchoq – undan oldin uzoq davom etgan jarayon natijasi: past perfect continuous."
+  },
+  {
+    "id": "u016-05",
+    "unit": 16,
+    "q": "How long ___ you been working there before you left?",
+    "options": [
+      "have",
+      "had",
+      "were",
+      "did"
+    ],
+    "answer": "had",
+    "explainUz": "Ketishdan oldin qancha vaqt ishlaganini soʻrash: How long had you been + -ing?"
+  },
+  {
+    "id": "u016-06",
+    "unit": 16,
+    "q": "I ___ the car for ten years when I sold it.",
+    "options": [
+      "had had",
+      "had been having",
+      "have had",
+      "was having"
+    ],
+    "answer": "had had",
+    "explainUz": "\"have\" = egalik – holat fe'li, continuous boʻlmaydi, shuning uchun past perfect simple."
+  },
+  {
+    "id": "u016-07",
+    "unit": 16,
+    "q": "Sevara ___ in London for three years before she moved to Manchester.",
+    "options": [
+      "has been living",
+      "is living",
+      "had been living",
+      "lives"
+    ],
+    "answer": "had been living",
+    "explainUz": "Oʻtmishdagi koʻchishdan oldin davom etgan jarayon – past perfect continuous."
+  },
+  {
+    "id": "u016-08",
+    "unit": 16,
+    "q": "I looked out of the window. It ___ heavily, and people were running for shelter.",
+    "options": [
+      "had been raining",
+      "has been raining",
+      "rains",
+      "was raining"
+    ],
+    "answer": "was raining",
+    "explainUz": "Oʻsha paytda yomgʻir hali yogʻayotgan edi – past continuous; had been raining esa toʻxtaganini bildirardi."
+  },
+  {
+    "id": "u016-09",
+    "unit": 16,
+    "q": "The kitchen smelled wonderful. Grandma ___ bread all morning.",
+    "options": [
+      "has been baking",
+      "had been baking",
+      "is baking",
+      "bakes"
+    ],
+    "answer": "had been baking",
+    "explainUz": "Oʻtmishdagi holat (hid) undan oldin davom etgan ish natijasi – had been + -ing."
+  },
+  {
+    "id": "u016-10",
+    "unit": 16,
+    "q": "The children were dirty because they ___ in the garden.",
+    "options": [
+      "had been playing",
+      "have been playing",
+      "are playing",
+      "play"
+    ],
+    "answer": "had been playing",
+    "explainUz": "Bolalar iflos edi – oldinroq davom etgan oʻyin natijasi, past perfect continuous."
+  },
+  {
+    "id": "u016-11",
+    "unit": 16,
+    "q": "How long ___ each other before you got married?",
+    "options": [
+      "had you been knowing",
+      "have you known",
+      "had you known",
+      "do you know"
+    ],
+    "answer": "had you known",
+    "explainUz": "\"know\" holat fe'li – continuous boʻlmaydi; turmushdan oldingi davr uchun past perfect simple."
+  },
+  {
+    "id": "u016-12",
+    "unit": 16,
+    "q": "Before he became a writer, he ___ as a journalist for years.",
+    "options": [
+      "has been working",
+      "is working",
+      "had been working",
+      "works"
+    ],
+    "answer": "had been working",
+    "explainUz": "Yozuvchi boʻlishidan oldin uzoq davom etgan ish – past perfect continuous."
+  },
+  {
+    "id": "u017-01",
+    "unit": 17,
+    "q": "___ you got a pen I could borrow?",
+    "options": [
+      "Have",
+      "Do",
+      "Are",
+      "Did"
+    ],
+    "answer": "Have",
+    "explainUz": "\"have got\" soʻroq gapida \"have\" egadan oldin keladi: Have you got…?"
+  },
+  {
+    "id": "u017-02",
+    "unit": 17,
+    "q": "'___ you have a car?' 'No, I don't.'",
+    "options": [
+      "Have",
+      "Are",
+      "Has",
+      "Do"
+    ],
+    "answer": "Do",
+    "explainUz": "\"have\" (got siz) soʻroqda do/does bilan ishlatiladi; javob ham \"I don't\"."
+  },
+  {
+    "id": "u017-03",
+    "unit": 17,
+    "q": "She ___ got blue eyes.",
+    "options": [
+      "does",
+      "is having",
+      "'s",
+      "has having"
+    ],
+    "answer": "'s",
+    "explainUz": "\"She has got\" qisqartmasi – she's got; tashqi koʻrinish holat, continuous emas."
+  },
+  {
+    "id": "u017-04",
+    "unit": 17,
+    "q": "We ___ a lovely time at the wedding last Saturday.",
+    "options": [
+      "have got",
+      "had got",
+      "had",
+      "have"
+    ],
+    "answer": "had",
+    "explainUz": "Oʻtgan zamonda \"have\" ning shakli \"had\"; \"have got\" harakat ma'nosida ishlatilmaydi."
+  },
+  {
+    "id": "u017-05",
+    "unit": 17,
+    "q": "I'm sorry, I ___ any change. I've only got a 100,000-som note.",
+    "options": [
+      "don't have got",
+      "haven't got",
+      "am not having",
+      "hasn't got"
+    ],
+    "answer": "haven't got",
+    "explainUz": "Egalik inkori: haven't got yoki don't have; \"don't have got\" notoʻgʻri."
+  },
+  {
+    "id": "u017-06",
+    "unit": 17,
+    "q": "What time do you usually ___ lunch?",
+    "options": [
+      "have",
+      "have got",
+      "having",
+      "has"
+    ],
+    "answer": "have",
+    "explainUz": "\"have lunch\" – harakat ma'nosi, bunda \"have got\" ishlatilmaydi."
+  },
+  {
+    "id": "u017-07",
+    "unit": 17,
+    "q": "When I was a child, I ___ a dog called Bars.",
+    "options": [
+      "had got",
+      "have got",
+      "had",
+      "was having"
+    ],
+    "answer": "had",
+    "explainUz": "Oʻtmishdagi egalik uchun odatda \"had\" ishlatiladi."
+  },
+  {
+    "id": "u017-08",
+    "unit": 17,
+    "q": "'Where's Bobur?' 'He ___ a shower. He'll be out in a minute.'",
+    "options": [
+      "'s having",
+      "has got",
+      "has",
+      "haves"
+    ],
+    "answer": "'s having",
+    "explainUz": "\"have a shower\" – harakat, hozir davom etmoqda: is having."
+  },
+  {
+    "id": "u017-09",
+    "unit": 17,
+    "q": "___ your sister have a job at the moment?",
+    "options": [
+      "Does",
+      "Has",
+      "Is",
+      "Have"
+    ],
+    "answer": "Does",
+    "explainUz": "\"have\" (got siz) soʻrogʻi \"does\" bilan: Does she have…?"
+  },
+  {
+    "id": "u017-10",
+    "unit": 17,
+    "q": "I can't come to the meeting. I ___ a terrible headache.",
+    "options": [
+      "'m having",
+      "'s got",
+      "'ve got",
+      "having"
+    ],
+    "answer": "'ve got",
+    "explainUz": "Kasallik/ogʻriq – holat: I've got a headache; bunday ma'noda continuous ishlatilmaydi."
+  },
+  {
+    "id": "u017-11",
+    "unit": 17,
+    "q": "___ a nice holiday!",
+    "options": [
+      "Have got",
+      "Having",
+      "Has",
+      "Have"
+    ],
+    "answer": "Have",
+    "explainUz": "Buyruq/tilakda \"have\" harakat ma'nosida: Have a nice holiday! (\"have got\" emas)."
+  },
+  {
+    "id": "u017-12",
+    "unit": 17,
+    "q": "Our flat ___ a balcony, but it's quite small.",
+    "options": [
+      "isn't having",
+      "doesn't have",
+      "don't have",
+      "not has"
+    ],
+    "answer": "doesn't have",
+    "explainUz": "Egalik inkori: it + doesn't have; egalik ma'nosida continuous emas."
+  },
+  {
+    "id": "u018-01",
+    "unit": 18,
+    "q": "I ___ play football a lot, but now I prefer tennis.",
+    "options": [
+      "use to",
+      "am used to",
+      "used to",
+      "was used to"
+    ],
+    "answer": "used to",
+    "explainUz": "\"used to + fe'l\" – oʻtmishda muntazam boʻlgan, hozir esa yoʻq odat."
+  },
+  {
+    "id": "u018-02",
+    "unit": 18,
+    "q": "There ___ be a cinema here, but they knocked it down.",
+    "options": [
+      "use to",
+      "was used to",
+      "uses to",
+      "used to"
+    ],
+    "answer": "used to",
+    "explainUz": "Oʻtmishda mavjud boʻlgan, hozir yoʻq holat: there used to be."
+  },
+  {
+    "id": "u018-03",
+    "unit": 18,
+    "q": "___ you use to have long hair?",
+    "options": [
+      "Do",
+      "Were",
+      "Did",
+      "Have"
+    ],
+    "answer": "Did",
+    "explainUz": "\"used to\" soʻrogʻi: Did + ega + use to (d siz)."
+  },
+  {
+    "id": "u018-04",
+    "unit": 18,
+    "q": "I didn't ___ like vegetables, but now I love them.",
+    "options": [
+      "use to",
+      "used to",
+      "using to",
+      "uses to"
+    ],
+    "answer": "use to",
+    "explainUz": "Inkorda \"didn't\" dan keyin asosiy shakl keladi: didn't use to."
+  },
+  {
+    "id": "u018-05",
+    "unit": 18,
+    "q": "My grandfather ___ work in a factory before he retired.",
+    "options": [
+      "was used to",
+      "used to",
+      "is used to",
+      "use to"
+    ],
+    "answer": "used to",
+    "explainUz": "Oʻtmishda doimiy boʻlgan holat: used to + fe'lning asosiy shakli."
+  },
+  {
+    "id": "u018-06",
+    "unit": 18,
+    "q": "Last year we ___ to Turkey for our holiday.",
+    "options": [
+      "used to go",
+      "went",
+      "use to go",
+      "were used to going"
+    ],
+    "answer": "went",
+    "explainUz": "Bir martalik oʻtgan voqea uchun \"used to\" emas, past simple ishlatiladi."
+  },
+  {
+    "id": "u018-07",
+    "unit": 18,
+    "q": "'Do you still smoke?' 'No, I ___ , but I gave up years ago.'",
+    "options": [
+      "use to",
+      "used to",
+      "was used",
+      "used"
+    ],
+    "answer": "used to",
+    "explainUz": "Qisqa javobda fe'lni takrorlamay \"I used to\" deyish mumkin."
+  },
+  {
+    "id": "u018-08",
+    "unit": 18,
+    "q": "Nodir ___ to work every day. Now he takes the metro.",
+    "options": [
+      "use to drive",
+      "is used to drive",
+      "used to drive",
+      "uses to drive"
+    ],
+    "answer": "used to drive",
+    "explainUz": "Oʻtmishdagi odat, hozir esa boshqacha – used to + fe'l."
+  },
+  {
+    "id": "u018-09",
+    "unit": 18,
+    "q": "This building ___ a hotel. Now it's a hospital.",
+    "options": [
+      "used to being",
+      "use to be",
+      "is used to be",
+      "used to be"
+    ],
+    "answer": "used to be",
+    "explainUz": "\"used to\" dan keyin fe'lning asosiy shakli keladi: used to be."
+  },
+  {
+    "id": "u018-10",
+    "unit": 18,
+    "q": "I ___ get up early these days because I start work at 7.",
+    "options": [
+      "usually",
+      "used to",
+      "use to",
+      "am used"
+    ],
+    "answer": "usually",
+    "explainUz": "\"used to\" faqat oʻtmish uchun; hozirgi odat uchun present simple + usually."
+  },
+  {
+    "id": "u018-11",
+    "unit": 18,
+    "q": "My father never ___ to listen to pop music.",
+    "options": [
+      "uses",
+      "was used",
+      "used",
+      "using"
+    ],
+    "answer": "used",
+    "explainUz": "\"never used to\" = oʻtmishda hech qachon odat qilmagan; \"used\" shakli oʻzgarmaydi."
+  },
+  {
+    "id": "u018-12",
+    "unit": 18,
+    "q": "'How long did you live in Moscow?' 'I ___ there for three years.'",
+    "options": [
+      "used to live",
+      "use to live",
+      "lived",
+      "was used to live"
+    ],
+    "answer": "lived",
+    "explainUz": "Qancha vaqt davom etganini aytganda (for three years) \"used to\" emas, past simple ishlatiladi."
+  }
+]

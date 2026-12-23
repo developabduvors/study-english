@@ -1,0 +1,2427 @@
+[
+  {
+    "id": "u053-01",
+    "unit": 53,
+    "q": "Would you mind ___ the music down a little? I'm trying to sleep.",
+    "options": [
+      "turned",
+      "turning",
+      "to turn",
+      "turn"
+    ],
+    "answer": "turning",
+    "explainUz": "mind feʼlidan keyin faqat -ing shakli ishlatiladi: mind doing."
+  },
+  {
+    "id": "u053-02",
+    "unit": 53,
+    "q": "Hamid has finished ___ his report, so he can go home now.",
+    "options": [
+      "write",
+      "written",
+      "writing",
+      "to write"
+    ],
+    "answer": "writing",
+    "explainUz": "finish feʼlidan keyin -ing keladi, to + feʼl emas: finish doing."
+  },
+  {
+    "id": "u053-03",
+    "unit": 53,
+    "q": "The last bus has already gone. I suggest ___ a taxi.",
+    "options": [
+      "to take",
+      "take",
+      "that take",
+      "taking"
+    ],
+    "answer": "taking",
+    "explainUz": "suggest dan keyin toʻgʻridan-toʻgʻri feʼl kelsa, u -ing shaklida boʻladi: suggest doing (suggest to do notoʻgʻri)."
+  },
+  {
+    "id": "u053-04",
+    "unit": 53,
+    "q": "We considered ___ to Samarkand by train, but in the end we flew.",
+    "options": [
+      "going",
+      "to go",
+      "go",
+      "to going"
+    ],
+    "answer": "going",
+    "explainUz": "consider feʼli -ing shaklini talab qiladi: consider doing."
+  },
+  {
+    "id": "u053-05",
+    "unit": 53,
+    "q": "She kept ___ the same question until I finally answered.",
+    "options": [
+      "asked",
+      "asking",
+      "to ask",
+      "ask"
+    ],
+    "answer": "asking",
+    "explainUz": "keep (= takrorlamoq, davom ettirmoq) dan keyin -ing ishlatiladi: keep doing."
+  },
+  {
+    "id": "u053-06",
+    "unit": 53,
+    "q": "My father gave up ___ ten years ago and feels much healthier now.",
+    "options": [
+      "smoke",
+      "smoked",
+      "smoking",
+      "to smoke"
+    ],
+    "answer": "smoking",
+    "explainUz": "give up (= tashlamoq) kabi frazali feʼllardan keyin -ing keladi."
+  },
+  {
+    "id": "u053-07",
+    "unit": 53,
+    "q": "Try to avoid ___ heavy meals late at night.",
+    "options": [
+      "to eat",
+      "eat",
+      "eaten",
+      "eating"
+    ],
+    "answer": "eating",
+    "explainUz": "avoid feʼlidan keyin faqat -ing shakli keladi: avoid doing."
+  },
+  {
+    "id": "u053-08",
+    "unit": 53,
+    "q": "I really enjoy not ___ to get up early at the weekend.",
+    "options": [
+      "having",
+      "to have",
+      "have",
+      "had"
+    ],
+    "answer": "having",
+    "explainUz": "enjoy + -ing; inkor shaklda not -ing oldidan qoʻyiladi: enjoy not doing."
+  },
+  {
+    "id": "u053-09",
+    "unit": 53,
+    "q": "Can you imagine ___ without a phone for a whole month?",
+    "options": [
+      "lived",
+      "living",
+      "to live",
+      "live"
+    ],
+    "answer": "living",
+    "explainUz": "imagine feʼlidan keyin -ing shakli ishlatiladi: imagine doing."
+  },
+  {
+    "id": "u053-10",
+    "unit": 53,
+    "q": "The doctor suggested that I ___ more water every day.",
+    "options": [
+      "drinking",
+      "for drinking",
+      "should drink",
+      "to drink"
+    ],
+    "answer": "should drink",
+    "explainUz": "suggest dan keyin that-gap kelsa, unda should + feʼl ishlatiladi: suggest that somebody should do."
+  },
+  {
+    "id": "u053-11",
+    "unit": 53,
+    "q": "Don't risk ___ your job by arriving late again.",
+    "options": [
+      "to lose",
+      "lose",
+      "lost",
+      "losing"
+    ],
+    "answer": "losing",
+    "explainUz": "risk feʼlidan keyin -ing keladi: risk doing."
+  },
+  {
+    "id": "u053-12",
+    "unit": 53,
+    "q": "Selim denied ___ the vase, but we all knew it was him.",
+    "options": [
+      "breaking",
+      "to break",
+      "break",
+      "broke"
+    ],
+    "answer": "breaking",
+    "explainUz": "deny (= inkor qilmoq) feʼlidan keyin -ing shakli ishlatiladi: deny doing."
+  },
+  {
+    "id": "u054-01",
+    "unit": 54,
+    "q": "We decided ___ a new car. The old one still works fine.",
+    "options": [
+      "don't buy",
+      "no buying",
+      "not to buy",
+      "not buying"
+    ],
+    "answer": "not to buy",
+    "explainUz": "decide dan keyin to + feʼl keladi; inkorda not to oldidan qoʻyiladi: decide not to do."
+  },
+  {
+    "id": "u054-02",
+    "unit": 54,
+    "q": "My neighbour kindly offered ___ me to the airport.",
+    "options": [
+      "driving",
+      "drive",
+      "for driving",
+      "to drive"
+    ],
+    "answer": "to drive",
+    "explainUz": "offer feʼlidan keyin to + feʼl ishlatiladi: offer to do."
+  },
+  {
+    "id": "u054-03",
+    "unit": 54,
+    "q": "Despite the heavy traffic, we managed ___ the train just in time.",
+    "options": [
+      "to catch",
+      "catching",
+      "catch",
+      "for catching"
+    ],
+    "answer": "to catch",
+    "explainUz": "manage (= uddalamoq) dan keyin to + feʼl keladi: manage to do."
+  },
+  {
+    "id": "u054-04",
+    "unit": 54,
+    "q": "The children promised ___ quiet during the film.",
+    "options": [
+      "for being",
+      "to be",
+      "being",
+      "be"
+    ],
+    "answer": "to be",
+    "explainUz": "promise feʼlidan keyin to + feʼl ishlatiladi: promise to do."
+  },
+  {
+    "id": "u054-05",
+    "unit": 54,
+    "q": "He refused ___ for the window his ball had broken.",
+    "options": [
+      "pay",
+      "for paying",
+      "to pay",
+      "paying"
+    ],
+    "answer": "to pay",
+    "explainUz": "refuse feʼli to + feʼl bilan ishlatiladi: refuse to do."
+  },
+  {
+    "id": "u054-06",
+    "unit": 54,
+    "q": "I'm afraid I can't afford ___ a new laptop this year.",
+    "options": [
+      "buying",
+      "buy",
+      "for buying",
+      "to buy"
+    ],
+    "answer": "to buy",
+    "explainUz": "afford feʼlidan keyin to + feʼl keladi: can't afford to do."
+  },
+  {
+    "id": "u054-07",
+    "unit": 54,
+    "q": "Dilnoza seems ___ a lot of free time these days.",
+    "options": [
+      "to have",
+      "having",
+      "have",
+      "has"
+    ],
+    "answer": "to have",
+    "explainUz": "seem feʼlidan keyin to + feʼl ishlatiladi: seem to do."
+  },
+  {
+    "id": "u054-08",
+    "unit": 54,
+    "q": "The shop seems ___ early today — the lights are off and the door is locked.",
+    "options": [
+      "have closed",
+      "to have closed",
+      "having closed",
+      "to closing"
+    ],
+    "answer": "to have closed",
+    "explainUz": "Oʻtgan harakat haqida seem dan keyin to have + V3 ishlatiladi: seem to have done."
+  },
+  {
+    "id": "u054-09",
+    "unit": 54,
+    "q": "Do you know how ___ this washing machine?",
+    "options": [
+      "use",
+      "used",
+      "to use",
+      "using"
+    ],
+    "answer": "to use",
+    "explainUz": "know, decide kabi feʼllardan keyin soʻroq soʻzi + to + feʼl keladi: know how to do."
+  },
+  {
+    "id": "u054-10",
+    "unit": 54,
+    "q": "We haven't decided where ___ for our holiday yet.",
+    "options": [
+      "going",
+      "go",
+      "for going",
+      "to go"
+    ],
+    "answer": "to go",
+    "explainUz": "decide + soʻroq soʻzi (where, what, how) + to + feʼl tuzilmasi ishlatiladi."
+  },
+  {
+    "id": "u054-11",
+    "unit": 54,
+    "q": "He pretended ___ asleep when his mother came into the room.",
+    "options": [
+      "to be",
+      "being",
+      "be",
+      "for being"
+    ],
+    "answer": "to be",
+    "explainUz": "pretend (= oʻzini ... qilib koʻrsatmoq) dan keyin to + feʼl keladi."
+  },
+  {
+    "id": "u054-12",
+    "unit": 54,
+    "q": "The angry man threatened ___ the police if we didn't leave.",
+    "options": [
+      "for calling",
+      "to call",
+      "calling",
+      "call"
+    ],
+    "answer": "to call",
+    "explainUz": "threaten (= qoʻrqitmoq) feʼlidan keyin to + feʼl ishlatiladi: threaten to do."
+  },
+  {
+    "id": "u055-01",
+    "unit": 55,
+    "q": "My parents want me ___ medicine at university.",
+    "options": [
+      "study",
+      "studying",
+      "that I study",
+      "to study"
+    ],
+    "answer": "to study",
+    "explainUz": "want + kishi + to + feʼl: want somebody to do (want that ... notoʻgʻri)."
+  },
+  {
+    "id": "u055-02",
+    "unit": 55,
+    "q": "Can you remind me ___ some bread on the way home?",
+    "options": [
+      "to buy",
+      "buying",
+      "buy",
+      "for buying"
+    ],
+    "answer": "to buy",
+    "explainUz": "remind + kishi + to + feʼl: remind somebody to do."
+  },
+  {
+    "id": "u055-03",
+    "unit": 55,
+    "q": "The teacher made us ___ the whole essay again.",
+    "options": [
+      "rewrote",
+      "rewrite",
+      "to rewrite",
+      "rewriting"
+    ],
+    "answer": "rewrite",
+    "explainUz": "make + kishi + feʼl (to siz): make somebody do."
+  },
+  {
+    "id": "u055-04",
+    "unit": 55,
+    "q": "My boss doesn't let anyone ___ early, even on Fridays.",
+    "options": [
+      "leaving",
+      "left",
+      "leave",
+      "to leave"
+    ],
+    "answer": "leave",
+    "explainUz": "let + kishi + feʼl (to siz) ishlatiladi: let somebody do."
+  },
+  {
+    "id": "u055-05",
+    "unit": 55,
+    "q": "I'd like you ___ my sister. She's coming to visit tomorrow.",
+    "options": [
+      "meet",
+      "meeting",
+      "that you meet",
+      "to meet"
+    ],
+    "answer": "to meet",
+    "explainUz": "would like + kishi + to + feʼl: I'd like you to do."
+  },
+  {
+    "id": "u055-06",
+    "unit": 55,
+    "q": "The doctor advised him ___ more exercise.",
+    "options": [
+      "to take",
+      "take",
+      "taking",
+      "that take"
+    ],
+    "answer": "to take",
+    "explainUz": "advise + kishi + to + feʼl: advise somebody to do."
+  },
+  {
+    "id": "u055-07",
+    "unit": 55,
+    "q": "They don't allow ___ inside the museum.",
+    "options": [
+      "to taking photos",
+      "taking photos",
+      "to take photos",
+      "take photos"
+    ],
+    "answer": "taking photos",
+    "explainUz": "allow dan keyin kishi (obyekt) boʻlmasa, -ing ishlatiladi: allow doing."
+  },
+  {
+    "id": "u055-08",
+    "unit": 55,
+    "q": "We weren't allowed ___ our phones during the exam.",
+    "options": [
+      "use",
+      "for using",
+      "to use",
+      "using"
+    ],
+    "answer": "to use",
+    "explainUz": "Majhul nisbatda be allowed + to + feʼl keladi: be allowed to do."
+  },
+  {
+    "id": "u055-09",
+    "unit": 55,
+    "q": "Nobody could persuade Bekzod ___ his mind.",
+    "options": [
+      "change",
+      "changing",
+      "for changing",
+      "to change"
+    ],
+    "answer": "to change",
+    "explainUz": "persuade + kishi + to + feʼl: persuade somebody to do."
+  },
+  {
+    "id": "u055-10",
+    "unit": 55,
+    "q": "If you go to that hotel in summer, I'd recommend ___ early.",
+    "options": [
+      "booking",
+      "to book",
+      "book",
+      "booked"
+    ],
+    "answer": "booking",
+    "explainUz": "recommend dan keyin kishi koʻrsatilmasa, -ing shakli ishlatiladi: recommend doing."
+  },
+  {
+    "id": "u055-11",
+    "unit": 55,
+    "q": "The heavy rain forced the organisers ___ the concert.",
+    "options": [
+      "for cancelling",
+      "to cancel",
+      "cancel",
+      "cancelling"
+    ],
+    "answer": "to cancel",
+    "explainUz": "force + kishi + to + feʼl: force somebody to do."
+  },
+  {
+    "id": "u055-12",
+    "unit": 55,
+    "q": "I warned him ___ the dog, but he did it anyway and got bitten.",
+    "options": [
+      "don't touch",
+      "not touch",
+      "not to touch",
+      "to not touching"
+    ],
+    "answer": "not to touch",
+    "explainUz": "warn + kishi + not to + feʼl: warn somebody not to do."
+  },
+  {
+    "id": "u056-01",
+    "unit": 56,
+    "q": "I clearly remember ___ the door, so the burglar must have come in through a window.",
+    "options": [
+      "locking",
+      "to lock"
+    ],
+    "answer": "locking",
+    "explainUz": "remember doing = oʻtgan harakatni eslash; eshik qulflangan, men buni eslayman."
+  },
+  {
+    "id": "u056-02",
+    "unit": 56,
+    "q": "Please remember ___ the plants while I'm away.",
+    "options": [
+      "watering",
+      "to water"
+    ],
+    "answer": "to water",
+    "explainUz": "remember to do = biror ishni qilishni unutmaslik; harakat hali bajarilmagan."
+  },
+  {
+    "id": "u056-03",
+    "unit": 56,
+    "q": "Did you remember ___ your mother? It's her birthday today.",
+    "options": [
+      "to call",
+      "calling"
+    ],
+    "answer": "to call",
+    "explainUz": "Bajarilishi kerak boʻlgan ishni esdan chiqarmaslik uchun remember to do ishlatiladi."
+  },
+  {
+    "id": "u056-04",
+    "unit": 56,
+    "q": "I'll never forget ___ the Registan for the first time.",
+    "options": [
+      "to see",
+      "seeing"
+    ],
+    "answer": "seeing",
+    "explainUz": "never forget doing = oʻtgan voqeani hech qachon unutmaslik."
+  },
+  {
+    "id": "u056-05",
+    "unit": 56,
+    "q": "Don't forget ___ the oven off before you leave.",
+    "options": [
+      "to switch",
+      "switching"
+    ],
+    "answer": "to switch",
+    "explainUz": "forget to do = qilishi kerak boʻlgan ishni unutmoq; harakat kelajakda."
+  },
+  {
+    "id": "u056-06",
+    "unit": 56,
+    "q": "He now regrets ___ school at sixteen.",
+    "options": [
+      "to leave",
+      "leaving"
+    ],
+    "answer": "leaving",
+    "explainUz": "regret doing = oʻtmishda qilgan ishidan afsuslanmoq."
+  },
+  {
+    "id": "u056-07",
+    "unit": 56,
+    "q": "We regret ___ you that your application has been unsuccessful.",
+    "options": [
+      "to inform",
+      "informing"
+    ],
+    "answer": "to inform",
+    "explainUz": "regret to say/tell/inform = koʻngilsiz xabarni rasmiy tarzda aytish (afsus bilan maʼlum qilamiz)."
+  },
+  {
+    "id": "u056-08",
+    "unit": 56,
+    "q": "The speaker talked about his childhood and then went on ___ about his career in medicine.",
+    "options": [
+      "talking",
+      "to talk"
+    ],
+    "answer": "to talk",
+    "explainUz": "go on to do = bir ishdan keyin boshqa yangi ishga oʻtmoq (yangi mavzu)."
+  },
+  {
+    "id": "u056-09",
+    "unit": 56,
+    "q": "She didn't stop for a moment; she just went on ___ even though nobody was listening.",
+    "options": [
+      "talking",
+      "to talk"
+    ],
+    "answer": "talking",
+    "explainUz": "go on doing = ayni bir ishni toʻxtatmay davom ettirmoq."
+  },
+  {
+    "id": "u056-10",
+    "unit": 56,
+    "q": "I don't remember ___ this book from you. Are you sure it's yours?",
+    "options": [
+      "to borrow",
+      "borrowing"
+    ],
+    "answer": "borrowing",
+    "explainUz": "Oʻtgan harakatni eslash yoki eslamaslik haqida gap ketsa, remember doing ishlatiladi."
+  },
+  {
+    "id": "u056-11",
+    "unit": 56,
+    "q": "My grandmother remembers ___ water from the well every morning when she was a girl.",
+    "options": [
+      "carrying",
+      "to carry"
+    ],
+    "answer": "carrying",
+    "explainUz": "Bolalikdagi (oʻtgan) voqealarni eslashda remember doing ishlatiladi."
+  },
+  {
+    "id": "u056-12",
+    "unit": 56,
+    "q": "Do you regret ___ your old flat, or are you happy in the new one?",
+    "options": [
+      "to sell",
+      "selling"
+    ],
+    "answer": "selling",
+    "explainUz": "Allaqachon qilingan ish uchun afsuslanish: regret doing."
+  },
+  {
+    "id": "u057-01",
+    "unit": 57,
+    "q": "The fog was thick, and the driver tried hard ___ the road signs.",
+    "options": [
+      "reading",
+      "to read"
+    ],
+    "answer": "to read",
+    "explainUz": "try to do = biror ishni qilishga harakat qilmoq, kuch sarflamoq."
+  },
+  {
+    "id": "u057-02",
+    "unit": 57,
+    "q": "The radio isn't working. Have you tried ___ new batteries in it?",
+    "options": [
+      "putting",
+      "to put"
+    ],
+    "answer": "putting",
+    "explainUz": "try doing = muammoni hal qilish uchun sinab koʻrmoq (tajriba tariqasida)."
+  },
+  {
+    "id": "u057-03",
+    "unit": 57,
+    "q": "If you can't sleep, try ___ a glass of warm milk before bed.",
+    "options": [
+      "to drink",
+      "drinking"
+    ],
+    "answer": "drinking",
+    "explainUz": "Maslahat sifatida 'sinab koʻr, balki yordam berar' maʼnosida try doing ishlatiladi."
+  },
+  {
+    "id": "u057-04",
+    "unit": 57,
+    "q": "This shirt is dirty. It needs ___.",
+    "options": [
+      "washing",
+      "to wash",
+      "wash"
+    ],
+    "answer": "washing",
+    "explainUz": "need doing majhul maʼnoni beradi: It needs washing = It needs to be washed."
+  },
+  {
+    "id": "u057-05",
+    "unit": 57,
+    "q": "I need ___ some money from the bank before it closes.",
+    "options": [
+      "to get",
+      "getting",
+      "get"
+    ],
+    "answer": "to get",
+    "explainUz": "Ega harakatni oʻzi bajarsa, need to do ishlatiladi."
+  },
+  {
+    "id": "u057-06",
+    "unit": 57,
+    "q": "Don't worry about this jacket. It doesn't need ___.",
+    "options": [
+      "ironing",
+      "to iron",
+      "iron"
+    ],
+    "answer": "ironing",
+    "explainUz": "Narsa ustida bajariladigan ish (majhul maʼno) uchun need doing ishlatiladi."
+  },
+  {
+    "id": "u057-07",
+    "unit": 57,
+    "q": "Everybody helped ___ the kitchen after the party.",
+    "options": [
+      "cleaning",
+      "for cleaning",
+      "cleaned",
+      "clean"
+    ],
+    "answer": "clean",
+    "explainUz": "help dan keyin to bilan yoki to siz feʼl keladi: help (to) do; -ing ishlatilmaydi."
+  },
+  {
+    "id": "u057-08",
+    "unit": 57,
+    "q": "Could you help me ___ these heavy bags upstairs?",
+    "options": [
+      "to carry",
+      "carrying",
+      "for carrying",
+      "carried"
+    ],
+    "answer": "to carry",
+    "explainUz": "help + kishi + (to) + feʼl: help somebody (to) do."
+  },
+  {
+    "id": "u057-09",
+    "unit": 57,
+    "q": "I couldn't help ___ when he fell into the pool fully dressed.",
+    "options": [
+      "laughing",
+      "to laugh",
+      "laugh"
+    ],
+    "answer": "laughing",
+    "explainUz": "can't/couldn't help doing = oʻzini tuta olmaslik; bu iborada -ing ishlatiladi."
+  },
+  {
+    "id": "u057-10",
+    "unit": 57,
+    "q": "I need ___ harder if I want to pass the exam.",
+    "options": [
+      "to work",
+      "working",
+      "work"
+    ],
+    "answer": "to work",
+    "explainUz": "Ega ishni oʻzi bajarishi kerak boʻlsa, need to do ishlatiladi."
+  },
+  {
+    "id": "u057-11",
+    "unit": 57,
+    "q": "Sorry, I can't help ___ your conversation — you're talking very loudly.",
+    "options": [
+      "overhearing",
+      "to overhear",
+      "overhear"
+    ],
+    "answer": "overhearing",
+    "explainUz": "can't help doing = beixtiyor, oʻzini toʻxtata olmay qilmoq."
+  },
+  {
+    "id": "u057-12",
+    "unit": 57,
+    "q": "Do we need ___ tickets in advance, or can we buy them at the door?",
+    "options": [
+      "to book",
+      "booking",
+      "book"
+    ],
+    "answer": "to book",
+    "explainUz": "Ega (we) harakatni bajaradi, shuning uchun need to do ishlatiladi."
+  },
+  {
+    "id": "u058-01",
+    "unit": 58,
+    "q": "I'd like ___ a table for two at eight o'clock, please.",
+    "options": [
+      "book",
+      "booked",
+      "to book",
+      "booking"
+    ],
+    "answer": "to book",
+    "explainUz": "would like dan keyin to + feʼl keladi: would like to do."
+  },
+  {
+    "id": "u058-02",
+    "unit": 58,
+    "q": "I really enjoy ___ in the mountains at the weekend.",
+    "options": [
+      "to walk",
+      "walk",
+      "walked",
+      "walking"
+    ],
+    "answer": "walking",
+    "explainUz": "enjoy feʼlidan keyin faqat -ing ishlatiladi: enjoy doing."
+  },
+  {
+    "id": "u058-03",
+    "unit": 58,
+    "q": "I don't mind ___ the washing-up if you cook.",
+    "options": [
+      "doing",
+      "to do",
+      "do",
+      "done"
+    ],
+    "answer": "doing",
+    "explainUz": "mind feʼlidan keyin faqat -ing keladi: don't mind doing."
+  },
+  {
+    "id": "u058-04",
+    "unit": 58,
+    "q": "I'd love ___ Japan one day.",
+    "options": [
+      "visited",
+      "to visit",
+      "visiting",
+      "visit"
+    ],
+    "answer": "to visit",
+    "explainUz": "would love dan keyin to + feʼl ishlatiladi: I'd love to do."
+  },
+  {
+    "id": "u058-05",
+    "unit": 58,
+    "q": "We would like ___ to your wedding, but we were abroad at the time.",
+    "options": [
+      "to coming",
+      "having come",
+      "to have come",
+      "coming"
+    ],
+    "answer": "to have come",
+    "explainUz": "Oʻtmishda amalga oshmagan istak: would like to have done."
+  },
+  {
+    "id": "u058-06",
+    "unit": 58,
+    "q": "My brother hates ___ when he's studying.",
+    "options": [
+      "interrupt",
+      "interrupted",
+      "to interrupting",
+      "being interrupted"
+    ],
+    "answer": "being interrupted",
+    "explainUz": "hate dan keyin -ing ishlatiladi; majhul maʼnoda being + V3 keladi."
+  },
+  {
+    "id": "u058-07",
+    "unit": 58,
+    "q": "Would you like me ___ the windows?",
+    "options": [
+      "to open",
+      "opening",
+      "open",
+      "that I open"
+    ],
+    "answer": "to open",
+    "explainUz": "would like + kishi + to + feʼl: would like somebody to do."
+  },
+  {
+    "id": "u058-08",
+    "unit": 58,
+    "q": "I like ___ my teeth straight after breakfast. It's a good habit.",
+    "options": [
+      "for cleaning",
+      "to clean",
+      "clean",
+      "cleaned"
+    ],
+    "answer": "to clean",
+    "explainUz": "like dan keyin to + feʼl ham keladi (odat/tanlov maʼnosida); bare feʼl yoki for -ing notoʻgʻri."
+  },
+  {
+    "id": "u058-09",
+    "unit": 58,
+    "q": "Most cats dislike ___ wet.",
+    "options": [
+      "get",
+      "got",
+      "getting",
+      "to get"
+    ],
+    "answer": "getting",
+    "explainUz": "dislike feʼlidan keyin faqat -ing ishlatiladi: dislike doing."
+  },
+  {
+    "id": "u058-10",
+    "unit": 58,
+    "q": "'Shall we go out for dinner tonight?' 'I'd love ___!'",
+    "options": [
+      "going",
+      "for",
+      "doing",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "Feʼlni takrorlamaslik uchun would love dan keyin faqat to qoldiriladi: I'd love to."
+  },
+  {
+    "id": "u058-11",
+    "unit": 58,
+    "q": "I'd like ___ to the manager, please.",
+    "options": [
+      "to speak",
+      "speaking",
+      "speak",
+      "spoke"
+    ],
+    "answer": "to speak",
+    "explainUz": "Hozirgi istak would like + to + feʼl bilan ifodalanadi."
+  },
+  {
+    "id": "u058-12",
+    "unit": 58,
+    "q": "When I was a child, I hated ___ to bed early.",
+    "options": [
+      "gone",
+      "going",
+      "go",
+      "went"
+    ],
+    "answer": "going",
+    "explainUz": "hate dan keyin -ing shakli ishlatiladi: hate doing."
+  },
+  {
+    "id": "u059-01",
+    "unit": 59,
+    "q": "I prefer tea ___ coffee.",
+    "options": [
+      "than",
+      "from",
+      "that",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "Ikki narsani solishtirganda prefer X to Y ishlatiladi (than emas)."
+  },
+  {
+    "id": "u059-02",
+    "unit": 59,
+    "q": "I'd rather ___ at home tonight. I'm exhausted.",
+    "options": [
+      "stay",
+      "to stay",
+      "staying",
+      "stayed"
+    ],
+    "answer": "stay",
+    "explainUz": "would rather dan keyin to siz feʼl keladi: I'd rather do."
+  },
+  {
+    "id": "u059-03",
+    "unit": 59,
+    "q": "I'd rather you ___ my phone without asking.",
+    "options": [
+      "not to use",
+      "didn't use",
+      "don't use",
+      "won't use"
+    ],
+    "answer": "didn't use",
+    "explainUz": "would rather + kishi dan keyin oʻtgan zamon ishlatiladi, maʼnosi esa hozirgi: I'd rather you didn't."
+  },
+  {
+    "id": "u059-04",
+    "unit": 59,
+    "q": "Would you prefer ___ now or after lunch?",
+    "options": [
+      "left",
+      "for leaving",
+      "to leave",
+      "leave"
+    ],
+    "answer": "to leave",
+    "explainUz": "would prefer dan keyin to + feʼl keladi: would prefer to do."
+  },
+  {
+    "id": "u059-05",
+    "unit": 59,
+    "q": "I prefer driving ___ by bus.",
+    "options": [
+      "than travelling",
+      "to travel",
+      "than travel",
+      "to travelling"
+    ],
+    "answer": "to travelling",
+    "explainUz": "prefer doing to doing: ikki harakat solishtirilganda ikkalasi ham -ing, oraliqda to."
+  },
+  {
+    "id": "u059-06",
+    "unit": 59,
+    "q": "I'd prefer to walk rather ___ a taxi.",
+    "options": [
+      "than take",
+      "to take",
+      "take",
+      "that take"
+    ],
+    "answer": "than take",
+    "explainUz": "would prefer to do ... rather than do: rather than dan keyin to siz feʼl keladi."
+  },
+  {
+    "id": "u059-07",
+    "unit": 59,
+    "q": "I'd rather walk ___ wait for the bus in the rain.",
+    "options": [
+      "from",
+      "than",
+      "to",
+      "that"
+    ],
+    "answer": "than",
+    "explainUz": "would rather do X than do Y: solishtirish than bilan ifodalanadi."
+  },
+  {
+    "id": "u059-08",
+    "unit": 59,
+    "q": "I'd rather ___ about the exam results right now, if you don't mind.",
+    "options": [
+      "don't talk",
+      "not talking",
+      "not talk",
+      "not to talk"
+    ],
+    "answer": "not talk",
+    "explainUz": "would rather ning inkori: would rather not + to siz feʼl."
+  },
+  {
+    "id": "u059-09",
+    "unit": 59,
+    "q": "I'd rather the children ___ to bed a bit earlier on school nights.",
+    "options": [
+      "go",
+      "will go",
+      "going",
+      "went"
+    ],
+    "answer": "went",
+    "explainUz": "would rather + boshqa kishi + oʻtgan zamon: I'd rather somebody did something."
+  },
+  {
+    "id": "u059-10",
+    "unit": 59,
+    "q": "Which do you prefer, summer ___ winter?",
+    "options": [
+      "or",
+      "to",
+      "than",
+      "and"
+    ],
+    "answer": "or",
+    "explainUz": "Tanlov soʻralganda soʻroqda or ishlatiladi: Which do you prefer, X or Y?"
+  },
+  {
+    "id": "u059-11",
+    "unit": 59,
+    "q": "Rustam prefers ___ his own business to working for someone else.",
+    "options": [
+      "ran",
+      "running",
+      "to run",
+      "run"
+    ],
+    "answer": "running",
+    "explainUz": "prefer doing to doing tuzilmasida ikkala feʼl ham -ing shaklida boʻladi."
+  },
+  {
+    "id": "u059-12",
+    "unit": 59,
+    "q": "I'd prefer ___ by email rather than by phone.",
+    "options": [
+      "be contacted",
+      "contacted",
+      "to be contacted",
+      "being contacted"
+    ],
+    "answer": "to be contacted",
+    "explainUz": "would prefer + to + feʼl; majhul maʼnoda to be + V3 ishlatiladi."
+  },
+  {
+    "id": "u060-01",
+    "unit": 60,
+    "q": "Are you interested in ___ for our football team?",
+    "options": [
+      "playing",
+      "to play",
+      "play",
+      "played"
+    ],
+    "answer": "playing",
+    "explainUz": "Predlogdan (in, at, of...) keyin feʼl -ing shaklida keladi."
+  },
+  {
+    "id": "u060-02",
+    "unit": 60,
+    "q": "She's very good at ___ people's names.",
+    "options": [
+      "remembered",
+      "remembering",
+      "to remember",
+      "remember"
+    ],
+    "answer": "remembering",
+    "explainUz": "good at dagi at predlogi -ing shaklini talab qiladi."
+  },
+  {
+    "id": "u060-03",
+    "unit": 60,
+    "q": "You can improve your English by ___ films without subtitles.",
+    "options": [
+      "to watch",
+      "watched",
+      "watching",
+      "watch"
+    ],
+    "answer": "watching",
+    "explainUz": "by + -ing biror ishni qanday usulda qilishni bildiradi."
+  },
+  {
+    "id": "u060-04",
+    "unit": 60,
+    "q": "He left the restaurant without ___ the bill.",
+    "options": [
+      "pay",
+      "to pay",
+      "paid",
+      "paying"
+    ],
+    "answer": "paying",
+    "explainUz": "without predlogidan keyin -ing keladi: without doing."
+  },
+  {
+    "id": "u060-05",
+    "unit": 60,
+    "q": "Instead of ___ a taxi, why don't we walk? It's a lovely evening.",
+    "options": [
+      "getting",
+      "to get",
+      "get",
+      "got"
+    ],
+    "answer": "getting",
+    "explainUz": "instead of predlog boʻlgani uchun undan keyin -ing ishlatiladi."
+  },
+  {
+    "id": "u060-06",
+    "unit": 60,
+    "q": "Wash your hands before ___ lunch.",
+    "options": [
+      "had",
+      "having",
+      "to have",
+      "have"
+    ],
+    "answer": "having",
+    "explainUz": "before va after predlog sifatida -ing bilan ishlatiladi."
+  },
+  {
+    "id": "u060-07",
+    "unit": 60,
+    "q": "I'm looking forward to ___ you next month.",
+    "options": [
+      "saw",
+      "seen",
+      "seeing",
+      "see"
+    ],
+    "answer": "seeing",
+    "explainUz": "look forward to dagi to — predlog, shuning uchun undan keyin -ing keladi."
+  },
+  {
+    "id": "u060-08",
+    "unit": 60,
+    "q": "After ___ university, Laylo got a job in a bank.",
+    "options": [
+      "finish",
+      "to finish",
+      "finished",
+      "finishing"
+    ],
+    "answer": "finishing",
+    "explainUz": "after predlogidan keyin feʼl -ing shaklida keladi."
+  },
+  {
+    "id": "u060-09",
+    "unit": 60,
+    "q": "Thanks for ___ me with my homework yesterday.",
+    "options": [
+      "helping",
+      "to help",
+      "help",
+      "helped"
+    ],
+    "answer": "helping",
+    "explainUz": "thanks for dagi for predlogidan keyin -ing ishlatiladi."
+  },
+  {
+    "id": "u060-10",
+    "unit": 60,
+    "q": "We're thinking of ___ a dog for the children.",
+    "options": [
+      "got",
+      "getting",
+      "to get",
+      "get"
+    ],
+    "answer": "getting",
+    "explainUz": "think of predlog bilan keladi, shuning uchun feʼl -ing shaklida boʻladi."
+  },
+  {
+    "id": "u060-11",
+    "unit": 60,
+    "q": "Despite ___ all night, he wasn't tired at all.",
+    "options": [
+      "work",
+      "worked",
+      "working",
+      "to work"
+    ],
+    "answer": "working",
+    "explainUz": "despite dan keyin ot yoki -ing shakli keladi."
+  },
+  {
+    "id": "u060-12",
+    "unit": 60,
+    "q": "You can save a lot of money ___ cooking at home instead of eating out.",
+    "options": [
+      "with",
+      "for",
+      "in",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "Usulni bildirish uchun by + -ing ishlatiladi: by doing."
+  },
+  {
+    "id": "u061-01",
+    "unit": 61,
+    "q": "I've lived in London for years, so I'm used to ___ on the left.",
+    "options": [
+      "driven",
+      "driving",
+      "drive",
+      "drove"
+    ],
+    "answer": "driving",
+    "explainUz": "be used to dagi to predlog, shuning uchun -ing keladi: be used to doing."
+  },
+  {
+    "id": "u061-02",
+    "unit": 61,
+    "q": "At first the noise of the trains kept me awake, but I soon got ___ it.",
+    "options": [
+      "using to",
+      "use",
+      "used to",
+      "use to"
+    ],
+    "answer": "used to",
+    "explainUz": "get used to something = biror narsaga asta-sekin koʻnikmoq."
+  },
+  {
+    "id": "u061-03",
+    "unit": 61,
+    "q": "When I was a child, I ___ play football every day after school.",
+    "options": [
+      "was used to",
+      "got used to",
+      "am used to",
+      "used to"
+    ],
+    "answer": "used to",
+    "explainUz": "used to + feʼl oʻtmishdagi, hozir yoʻq odatni bildiradi."
+  },
+  {
+    "id": "u061-04",
+    "unit": 61,
+    "q": "Nodira has worked nights for years. She ___ sleeping during the day.",
+    "options": [
+      "is used to",
+      "used to",
+      "uses to",
+      "use to"
+    ],
+    "answer": "is used to",
+    "explainUz": "be used to doing = biror ishga koʻnikkan boʻlmoq; undan keyin -ing keladi."
+  },
+  {
+    "id": "u061-05",
+    "unit": 61,
+    "q": "It took me a long time to ___ used to the cold winters here.",
+    "options": [
+      "make",
+      "get",
+      "be",
+      "have"
+    ],
+    "answer": "get",
+    "explainUz": "Koʻnikish jarayoni get used to bilan ifodalanadi."
+  },
+  {
+    "id": "u061-06",
+    "unit": 61,
+    "q": "My grandfather isn't used to ___ a smartphone, so he often asks me for help.",
+    "options": [
+      "used",
+      "uses",
+      "using",
+      "use"
+    ],
+    "answer": "using",
+    "explainUz": "not be used to doing = koʻnikmagan; to dan keyin -ing ishlatiladi."
+  },
+  {
+    "id": "u061-07",
+    "unit": 61,
+    "q": "I ___ live in Tashkent, but now I live in Bukhara.",
+    "options": [
+      "am used to",
+      "was used to",
+      "get used to",
+      "used to"
+    ],
+    "answer": "used to",
+    "explainUz": "Oʻtmishda boʻlgan, hozir esa yoʻq holat used to + feʼl bilan beriladi."
+  },
+  {
+    "id": "u061-08",
+    "unit": 61,
+    "q": "Don't worry about the new job. You'll ___ used to it in a few weeks.",
+    "options": [
+      "get",
+      "getting",
+      "got",
+      "to get"
+    ],
+    "answer": "get",
+    "explainUz": "will dan keyin oddiy feʼl keladi: will get used to (koʻnikib qolasan)."
+  },
+  {
+    "id": "u061-09",
+    "unit": 61,
+    "q": "We weren't used to ___ so much rice, so the food felt heavy at first.",
+    "options": [
+      "eaten",
+      "eating",
+      "eat",
+      "ate"
+    ],
+    "answer": "eating",
+    "explainUz": "be used to + -ing: to bu yerda predlog."
+  },
+  {
+    "id": "u061-10",
+    "unit": 61,
+    "q": "I'm not used to ___ up this early. I'm usually still asleep at six.",
+    "options": [
+      "got",
+      "be getting",
+      "getting",
+      "get"
+    ],
+    "answer": "getting",
+    "explainUz": "be used to doing tuzilmasida feʼl -ing shaklida keladi."
+  },
+  {
+    "id": "u061-11",
+    "unit": 61,
+    "q": "Did you ___ go to the cinema a lot when you were younger?",
+    "options": [
+      "used to",
+      "get used to",
+      "be used to",
+      "use to"
+    ],
+    "answer": "use to",
+    "explainUz": "Soʻroq va inkorda did bilan used to emas, use to yoziladi: Did you use to ...?"
+  },
+  {
+    "id": "u061-12",
+    "unit": 61,
+    "q": "Foreign students often find it hard to get used to ___ in a different language.",
+    "options": [
+      "studying",
+      "study",
+      "studied",
+      "be studying"
+    ],
+    "answer": "studying",
+    "explainUz": "get used to doing: to predlog boʻlgani uchun feʼl -ing shaklida."
+  },
+  {
+    "id": "u062-01",
+    "unit": 62,
+    "q": "Do you feel like ___ out for a pizza tonight?",
+    "options": [
+      "go",
+      "gone",
+      "going",
+      "to go"
+    ],
+    "answer": "going",
+    "explainUz": "feel like (= xohlamoq) dagi like predlog, undan keyin -ing keladi."
+  },
+  {
+    "id": "u062-02",
+    "unit": 62,
+    "q": "In the end, we decided against ___ a new car.",
+    "options": [
+      "to buy",
+      "buy",
+      "bought",
+      "buying"
+    ],
+    "answer": "buying",
+    "explainUz": "decide against + -ing = biror ishni qilmaslikka qaror qilmoq."
+  },
+  {
+    "id": "u062-03",
+    "unit": 62,
+    "q": "The police accused him ___ the documents.",
+    "options": [
+      "of stealing",
+      "for stealing",
+      "to steal",
+      "stealing"
+    ],
+    "answer": "of stealing",
+    "explainUz": "accuse somebody of doing: accuse feʼli of predlogi bilan ishlatiladi."
+  },
+  {
+    "id": "u062-04",
+    "unit": 62,
+    "q": "I apologised ___ late to the meeting.",
+    "options": [
+      "being",
+      "for being",
+      "to be",
+      "of being"
+    ],
+    "answer": "for being",
+    "explainUz": "apologise for doing: uzr soʻrash sababi for + -ing bilan beriladi."
+  },
+  {
+    "id": "u062-05",
+    "unit": 62,
+    "q": "Nothing will stop me ___ my dream of becoming a pilot.",
+    "options": [
+      "of following",
+      "for following",
+      "from following",
+      "to follow"
+    ],
+    "answer": "from following",
+    "explainUz": "stop/prevent somebody from doing: from predlogi bilan ishlatiladi."
+  },
+  {
+    "id": "u062-06",
+    "unit": 62,
+    "q": "My father insisted ___ for everyone's dinner.",
+    "options": [
+      "to pay",
+      "in paying",
+      "for paying",
+      "on paying"
+    ],
+    "answer": "on paying",
+    "explainUz": "insist on doing: insist feʼli on predlogini talab qiladi."
+  },
+  {
+    "id": "u062-07",
+    "unit": 62,
+    "q": "Kamola finally succeeded ___ her driving test on the third attempt.",
+    "options": [
+      "in passing",
+      "to pass",
+      "on passing",
+      "at passing"
+    ],
+    "answer": "in passing",
+    "explainUz": "succeed in doing: succeed dan keyin in + -ing keladi."
+  },
+  {
+    "id": "u062-08",
+    "unit": 62,
+    "q": "Have you ever thought ___ abroad for a few years?",
+    "options": [
+      "on working",
+      "of working",
+      "to work",
+      "for working"
+    ],
+    "answer": "of working",
+    "explainUz": "think of/about doing: predlogdan keyin -ing ishlatiladi."
+  },
+  {
+    "id": "u062-09",
+    "unit": 62,
+    "q": "Everyone congratulated Aziza ___ the chess tournament.",
+    "options": [
+      "to win",
+      "of winning",
+      "on winning",
+      "about winning"
+    ],
+    "answer": "on winning",
+    "explainUz": "congratulate somebody on doing: on predlogi ishlatiladi."
+  },
+  {
+    "id": "u062-10",
+    "unit": 62,
+    "q": "My grandmother doesn't approve ___ in the street.",
+    "options": [
+      "to eat",
+      "for eating",
+      "on eating",
+      "of eating"
+    ],
+    "answer": "of eating",
+    "explainUz": "approve of doing: approve feʼli of predlogi bilan keladi."
+  },
+  {
+    "id": "u062-11",
+    "unit": 62,
+    "q": "Thank you ___ me to your party. I had a great time.",
+    "options": [
+      "for inviting",
+      "to invite",
+      "of inviting",
+      "inviting"
+    ],
+    "answer": "for inviting",
+    "explainUz": "thank somebody for doing: minnatdorlik sababi for + -ing bilan beriladi."
+  },
+  {
+    "id": "u062-12",
+    "unit": 62,
+    "q": "They blamed the driver ___ the accident.",
+    "options": [
+      "on causing",
+      "for causing",
+      "of causing",
+      "to cause"
+    ],
+    "answer": "for causing",
+    "explainUz": "blame somebody for doing: blame feʼli for predlogi bilan ishlatiladi."
+  },
+  {
+    "id": "u063-01",
+    "unit": 63,
+    "q": "There's no point ___ him. He never answers his phone.",
+    "options": [
+      "to call",
+      "for calling",
+      "on calling",
+      "in calling"
+    ],
+    "answer": "in calling",
+    "explainUz": "There's no point in doing = buni qilishdan foyda yoʻq; in dan keyin -ing."
+  },
+  {
+    "id": "u063-02",
+    "unit": 63,
+    "q": "The new museum is really worth ___.",
+    "options": [
+      "visiting",
+      "to visit",
+      "visit",
+      "visited"
+    ],
+    "answer": "visiting",
+    "explainUz": "be worth doing = qilishga arziydi; worth dan keyin -ing keladi."
+  },
+  {
+    "id": "u063-03",
+    "unit": 63,
+    "q": "It's no use ___ about it now. The train has already left.",
+    "options": [
+      "worried",
+      "worrying",
+      "to worry",
+      "worry"
+    ],
+    "answer": "worrying",
+    "explainUz": "It's no use doing = foydasi yoʻq; bu iborada -ing ishlatiladi."
+  },
+  {
+    "id": "u063-04",
+    "unit": 63,
+    "q": "I had difficulty ___ a parking space this morning.",
+    "options": [
+      "find",
+      "found",
+      "finding",
+      "to find"
+    ],
+    "answer": "finding",
+    "explainUz": "have difficulty (in) doing: qiyinchilik bilan qilmoq; -ing ishlatiladi."
+  },
+  {
+    "id": "u063-05",
+    "unit": 63,
+    "q": "He spends hours ___ video games every weekend.",
+    "options": [
+      "to play",
+      "play",
+      "for playing",
+      "playing"
+    ],
+    "answer": "playing",
+    "explainUz": "spend time doing: vaqtni biror ishga sarflamoq; -ing keladi."
+  },
+  {
+    "id": "u063-06",
+    "unit": 63,
+    "q": "We wasted the whole afternoon ___ for the plumber.",
+    "options": [
+      "waiting",
+      "to wait",
+      "wait",
+      "for waiting"
+    ],
+    "answer": "waiting",
+    "explainUz": "waste time doing: vaqtni behuda sarflamoq; -ing ishlatiladi."
+  },
+  {
+    "id": "u063-07",
+    "unit": 63,
+    "q": "Shall we go ___ in the lake this afternoon?",
+    "options": [
+      "for swimming",
+      "swimming",
+      "to swim",
+      "swim"
+    ],
+    "answer": "swimming",
+    "explainUz": "Sport va dam olish faoliyatlari uchun go doing ishlatiladi: go swimming, go fishing."
+  },
+  {
+    "id": "u063-08",
+    "unit": 63,
+    "q": "It's not worth ___ that old car repaired. Buy a new one.",
+    "options": [
+      "get",
+      "got",
+      "getting",
+      "to get"
+    ],
+    "answer": "getting",
+    "explainUz": "not worth doing = qilishga arzimaydi; worth dan keyin -ing keladi."
+  },
+  {
+    "id": "u063-09",
+    "unit": 63,
+    "q": "Did you have any trouble ___ the instructions?",
+    "options": [
+      "to understand",
+      "understand",
+      "understood",
+      "understanding"
+    ],
+    "answer": "understanding",
+    "explainUz": "have trouble doing: biror ishni qilishda qiynalmoq; -ing ishlatiladi."
+  },
+  {
+    "id": "u063-10",
+    "unit": 63,
+    "q": "It's no good ___ to her. She's already made up her mind.",
+    "options": [
+      "talking",
+      "to talk",
+      "talk",
+      "talked"
+    ],
+    "answer": "talking",
+    "explainUz": "It's no good doing = foydasiz; iboradan keyin -ing keladi."
+  },
+  {
+    "id": "u063-11",
+    "unit": 63,
+    "q": "Is it worth ___ extra for a window seat?",
+    "options": [
+      "paid",
+      "paying",
+      "to pay",
+      "pay"
+    ],
+    "answer": "paying",
+    "explainUz": "Is it worth doing? — worth dan keyin feʼl -ing shaklida boʻladi."
+  },
+  {
+    "id": "u063-12",
+    "unit": 63,
+    "q": "My brother went ___ in the mountains last winter.",
+    "options": [
+      "ski",
+      "for skiing",
+      "skiing",
+      "to ski"
+    ],
+    "answer": "skiing",
+    "explainUz": "go + -ing faoliyat nomini bildiradi: go skiing (go for skiing notoʻgʻri)."
+  },
+  {
+    "id": "u064-01",
+    "unit": 64,
+    "q": "I went to the chemist's ___ some aspirin.",
+    "options": [
+      "to buy",
+      "for buy",
+      "for buying",
+      "buying"
+    ],
+    "answer": "to buy",
+    "explainUz": "Maqsad (nima uchun) to + feʼl bilan ifodalanadi; for + feʼl notoʻgʻri."
+  },
+  {
+    "id": "u064-02",
+    "unit": 64,
+    "q": "We stopped at a café ___ a coffee.",
+    "options": [
+      "for to",
+      "for",
+      "to",
+      "so that"
+    ],
+    "answer": "for",
+    "explainUz": "Maqsad ot boʻlsa, for + ot ishlatiladi: for a coffee."
+  },
+  {
+    "id": "u064-03",
+    "unit": 64,
+    "q": "This knife is only used ___ bread.",
+    "options": [
+      "for cut",
+      "cutting",
+      "for cutting",
+      "to cutting"
+    ],
+    "answer": "for cutting",
+    "explainUz": "Narsaning vazifasini bildirish uchun for + -ing ishlatiladi."
+  },
+  {
+    "id": "u064-04",
+    "unit": 64,
+    "q": "Please speak slowly ___ everyone can understand you.",
+    "options": [
+      "to",
+      "for",
+      "for that",
+      "so that"
+    ],
+    "answer": "so that",
+    "explainUz": "Maqsad gapida ega va can boʻlsa, so that ishlatiladi: so that somebody can."
+  },
+  {
+    "id": "u064-05",
+    "unit": 64,
+    "q": "We had a big party ___ Rustam's birthday.",
+    "options": [
+      "for",
+      "to",
+      "so that",
+      "for to"
+    ],
+    "answer": "for",
+    "explainUz": "Sabab/maqsad ot bilan berilsa, for ishlatiladi: for somebody's birthday."
+  },
+  {
+    "id": "u064-06",
+    "unit": 64,
+    "q": "I'm bored. I haven't got anything ___.",
+    "options": [
+      "for doing",
+      "to do",
+      "for do",
+      "doing"
+    ],
+    "answer": "to do",
+    "explainUz": "anything/something/nothing dan keyin uning vazifasini to + feʼl bildiradi: anything to do."
+  },
+  {
+    "id": "u064-07",
+    "unit": 64,
+    "q": "I left home early ___ I wouldn't miss the bus.",
+    "options": [
+      "for",
+      "in order to",
+      "so that",
+      "to"
+    ],
+    "answer": "so that",
+    "explainUz": "Inkor maqsad (... boʻlmasligi uchun) koʻpincha so that + won't/wouldn't bilan beriladi."
+  },
+  {
+    "id": "u064-08",
+    "unit": 64,
+    "q": "She put on sunglasses ___ her eyes from the sun.",
+    "options": [
+      "for protect",
+      "for protecting",
+      "so that protect",
+      "to protect"
+    ],
+    "answer": "to protect",
+    "explainUz": "Kishining harakat maqsadi to + feʼl bilan beriladi."
+  },
+  {
+    "id": "u064-09",
+    "unit": 64,
+    "q": "I haven't got time ___ to the gym today.",
+    "options": [
+      "to go",
+      "for going",
+      "go",
+      "for go"
+    ],
+    "answer": "to go",
+    "explainUz": "time, money, chance kabi otlardan keyin to + feʼl keladi: time to do."
+  },
+  {
+    "id": "u064-10",
+    "unit": 64,
+    "q": "We need a bigger table ___ everyone to sit around.",
+    "options": [
+      "so",
+      "for",
+      "to",
+      "so that"
+    ],
+    "answer": "for",
+    "explainUz": "for + kishi + to + feʼl tuzilmasi: for everyone to sit."
+  },
+  {
+    "id": "u064-11",
+    "unit": 64,
+    "q": "He phoned me ___ that he'd be late.",
+    "options": [
+      "for say",
+      "so that say",
+      "to say",
+      "for saying"
+    ],
+    "answer": "to say",
+    "explainUz": "Harakat maqsadi to + feʼl bilan ifodalanadi: phoned to say."
+  },
+  {
+    "id": "u064-12",
+    "unit": 64,
+    "q": "I'll write the address down ___ you don't forget it.",
+    "options": [
+      "to",
+      "for",
+      "in order to",
+      "so that"
+    ],
+    "answer": "so that",
+    "explainUz": "Maqsad gapida alohida ega (you) boʻlsa, so that ishlatiladi."
+  },
+  {
+    "id": "u065-01",
+    "unit": 65,
+    "q": "This book is difficult ___.",
+    "options": [
+      "for understand",
+      "to understand",
+      "to understand it",
+      "understanding"
+    ],
+    "answer": "to understand",
+    "explainUz": "difficult/easy + to + feʼl; gap egasi obyekt vazifasida boʻlgani uchun it qoʻshilmaydi."
+  },
+  {
+    "id": "u065-02",
+    "unit": 65,
+    "q": "It was very kind ___ to help me with the move.",
+    "options": [
+      "to you",
+      "by you",
+      "of you",
+      "for you"
+    ],
+    "answer": "of you",
+    "explainUz": "Kishining xulqini baholashda kind/nice/silly + of somebody + to do ishlatiladi."
+  },
+  {
+    "id": "u065-03",
+    "unit": 65,
+    "q": "I was sorry ___ that you've been ill.",
+    "options": [
+      "hearing",
+      "hear",
+      "for hearing",
+      "to hear"
+    ],
+    "answer": "to hear",
+    "explainUz": "sorry/glad/pleased kabi sifatlardan keyin his-tuygʻu sababi to + feʼl bilan beriladi."
+  },
+  {
+    "id": "u065-04",
+    "unit": 65,
+    "q": "Aziz was the last person ___ the office last night.",
+    "options": [
+      "to leave",
+      "leaving",
+      "left",
+      "leave"
+    ],
+    "answer": "to leave",
+    "explainUz": "the first/the last/the next/the only dan keyin to + feʼl keladi."
+  },
+  {
+    "id": "u065-05",
+    "unit": 65,
+    "q": "Take an umbrella. It's likely ___ later.",
+    "options": [
+      "rained",
+      "to rain",
+      "raining",
+      "rain"
+    ],
+    "answer": "to rain",
+    "explainUz": "be likely to do = ehtimoli katta; likely dan keyin to + feʼl."
+  },
+  {
+    "id": "u065-06",
+    "unit": 65,
+    "q": "Don't worry, she's sure ___ the exam. She's worked so hard.",
+    "options": [
+      "pass",
+      "that pass",
+      "to pass",
+      "passing"
+    ],
+    "answer": "to pass",
+    "explainUz": "be sure to do = albatta qiladi; sure dan keyin to + feʼl."
+  },
+  {
+    "id": "u065-07",
+    "unit": 65,
+    "q": "I was surprised ___ Jamshid at the concert.",
+    "options": [
+      "seeing",
+      "see",
+      "for seeing",
+      "to see"
+    ],
+    "answer": "to see",
+    "explainUz": "surprised dan keyin his-tuygʻuga sabab boʻlgan harakat to + feʼl bilan beriladi."
+  },
+  {
+    "id": "u065-08",
+    "unit": 65,
+    "q": "Is the water safe ___?",
+    "options": [
+      "to drink",
+      "to drink it",
+      "drinking",
+      "for drink"
+    ],
+    "answer": "to drink",
+    "explainUz": "Sifat + to + feʼl tuzilmasida ega (the water) feʼlning obyekti, shuning uchun it takrorlanmaydi."
+  },
+  {
+    "id": "u065-09",
+    "unit": 65,
+    "q": "Who was the first person ___ on the Moon?",
+    "options": [
+      "walks",
+      "to walk",
+      "walking",
+      "walked"
+    ],
+    "answer": "to walk",
+    "explainUz": "the first + to + feʼl: birinchi boʻlib qilgan kishini bildiradi."
+  },
+  {
+    "id": "u065-10",
+    "unit": 65,
+    "q": "We're bound ___ late if we don't leave now.",
+    "options": [
+      "be",
+      "been",
+      "to be",
+      "being"
+    ],
+    "answer": "to be",
+    "explainUz": "be bound to do = muqarrar, albatta shunday boʻladi; to + feʼl."
+  },
+  {
+    "id": "u065-11",
+    "unit": 65,
+    "q": "It's very generous ___ to pay for everyone.",
+    "options": [
+      "for your uncle",
+      "to your uncle",
+      "by your uncle",
+      "of your uncle"
+    ],
+    "answer": "of your uncle",
+    "explainUz": "generous, kind, careless kabi xulq sifatlaridan keyin of + kishi ishlatiladi."
+  },
+  {
+    "id": "u065-12",
+    "unit": 65,
+    "q": "He's the only one ___ the answer.",
+    "options": [
+      "to know",
+      "knowing",
+      "knew",
+      "know"
+    ],
+    "answer": "to know",
+    "explainUz": "the only one dan keyin to + feʼl keladi: the only one to do."
+  },
+  {
+    "id": "u066-01",
+    "unit": 66,
+    "q": "I don't like swimming in the sea. I'm always afraid ___ by a jellyfish.",
+    "options": [
+      "of being stung",
+      "to be stung"
+    ],
+    "answer": "of being stung",
+    "explainUz": "Tasodifan boʻlishi mumkin boʻlgan yomon narsadan qoʻrqish: afraid of doing."
+  },
+  {
+    "id": "u066-02",
+    "unit": 66,
+    "q": "Malika was afraid ___ the teacher a question in case everyone laughed.",
+    "options": [
+      "of asking",
+      "to ask"
+    ],
+    "answer": "to ask",
+    "explainUz": "Biror ishni oqibatidan qoʻrqib qilmaslik: afraid to do (u savol bermadi). afraid of doing esa tasodifan yomon narsa sodir boʻlishidan qoʻrqish."
+  },
+  {
+    "id": "u066-03",
+    "unit": 66,
+    "q": "I carried the tray very carefully because I was afraid ___ the glasses.",
+    "options": [
+      "of dropping",
+      "to drop"
+    ],
+    "answer": "of dropping",
+    "explainUz": "Tasodifiy hodisadan (sindirib qoʻyishdan) qoʻrqish afraid of doing bilan beriladi."
+  },
+  {
+    "id": "u066-04",
+    "unit": 66,
+    "q": "Are you interested ___ a Spanish course with me?",
+    "options": [
+      "to take",
+      "in taking"
+    ],
+    "answer": "in taking",
+    "explainUz": "interested in doing = biror ishni qilishni xohlamoq, oʻylab koʻrmoq."
+  },
+  {
+    "id": "u066-05",
+    "unit": 66,
+    "q": "I was interested ___ that the café on the corner is closing.",
+    "options": [
+      "to hear",
+      "in hearing"
+    ],
+    "answer": "to hear",
+    "explainUz": "interested to hear/see/know = eshitgan/bilgan narsa qiziq tuyuldi."
+  },
+  {
+    "id": "u066-06",
+    "unit": 66,
+    "q": "I'm sorry ___ that your grandmother is in hospital.",
+    "options": [
+      "for hearing",
+      "to hear"
+    ],
+    "answer": "to hear",
+    "explainUz": "Boshqa kishining holatiga achinish: sorry to hear (sorry for emas)."
+  },
+  {
+    "id": "u066-07",
+    "unit": 66,
+    "q": "I'm sorry ___ so rude to you yesterday.",
+    "options": [
+      "for being",
+      "to be"
+    ],
+    "answer": "for being",
+    "explainUz": "Oʻtgan ish uchun uzr soʻrash: sorry for doing."
+  },
+  {
+    "id": "u066-08",
+    "unit": 66,
+    "q": "We're thinking ___ to a bigger flat next year.",
+    "options": [
+      "to move",
+      "of moving"
+    ],
+    "answer": "of moving",
+    "explainUz": "think dan keyin predlog keladi: think of doing (think to do notoʻgʻri)."
+  },
+  {
+    "id": "u066-09",
+    "unit": 66,
+    "q": "She dreams ___ her own restaurant one day.",
+    "options": [
+      "of opening",
+      "to open"
+    ],
+    "answer": "of opening",
+    "explainUz": "dream of doing: dream feʼli of predlogi bilan ishlatiladi."
+  },
+  {
+    "id": "u066-10",
+    "unit": 66,
+    "q": "We hope ___ the project by March.",
+    "options": [
+      "to finish",
+      "finishing",
+      "of finishing"
+    ],
+    "answer": "to finish",
+    "explainUz": "hope dan keyin to + feʼl keladi: hope to do."
+  },
+  {
+    "id": "u066-11",
+    "unit": 66,
+    "q": "The guards prevented the fans ___ onto the pitch.",
+    "options": [
+      "from running",
+      "to run",
+      "of running"
+    ],
+    "answer": "from running",
+    "explainUz": "prevent somebody from doing (prevent somebody to do notoʻgʻri)."
+  },
+  {
+    "id": "u066-12",
+    "unit": 66,
+    "q": "I'll be sorry ___ this city. I've had a wonderful time here.",
+    "options": [
+      "for leaving",
+      "to leave"
+    ],
+    "answer": "to leave",
+    "explainUz": "Kelajakdagi holatdan afsuslanish/xafa boʻlish: sorry to do."
+  },
+  {
+    "id": "u067-01",
+    "unit": 67,
+    "q": "I saw the thief ___ out of the window and run away.",
+    "options": [
+      "climbing",
+      "to climb",
+      "climb"
+    ],
+    "answer": "climb",
+    "explainUz": "Harakatni boshidan oxirigacha koʻrganda see somebody do (to siz feʼl) ishlatiladi."
+  },
+  {
+    "id": "u067-02",
+    "unit": 67,
+    "q": "When I looked out, I saw the children ___ in the garden.",
+    "options": [
+      "played",
+      "to play",
+      "playing"
+    ],
+    "answer": "playing",
+    "explainUz": "Qaraganda harakat davom etayotgan boʻlsa, see somebody doing ishlatiladi."
+  },
+  {
+    "id": "u067-03",
+    "unit": 67,
+    "q": "Can you smell something ___? I think the toast is on fire.",
+    "options": [
+      "burn",
+      "to burn",
+      "burning"
+    ],
+    "answer": "burning",
+    "explainUz": "Ayni paytda davom etayotgan jarayon: smell something doing."
+  },
+  {
+    "id": "u067-04",
+    "unit": 67,
+    "q": "We watched the plane ___ off and then went home.",
+    "options": [
+      "taken",
+      "to take",
+      "take"
+    ],
+    "answer": "take",
+    "explainUz": "Tugallangan harakatni kuzatish: watch something do (to ishlatilmaydi)."
+  },
+  {
+    "id": "u067-05",
+    "unit": 67,
+    "q": "I noticed a man ___ outside our house when I left, and he was still there when I came back.",
+    "options": [
+      "stand",
+      "to stand",
+      "standing"
+    ],
+    "answer": "standing",
+    "explainUz": "Davom etayotgan holatni sezish: notice somebody doing."
+  },
+  {
+    "id": "u067-06",
+    "unit": 67,
+    "q": "Listen! Can you hear someone ___ for help?",
+    "options": [
+      "shout",
+      "to shout",
+      "shouting"
+    ],
+    "answer": "shouting",
+    "explainUz": "Hozir eshitilayotgan, davom etayotgan harakat: hear somebody doing."
+  },
+  {
+    "id": "u067-07",
+    "unit": 67,
+    "q": "I watched the chef ___ the whole fish in less than a minute.",
+    "options": [
+      "cleaning",
+      "to clean",
+      "clean"
+    ],
+    "answer": "clean",
+    "explainUz": "Harakat toʻliq (boshidan oxirigacha) kuzatilgan boʻlsa, watch somebody do ishlatiladi."
+  },
+  {
+    "id": "u067-08",
+    "unit": 67,
+    "q": "As I walked past the bus stop, I saw Dilshod ___ for the bus.",
+    "options": [
+      "wait",
+      "to wait",
+      "waiting"
+    ],
+    "answer": "waiting",
+    "explainUz": "Yonidan oʻtayotganda koʻrilgan, davom etayotgan harakat: see somebody doing."
+  },
+  {
+    "id": "u067-09",
+    "unit": 67,
+    "q": "The witness said she saw the car ___ the cyclist and then drive away.",
+    "options": [
+      "hitting",
+      "to hit",
+      "hit"
+    ],
+    "answer": "hit",
+    "explainUz": "Qisqa, toʻliq tugagan harakat: see something do."
+  },
+  {
+    "id": "u067-10",
+    "unit": 67,
+    "q": "I've never heard Laylo ___. Does she have a good voice?",
+    "options": [
+      "sang",
+      "to sing",
+      "sing"
+    ],
+    "answer": "sing",
+    "explainUz": "Harakatni umuman (toʻliq) eshitish haqida: hear somebody do."
+  },
+  {
+    "id": "u067-11",
+    "unit": 67,
+    "q": "Through the window, I could see Akmal ___ on his laptop.",
+    "options": [
+      "worked",
+      "to work",
+      "working"
+    ],
+    "answer": "working",
+    "explainUz": "Kuzatilgan paytda harakat davom etayotgan boʻlsa, -ing ishlatiladi."
+  },
+  {
+    "id": "u067-12",
+    "unit": 67,
+    "q": "I heard him ___ the door, start the engine and drive off.",
+    "options": [
+      "locking",
+      "to lock",
+      "lock"
+    ],
+    "answer": "lock",
+    "explainUz": "Ketma-ket, toʻliq bajarilgan harakatlar: hear somebody do."
+  },
+  {
+    "id": "u068-01",
+    "unit": 68,
+    "q": "___ the door quietly, she walked into the kitchen.",
+    "options": [
+      "Opening",
+      "Opened",
+      "To open",
+      "Open"
+    ],
+    "answer": "Opening",
+    "explainUz": "Bir harakat ikkinchisidan oldin qisqa vaqtda boʻlsa, -ing gap ishlatiladi: Opening ..., she ..."
+  },
+  {
+    "id": "u068-02",
+    "unit": 68,
+    "q": "Be careful when ___ the road.",
+    "options": [
+      "to cross",
+      "crossing",
+      "cross",
+      "crossed"
+    ],
+    "answer": "crossing",
+    "explainUz": "when/while dan keyin -ing gap bir vaqtda boʻlayotgan harakatni bildiradi."
+  },
+  {
+    "id": "u068-03",
+    "unit": 68,
+    "q": "___ dinner, we went for a walk along the river.",
+    "options": [
+      "Have finished",
+      "Having finish",
+      "Having finished",
+      "Finished"
+    ],
+    "answer": "Having finished",
+    "explainUz": "Birinchi harakat tugagach ikkinchisi boshlansa, Having + V3 ishlatiladi."
+  },
+  {
+    "id": "u068-04",
+    "unit": 68,
+    "q": "___ very hungry, I made myself a sandwich.",
+    "options": [
+      "Felt",
+      "To feel",
+      "Feel",
+      "Feeling"
+    ],
+    "answer": "Feeling",
+    "explainUz": "-ing gap sababni ham bildiradi: Feeling hungry = Because I felt hungry."
+  },
+  {
+    "id": "u068-05",
+    "unit": 68,
+    "q": "___ a car, Anvar has to take the bus to work.",
+    "options": [
+      "Not having",
+      "Having not",
+      "Not have",
+      "No having"
+    ],
+    "answer": "Not having",
+    "explainUz": "Inkor sababni bildirishda not -ing oldidan qoʻyiladi: Not having ..."
+  },
+  {
+    "id": "u068-06",
+    "unit": 68,
+    "q": "My grandmother was sitting by the window ___ a newspaper.",
+    "options": [
+      "was reading",
+      "reading",
+      "read",
+      "to read"
+    ],
+    "answer": "reading",
+    "explainUz": "Ikki harakat bir vaqtda boʻlsa, ikkinchisi -ing gap bilan beriladi."
+  },
+  {
+    "id": "u068-07",
+    "unit": 68,
+    "q": "I cut my finger while ___ onions.",
+    "options": [
+      "chop",
+      "to chop",
+      "chopping",
+      "chopped"
+    ],
+    "answer": "chopping",
+    "explainUz": "Bir harakat boshqasi davomida boʻlsa, while + -ing ishlatiladi."
+  },
+  {
+    "id": "u068-08",
+    "unit": 68,
+    "q": "___ a student, she gets a discount at the cinema.",
+    "options": [
+      "Been",
+      "Be",
+      "To be",
+      "Being"
+    ],
+    "answer": "Being",
+    "explainUz": "Sababni bildirishda Being + ot/sifat ishlatiladi: Being a student = Because she is a student."
+  },
+  {
+    "id": "u068-09",
+    "unit": 68,
+    "q": "Jasur hurt his back ___ to lift the fridge on his own.",
+    "options": [
+      "trying",
+      "tried",
+      "to try",
+      "try"
+    ],
+    "answer": "trying",
+    "explainUz": "Bir harakat (hurt) boshqasi davomida (trying) sodir boʻlganda -ing gap ishlatiladi."
+  },
+  {
+    "id": "u068-10",
+    "unit": 68,
+    "q": "She went out, ___ the door behind her.",
+    "options": [
+      "slam",
+      "slamming",
+      "slammed",
+      "to slam"
+    ],
+    "answer": "slamming",
+    "explainUz": "Bir vaqtda yoki ketma-ket boʻlgan harakatni -ing gap bilan qoʻshish mumkin."
+  },
+  {
+    "id": "u068-11",
+    "unit": 68,
+    "q": "___ that the shop was closed, we went home.",
+    "options": [
+      "To realise",
+      "Realise",
+      "Realising",
+      "Realised"
+    ],
+    "answer": "Realising",
+    "explainUz": "Sabab: Realising that ... = Because we realised that ..."
+  },
+  {
+    "id": "u068-12",
+    "unit": 68,
+    "q": "___ seen the film before, I knew how it ended.",
+    "options": [
+      "Being",
+      "Have",
+      "Had",
+      "Having"
+    ],
+    "answer": "Having",
+    "explainUz": "Oldin sodir boʻlgan sabab Having + V3 bilan beriladi: Having seen ..."
+  }
+]

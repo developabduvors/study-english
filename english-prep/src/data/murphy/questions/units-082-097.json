@@ -1,0 +1,2446 @@
+[
+  {
+    "id": "u082-01",
+    "unit": 82,
+    "q": "Did you hurt ___ when you fell off your bike?",
+    "options": [
+      "yourself",
+      "you",
+      "yours",
+      "your"
+    ],
+    "answer": "yourself",
+    "explainUz": "Harakatni bajargan odamning oʻzi zarar koʻrsa (subject = object), reflexive olmosh ishlatiladi: hurt yourself."
+  },
+  {
+    "id": "u082-02",
+    "unit": 82,
+    "q": "We've known ___ since we were children, so we're very close.",
+    "options": [
+      "ours",
+      "each other",
+      "ourselves",
+      "us"
+    ],
+    "answer": "each other",
+    "explainUz": "Ikki yoki undan ortiq kishi bir-birini bilsa, each other (bir-birini) ishlatiladi; ourselves esa 'oʻzimizni' degani."
+  },
+  {
+    "id": "u082-03",
+    "unit": 82,
+    "q": "After such a long day, I just want to sit down and ___.",
+    "options": [
+      "relax myself",
+      "relax me",
+      "relax"
+    ],
+    "answer": "relax",
+    "explainUz": "Relax feʼli inglizchada odatda reflexive olmoshsiz ishlatiladi: 'I relax', 'relax myself' emas."
+  },
+  {
+    "id": "u082-04",
+    "unit": 82,
+    "q": "What time shall we ___ tomorrow?",
+    "options": [
+      "meet",
+      "meet ourselves",
+      "meet us"
+    ],
+    "answer": "meet",
+    "explainUz": "Meet (uchrashmoq) feʼlidan keyin ourselves qoʻyilmaydi; 'we meet' yetarli."
+  },
+  {
+    "id": "u082-05",
+    "unit": 82,
+    "q": "Help ___ to some cake — there's plenty for everyone.",
+    "options": [
+      "yours",
+      "yourself",
+      "you",
+      "your"
+    ],
+    "answer": "yourself",
+    "explainUz": "'Help yourself' — mehmonga 'oʻzingiz olib yeng' degan doimiy ibora, reflexive olmosh bilan."
+  },
+  {
+    "id": "u082-06",
+    "unit": 82,
+    "q": "Nobody helped her; she painted the whole flat ___.",
+    "options": [
+      "hers",
+      "she",
+      "herself",
+      "her"
+    ],
+    "answer": "herself",
+    "explainUz": "Reflexive olmosh 'hech kim yordamisiz, oʻzi' maʼnosini kuchaytirish uchun ham ishlatiladi: she did it herself."
+  },
+  {
+    "id": "u082-07",
+    "unit": 82,
+    "q": "My grandfather often talks to ___ when he's working in the garden.",
+    "options": [
+      "him",
+      "his",
+      "he",
+      "himself"
+    ],
+    "answer": "himself",
+    "explainUz": "Odam oʻzi bilan gaplashsa, talk to himself deyiladi — gapiruvchi va tinglovchi bir kishi."
+  },
+  {
+    "id": "u082-08",
+    "unit": 82,
+    "q": "I can't ___ with all this noise outside.",
+    "options": [
+      "concentrate myself",
+      "concentrate me",
+      "concentrate"
+    ],
+    "answer": "concentrate",
+    "explainUz": "Concentrate feʼli reflexive olmoshsiz ishlatiladi: 'I can't concentrate'."
+  },
+  {
+    "id": "u082-09",
+    "unit": 82,
+    "q": "I didn't ___ very well yesterday, so I stayed at home.",
+    "options": [
+      "feel me",
+      "feel",
+      "feel myself"
+    ],
+    "answer": "feel",
+    "explainUz": "Holatni bildirganda feel reflexive olmoshsiz keladi: 'I don't feel well'."
+  },
+  {
+    "id": "u082-10",
+    "unit": 82,
+    "q": "The children enjoyed ___ a lot at the party.",
+    "options": [
+      "them",
+      "theirs",
+      "their",
+      "themselves"
+    ],
+    "answer": "themselves",
+    "explainUz": "Enjoy feʼli 'yaxshi vaqt oʻtkazmoq' maʼnosida reflexive olmosh talab qiladi: enjoy themselves."
+  },
+  {
+    "id": "u082-11",
+    "unit": 82,
+    "q": "The two neighbours never speak to ___ — they've been arguing for years.",
+    "options": [
+      "each other",
+      "themselves",
+      "them",
+      "theirs"
+    ],
+    "answer": "each other",
+    "explainUz": "Qoʻshnilar bir-biri bilan gaplashmaydi — oʻzaro harakat uchun each other kerak; themselves 'har biri oʻzi bilan' degan maʼno beradi."
+  },
+  {
+    "id": "u082-12",
+    "unit": 82,
+    "q": "Did you make this cake ___? It's delicious!",
+    "options": [
+      "yours",
+      "yourself",
+      "by you",
+      "your"
+    ],
+    "answer": "yourself",
+    "explainUz": "Gap oxiridagi yourself 'boshqa birov emas, aynan siz' degan urgʻuni beradi."
+  },
+  {
+    "id": "u083-01",
+    "unit": 83,
+    "q": "Ali is ___ — we went to school together.",
+    "options": [
+      "a friend of me",
+      "a my friend",
+      "my a friend",
+      "a friend of mine"
+    ],
+    "answer": "a friend of mine",
+    "explainUz": "'Doʻstlarimdan biri' maʼnosida a friend of mine tuzilmasi ishlatiladi (of + mine/yours/his)."
+  },
+  {
+    "id": "u083-02",
+    "unit": 83,
+    "q": "I'd love to have ___ room instead of sharing with my brother.",
+    "options": [
+      "my own",
+      "my self",
+      "own my",
+      "an own"
+    ],
+    "answer": "my own",
+    "explainUz": "Own faqat egalik soʻzidan keyin keladi: my own room — 'faqat menga tegishli xona'."
+  },
+  {
+    "id": "u083-03",
+    "unit": 83,
+    "q": "She lives ___ — she doesn't share the flat with anyone.",
+    "options": [
+      "by her",
+      "on her own",
+      "on herself",
+      "by her own"
+    ],
+    "answer": "on her own",
+    "explainUz": "'Yolgʻiz' maʼnosida on my/her own yoki by myself/herself ishlatiladi; 'on herself', 'by her own' notoʻgʻri."
+  },
+  {
+    "id": "u083-04",
+    "unit": 83,
+    "q": "He fixed the car ___ — nobody helped him.",
+    "options": [
+      "on himself",
+      "by him",
+      "by himself",
+      "by his own"
+    ],
+    "answer": "by himself",
+    "explainUz": "By + reflexive olmosh 'yordamsiz, yolgʻiz' degan maʼnoni beradi: by himself."
+  },
+  {
+    "id": "u083-05",
+    "unit": 83,
+    "q": "I borrowed this umbrella from ___ — I'll give it back tomorrow.",
+    "options": [
+      "a neighbour of ours",
+      "a neighbour of us",
+      "an our neighbour",
+      "our a neighbour"
+    ],
+    "answer": "a neighbour of ours",
+    "explainUz": "a/an + ot + of + ours/mine/yours tuzilmasi 'bizning qoʻshnilarimizdan biri' maʼnosini beradi."
+  },
+  {
+    "id": "u083-06",
+    "unit": 83,
+    "q": "Many young people dream of starting ___ business.",
+    "options": [
+      "own their",
+      "their own",
+      "theirs own",
+      "their owns"
+    ],
+    "answer": "their own",
+    "explainUz": "Own oʻzgarmaydi va egalik soʻzidan keyin keladi: their own business."
+  },
+  {
+    "id": "u083-07",
+    "unit": 83,
+    "q": "I don't like going to the cinema ___ — it's more fun with friends.",
+    "options": [
+      "by my own",
+      "by mine",
+      "on my own",
+      "on myself"
+    ],
+    "answer": "on my own",
+    "explainUz": "'Yolgʻiz' degani on my own (yoki by myself); predlog va olmosh juftligini aralashtirmang."
+  },
+  {
+    "id": "u083-08",
+    "unit": 83,
+    "q": "Is Kamola ___? I've seen you together a lot.",
+    "options": [
+      "a friend of you",
+      "your a friend",
+      "a your friend",
+      "a friend of yours"
+    ],
+    "answer": "a friend of yours",
+    "explainUz": "'Doʻstlaringizdan biri' — a friend of yours; of dan keyin yours (egalik olmoshi) keladi."
+  },
+  {
+    "id": "u083-09",
+    "unit": 83,
+    "q": "Our kids make ___ breakfast on Saturdays.",
+    "options": [
+      "them own",
+      "their own",
+      "own their",
+      "theirs"
+    ],
+    "answer": "their own",
+    "explainUz": "Ish-harakatni boshqalar emas, oʻzlari qilishini taʼkidlash uchun egalik soʻzi + own ishlatiladi: their own breakfast."
+  },
+  {
+    "id": "u083-10",
+    "unit": 83,
+    "q": "Can you finish this project ___, or do you need help?",
+    "options": [
+      "on yourself",
+      "by you",
+      "by yourself",
+      "by your own"
+    ],
+    "answer": "by yourself",
+    "explainUz": "'Yordamsiz' maʼnosida by yourself; 'by your own' ishlatilmaydi (faqat on your own)."
+  },
+  {
+    "id": "u083-11",
+    "unit": 83,
+    "q": "He doesn't rent any more — he has a flat ___ now.",
+    "options": [
+      "of him own",
+      "of himself",
+      "of own",
+      "of his own"
+    ],
+    "answer": "of his own",
+    "explainUz": "a/an + ot + of + egalik soʻzi + own: a flat of his own — 'oʻziga tegishli kvartira'."
+  },
+  {
+    "id": "u083-12",
+    "unit": 83,
+    "q": "Two colleagues ___ are coming to dinner tonight.",
+    "options": [
+      "of mine",
+      "of me",
+      "of my",
+      "of myself"
+    ],
+    "answer": "of mine",
+    "explainUz": "'Hamkasblarimdan ikkitasi' — two colleagues of mine; of dan keyin mine keladi."
+  },
+  {
+    "id": "u084-01",
+    "unit": 84,
+    "q": "___ a new café on the corner. Have you tried it?",
+    "options": [
+      "There's",
+      "It's",
+      "Its"
+    ],
+    "answer": "There's",
+    "explainUz": "Biror narsa mavjudligini birinchi marta aytganda there is ishlatiladi."
+  },
+  {
+    "id": "u084-02",
+    "unit": 84,
+    "q": "I went to that new café yesterday. ___ very good — the coffee was excellent.",
+    "options": [
+      "There was",
+      "It was"
+    ],
+    "answer": "It was",
+    "explainUz": "Avval tilga olingan aniq narsa haqida gapirganda it ishlatiladi (it = oʻsha kafe)."
+  },
+  {
+    "id": "u084-03",
+    "unit": 84,
+    "q": "___ a long way from here to the airport.",
+    "options": [
+      "It's",
+      "There's"
+    ],
+    "answer": "It's",
+    "explainUz": "Masofa haqida gapirganda it ishlatiladi: It's a long way from A to B."
+  },
+  {
+    "id": "u084-04",
+    "unit": 84,
+    "q": "___ too much traffic in the city centre this morning.",
+    "options": [
+      "It was",
+      "There was"
+    ],
+    "answer": "There was",
+    "explainUz": "Biror narsa (traffic) borligini bildirganda there was ishlatiladi."
+  },
+  {
+    "id": "u084-05",
+    "unit": 84,
+    "q": "___ a lot of people at the concert last night?",
+    "options": [
+      "Was it",
+      "Were they",
+      "Was there",
+      "Were there"
+    ],
+    "answer": "Were there",
+    "explainUz": "Koʻplikdagi ot (people) bor-yoʻqligini soʻraganda Were there…? shakli kerak."
+  },
+  {
+    "id": "u084-06",
+    "unit": 84,
+    "q": "___ difficult to find a parking space near the hospital.",
+    "options": [
+      "It's",
+      "There's",
+      "Its"
+    ],
+    "answer": "It's",
+    "explainUz": "It + sifat + to-infinitive: 'It's difficult to …' — bu yerda it keyingi harakatni bildiradi."
+  },
+  {
+    "id": "u084-07",
+    "unit": 84,
+    "q": "Don't worry — I'm sure ___ be a solution to this problem.",
+    "options": [
+      "there's must",
+      "there must",
+      "it must"
+    ],
+    "answer": "there must",
+    "explainUz": "there + modal feʼl + be: there must be — 'boʻlishi kerak' (mavjudlik)."
+  },
+  {
+    "id": "u084-08",
+    "unit": 84,
+    "q": "___ a cinema in this town, but it closed years ago.",
+    "options": [
+      "It used to be",
+      "There was used to be",
+      "There used to be"
+    ],
+    "answer": "There used to be",
+    "explainUz": "Oʻtmishda mavjud boʻlib, hozir yoʻq narsa uchun there used to be ishlatiladi."
+  },
+  {
+    "id": "u084-09",
+    "unit": 84,
+    "q": "Take a coat — ___ a strong wind today.",
+    "options": [
+      "there's",
+      "it's"
+    ],
+    "answer": "there's",
+    "explainUz": "Wind — ot, shuning uchun 'there's a strong wind'; sifat boʻlsa 'it's windy' deyilardi."
+  },
+  {
+    "id": "u084-10",
+    "unit": 84,
+    "q": "I don't know the name of the street, but ___ starts with B, I think.",
+    "options": [
+      "there",
+      "it"
+    ],
+    "answer": "it",
+    "explainUz": "Aniq narsa (koʻchaning nomi) haqida gapirganda it ishlatiladi."
+  },
+  {
+    "id": "u084-11",
+    "unit": 84,
+    "q": "___ no point in waiting — the bus has already gone.",
+    "options": [
+      "There's",
+      "It's"
+    ],
+    "answer": "There's",
+    "explainUz": "'Maʼnosi yoʻq' degan iboraning shakli: there's no point in + -ing."
+  },
+  {
+    "id": "u084-12",
+    "unit": 84,
+    "q": "___ dangerous to swim in this river — the current is very strong.",
+    "options": [
+      "Its",
+      "It's",
+      "There's"
+    ],
+    "answer": "It's",
+    "explainUz": "It + sifat + to-infinitive tuzilmasi: It's dangerous to swim…"
+  },
+  {
+    "id": "u085-01",
+    "unit": 85,
+    "q": "I need to buy ___ bread on the way home.",
+    "options": [
+      "any",
+      "some"
+    ],
+    "answer": "some",
+    "explainUz": "Darak gapda nomaʼlum miqdor uchun some ishlatiladi."
+  },
+  {
+    "id": "u085-02",
+    "unit": 85,
+    "q": "We didn't have ___ problems finding the hotel.",
+    "options": [
+      "any",
+      "some"
+    ],
+    "answer": "any",
+    "explainUz": "Inkor gapda some oʻrniga any ishlatiladi."
+  },
+  {
+    "id": "u085-03",
+    "unit": 85,
+    "q": "Can I have ___ water, please? I'm really thirsty.",
+    "options": [
+      "any",
+      "some"
+    ],
+    "answer": "some",
+    "explainUz": "Iltimos va taklif qilish savollarida (javob 'ha' kutilganda) some ishlatiladi."
+  },
+  {
+    "id": "u085-04",
+    "unit": 85,
+    "q": "You can take ___ bus from here — they all go to the station.",
+    "options": [
+      "any",
+      "some"
+    ],
+    "answer": "any",
+    "explainUz": "Any 'qaysi biri boʻlsa ham farqi yoʻq' maʼnosida darak gapda ham keladi."
+  },
+  {
+    "id": "u085-05",
+    "unit": 85,
+    "q": "There isn't ___ to eat in the fridge.",
+    "options": [
+      "anything",
+      "something"
+    ],
+    "answer": "anything",
+    "explainUz": "Inkor gapda something emas, anything ishlatiladi."
+  },
+  {
+    "id": "u085-06",
+    "unit": 85,
+    "q": "___ phoned while you were out, but they didn't leave a message.",
+    "options": [
+      "Anybody",
+      "Somebody"
+    ],
+    "answer": "Somebody",
+    "explainUz": "Darak gapda nomaʼlum shaxs uchun somebody ishlatiladi."
+  },
+  {
+    "id": "u085-07",
+    "unit": 85,
+    "q": "I didn't say ___ to her about the party.",
+    "options": [
+      "anything",
+      "something"
+    ],
+    "answer": "anything",
+    "explainUz": "Inkor gapda (didn't) anything keladi."
+  },
+  {
+    "id": "u085-08",
+    "unit": 85,
+    "q": "Let's go ___ quiet for dinner tonight.",
+    "options": [
+      "anywhere",
+      "somewhere"
+    ],
+    "answer": "somewhere",
+    "explainUz": "Taklif berilgan darak gapda somewhere ishlatiladi — aniq bir joy nazarda tutiladi."
+  },
+  {
+    "id": "u085-09",
+    "unit": 85,
+    "q": "She's so kind — she'll help ___ who asks her.",
+    "options": [
+      "someone",
+      "anyone"
+    ],
+    "answer": "anyone",
+    "explainUz": "Anyone bu yerda 'kim boʻlishidan qatʼi nazar, har qanday odam' degan maʼnoni beradi."
+  },
+  {
+    "id": "u085-10",
+    "unit": 85,
+    "q": "He left the room without saying ___.",
+    "options": [
+      "anything",
+      "something"
+    ],
+    "answer": "anything",
+    "explainUz": "Without inkor maʼnosiga ega, shuning uchun undan keyin anything ishlatiladi."
+  },
+  {
+    "id": "u085-11",
+    "unit": 85,
+    "q": "I'm free all day tomorrow — come round ___ time you like.",
+    "options": [
+      "some",
+      "any"
+    ],
+    "answer": "any",
+    "explainUz": "'Qaysi vaqt boʻlsa ham' maʼnosida any time ishlatiladi."
+  },
+  {
+    "id": "u085-12",
+    "unit": 85,
+    "q": "Hardly ___ came to the meeting because of the snow.",
+    "options": [
+      "anyone",
+      "someone"
+    ],
+    "answer": "anyone",
+    "explainUz": "Hardly inkor maʼnosini beradi, shuning uchun undan keyin anyone keladi."
+  },
+  {
+    "id": "u086-01",
+    "unit": 86,
+    "q": "There were ___ seats left, so we had to stand.",
+    "options": [
+      "no",
+      "none",
+      "any",
+      "not"
+    ],
+    "answer": "no",
+    "explainUz": "Ot oldidan 'hech qanday' maʼnosida no ishlatiladi: no seats = not any seats."
+  },
+  {
+    "id": "u086-02",
+    "unit": 86,
+    "q": "I wanted some milk, but there was ___ left in the bottle.",
+    "options": [
+      "not",
+      "none",
+      "no",
+      "any"
+    ],
+    "answer": "none",
+    "explainUz": "Otsiz yolgʻiz ishlatilganda no emas, none keladi."
+  },
+  {
+    "id": "u086-03",
+    "unit": 86,
+    "q": "___ of my friends could come to my party.",
+    "options": [
+      "Nothing",
+      "Any",
+      "None",
+      "No"
+    ],
+    "answer": "None",
+    "explainUz": "of dan oldin no emas, none ishlatiladi: none of my friends."
+  },
+  {
+    "id": "u086-04",
+    "unit": 86,
+    "q": "I looked everywhere, but I found ___.",
+    "options": [
+      "anything",
+      "none of",
+      "no",
+      "nothing"
+    ],
+    "answer": "nothing",
+    "explainUz": "Darak shakldagi feʼl bilan inkor maʼnosi nothing orqali beriladi (found nothing = didn't find anything)."
+  },
+  {
+    "id": "u086-05",
+    "unit": 86,
+    "q": "I don't know ___ in this city yet.",
+    "options": [
+      "no one",
+      "anybody",
+      "nobody",
+      "none"
+    ],
+    "answer": "anybody",
+    "explainUz": "Gapda allaqachon not bor, shuning uchun anybody ishlatiladi; ikki inkor ishlatilmaydi."
+  },
+  {
+    "id": "u086-06",
+    "unit": 86,
+    "q": "'Who did you see at the office?' '___. It was completely empty.'",
+    "options": [
+      "No",
+      "Any",
+      "Nobody",
+      "Anybody"
+    ],
+    "answer": "Nobody",
+    "explainUz": "Qisqa javobda 'hech kim' maʼnosi nobody bilan beriladi."
+  },
+  {
+    "id": "u086-07",
+    "unit": 86,
+    "q": "We can't go out — it's raining and we have ___ umbrella.",
+    "options": [
+      "none",
+      "any",
+      "not",
+      "no"
+    ],
+    "answer": "no",
+    "explainUz": "have no + ot = 'umuman yoʻq'; none ot oldidan kelmaydi."
+  },
+  {
+    "id": "u086-08",
+    "unit": 86,
+    "q": "Choose ___ colour you like — they're all the same price.",
+    "options": [
+      "any",
+      "no",
+      "none",
+      "nothing"
+    ],
+    "answer": "any",
+    "explainUz": "Any 'qaysi biri boʻlsa ham' maʼnosida darak gapda ishlatiladi."
+  },
+  {
+    "id": "u086-09",
+    "unit": 86,
+    "q": "The test was easy — ___ of the students failed.",
+    "options": [
+      "nothing",
+      "any",
+      "none",
+      "no"
+    ],
+    "answer": "none",
+    "explainUz": "of the + koʻplik ot oldidan 'hech biri' maʼnosida none ishlatiladi."
+  },
+  {
+    "id": "u086-10",
+    "unit": 86,
+    "q": "She said ___ about her new job. I wonder why.",
+    "options": [
+      "anything",
+      "none",
+      "no",
+      "nothing"
+    ],
+    "answer": "nothing",
+    "explainUz": "Inkor feʼlsiz (said) 'hech narsa' maʼnosi nothing bilan beriladi."
+  },
+  {
+    "id": "u086-11",
+    "unit": 86,
+    "q": "___ was at home when I called, so I left a message.",
+    "options": [
+      "Nobody",
+      "Anybody",
+      "None",
+      "No"
+    ],
+    "answer": "Nobody",
+    "explainUz": "Ega vazifasida 'hech kim' maʼnosida nobody ishlatiladi."
+  },
+  {
+    "id": "u086-12",
+    "unit": 86,
+    "q": "I knocked several times, but ___ answered the door.",
+    "options": [
+      "nobody",
+      "anybody",
+      "none",
+      "no"
+    ],
+    "answer": "nobody",
+    "explainUz": "Ijobiy feʼl (answered) bilan inkor maʼno uchun nobody ishlatiladi; anybody inkor feʼl bilan keladi, none dan keyin odatda of keladi."
+  },
+  {
+    "id": "u087-01",
+    "unit": 87,
+    "q": "How ___ money did you spend on holiday?",
+    "options": [
+      "many",
+      "much"
+    ],
+    "answer": "much",
+    "explainUz": "Sanalmaydigan ot (money) bilan much ishlatiladi."
+  },
+  {
+    "id": "u087-02",
+    "unit": 87,
+    "q": "There weren't ___ people at the beach this morning.",
+    "options": [
+      "many",
+      "much"
+    ],
+    "answer": "many",
+    "explainUz": "Sanaladigan koʻplik ot (people) bilan many ishlatiladi."
+  },
+  {
+    "id": "u087-03",
+    "unit": 87,
+    "q": "We've got ___ of time — the train doesn't leave until nine.",
+    "options": [
+      "few",
+      "plenty",
+      "much",
+      "many"
+    ],
+    "answer": "plenty",
+    "explainUz": "Plenty of = 'yetarlidan ham koʻp'; much/many dan keyin of qoʻyilmaydi."
+  },
+  {
+    "id": "u087-04",
+    "unit": 87,
+    "q": "He's very shy and has ___ friends, so he often feels lonely.",
+    "options": [
+      "little",
+      "a little",
+      "few",
+      "a few"
+    ],
+    "answer": "few",
+    "explainUz": "Few (a siz) — 'juda kam, yetarli emas' degan salbiy maʼno; friends sanaladi."
+  },
+  {
+    "id": "u087-05",
+    "unit": 87,
+    "q": "Can you lend me ___ money? I'll pay you back on Friday.",
+    "options": [
+      "a little",
+      "little",
+      "a few",
+      "few"
+    ],
+    "answer": "a little",
+    "explainUz": "Sanalmaydigan ot bilan 'ozgina, biroz' maʼnosida a little ishlatiladi."
+  },
+  {
+    "id": "u087-06",
+    "unit": 87,
+    "q": "There's ___ hope of finding the keys now — it's too dark.",
+    "options": [
+      "a few",
+      "little",
+      "a little",
+      "few"
+    ],
+    "answer": "little",
+    "explainUz": "Little (a siz) — 'deyarli yoʻq' degan salbiy maʼno; hope sanalmaydi."
+  },
+  {
+    "id": "u087-07",
+    "unit": 87,
+    "q": "I've visited Istanbul ___ times, so I know it quite well.",
+    "options": [
+      "a little",
+      "little",
+      "a few",
+      "few"
+    ],
+    "answer": "a few",
+    "explainUz": "A few — 'bir necha marta, yetarlicha' degan ijobiy maʼno; times sanaladi."
+  },
+  {
+    "id": "u087-08",
+    "unit": 87,
+    "q": "She drinks ___ coffee — at least five cups a day.",
+    "options": [
+      "many",
+      "few",
+      "a few",
+      "a lot of"
+    ],
+    "answer": "a lot of",
+    "explainUz": "Darak gapda sanalmaydigan ot bilan odatda a lot of ishlatiladi."
+  },
+  {
+    "id": "u087-09",
+    "unit": 87,
+    "q": "I don't eat ___ meat these days.",
+    "options": [
+      "a few",
+      "much",
+      "many",
+      "few"
+    ],
+    "answer": "much",
+    "explainUz": "Inkor gapda sanalmaydigan ot (meat) bilan much ishlatiladi."
+  },
+  {
+    "id": "u087-10",
+    "unit": 87,
+    "q": "Hurry up! We've got very ___ time.",
+    "options": [
+      "much",
+      "a few",
+      "little",
+      "few"
+    ],
+    "answer": "little",
+    "explainUz": "Very little = 'juda oz'; time sanalmaydi, shuning uchun few emas."
+  },
+  {
+    "id": "u087-11",
+    "unit": 87,
+    "q": "Only ___ students passed the exam — maybe three or four.",
+    "options": [
+      "a little",
+      "little",
+      "much",
+      "a few"
+    ],
+    "answer": "a few",
+    "explainUz": "Only a few — 'bor-yoʻgʻi bir nechtasi'; students sanaladigan ot."
+  },
+  {
+    "id": "u087-12",
+    "unit": 87,
+    "q": "There are ___ of shops near my flat, so shopping is easy.",
+    "options": [
+      "plenty",
+      "much",
+      "many",
+      "few"
+    ],
+    "answer": "plenty",
+    "explainUz": "Plenty of + koʻplik ot — 'koʻp, yetarli'; many/much/few dan keyin of kelmaydi."
+  },
+  {
+    "id": "u088-01",
+    "unit": 88,
+    "q": "___ children like playing games.",
+    "options": [
+      "The most",
+      "Most the",
+      "Most",
+      "Most of"
+    ],
+    "answer": "Most",
+    "explainUz": "Umumiy maʼnoda (barcha bolalar haqida) most + ot ishlatiladi, of siz."
+  },
+  {
+    "id": "u088-02",
+    "unit": 88,
+    "q": "___ the people in this room are teachers.",
+    "options": [
+      "Most",
+      "The most of",
+      "Mostly",
+      "Most of"
+    ],
+    "answer": "Most of",
+    "explainUz": "the/my/these oldidan most of ishlatiladi: most of the people."
+  },
+  {
+    "id": "u088-03",
+    "unit": 88,
+    "q": "I invited my cousins, and ___ them came.",
+    "options": [
+      "all of",
+      "all",
+      "most",
+      "none"
+    ],
+    "answer": "all of",
+    "explainUz": "Olmosh (them) oldidan of shart: all of them, most of them."
+  },
+  {
+    "id": "u088-04",
+    "unit": 88,
+    "q": "___ cars need fuel or electricity.",
+    "options": [
+      "None of",
+      "All",
+      "All of",
+      "Some of"
+    ],
+    "answer": "All",
+    "explainUz": "Umumiy maʼnoda the siz ot bilan all ishlatiladi; of + the siz ot boʻlmaydi."
+  },
+  {
+    "id": "u088-05",
+    "unit": 88,
+    "q": "Some of the eggs were broken, but ___ were fine.",
+    "options": [
+      "most them",
+      "the most",
+      "most of",
+      "most of them"
+    ],
+    "answer": "most of them",
+    "explainUz": "Olmosh bilan of shart: most of them."
+  },
+  {
+    "id": "u088-06",
+    "unit": 88,
+    "q": "___ of the shops were open on Sunday, so we couldn't buy anything.",
+    "options": [
+      "None",
+      "No",
+      "Nothing",
+      "Any"
+    ],
+    "answer": "None",
+    "explainUz": "of oldidan no emas, none ishlatiladi."
+  },
+  {
+    "id": "u088-07",
+    "unit": 88,
+    "q": "There's ___ milk left — we need to buy some.",
+    "options": [
+      "any",
+      "no",
+      "none",
+      "none of"
+    ],
+    "answer": "no",
+    "explainUz": "Ot oldidan 'hech' maʼnosida no ishlatiladi; none ot oldidan kelmaydi."
+  },
+  {
+    "id": "u088-08",
+    "unit": 88,
+    "q": "Some ___ these photos are really old.",
+    "options": [
+      "from",
+      "the",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "some/most/none + of + these/the/my: some of these photos."
+  },
+  {
+    "id": "u088-09",
+    "unit": 88,
+    "q": "___ of us wanted to go home early; everyone was having fun.",
+    "options": [
+      "None",
+      "No",
+      "Nobody",
+      "Any"
+    ],
+    "answer": "None",
+    "explainUz": "of us oldidan 'hech birimiz' maʼnosida none ishlatiladi."
+  },
+  {
+    "id": "u088-10",
+    "unit": 88,
+    "q": "I've read ___ of her novels, but not the latest one.",
+    "options": [
+      "mostly",
+      "most",
+      "much",
+      "the most"
+    ],
+    "answer": "most",
+    "explainUz": "'Koʻpchiligini' maʼnosida most of; the most esa 'eng koʻp' degani."
+  },
+  {
+    "id": "u088-11",
+    "unit": 88,
+    "q": "___ of this cake is for you — enjoy it!",
+    "options": [
+      "Each",
+      "Whole",
+      "All",
+      "Every"
+    ],
+    "answer": "All",
+    "explainUz": "Sanalmaydigan narsaning hammasi uchun all of this; every/each of bilan bunday ishlatilmaydi."
+  },
+  {
+    "id": "u088-12",
+    "unit": 88,
+    "q": "I like ___ kinds of music, but jazz is my favourite.",
+    "options": [
+      "all of",
+      "the all",
+      "whole",
+      "all"
+    ],
+    "answer": "all",
+    "explainUz": "the siz koʻplik ot oldidan all keladi, of siz: all kinds."
+  },
+  {
+    "id": "u089-01",
+    "unit": 89,
+    "q": "I have two brothers. ___ of them live in Tashkent, so I see them every weekend.",
+    "options": [
+      "All",
+      "Both",
+      "Neither",
+      "Either"
+    ],
+    "answer": "Both",
+    "explainUz": "Ikki kishining ikkalasi haqida ijobiy gapda both of them ishlatiladi."
+  },
+  {
+    "id": "u089-02",
+    "unit": 89,
+    "q": "'Tea or coffee?' '___ is fine — I don't mind.'",
+    "options": [
+      "Both",
+      "None",
+      "Either",
+      "Neither"
+    ],
+    "answer": "Either",
+    "explainUz": "Ikkidan 'qaysi biri boʻlsa ham' maʼnosida either ishlatiladi."
+  },
+  {
+    "id": "u089-03",
+    "unit": 89,
+    "q": "We tried two restaurants, but ___ was open.",
+    "options": [
+      "either",
+      "both",
+      "none",
+      "neither"
+    ],
+    "answer": "neither",
+    "explainUz": "Ikkalasidan hech biri — neither; none uchtadan ortiq narsa uchun."
+  },
+  {
+    "id": "u089-04",
+    "unit": 89,
+    "q": "___ my parents nor my sister speaks English.",
+    "options": [
+      "Neither",
+      "Either",
+      "Both",
+      "Not"
+    ],
+    "answer": "Neither",
+    "explainUz": "neither … nor — 'na …, na …' qoliplari birga ishlatiladi."
+  },
+  {
+    "id": "u089-05",
+    "unit": 89,
+    "q": "You can park on ___ side of the street — it's free.",
+    "options": [
+      "neither",
+      "each of",
+      "either",
+      "both"
+    ],
+    "answer": "either",
+    "explainUz": "Either side = ikki tomondan qaysi biri boʻlsa ham; both dan keyin koʻplik (sides) kerak boʻlardi."
+  },
+  {
+    "id": "u089-06",
+    "unit": 89,
+    "q": "I've met ___ of them, so I can't tell you what they're like.",
+    "options": [
+      "either",
+      "both",
+      "none",
+      "neither"
+    ],
+    "answer": "neither",
+    "explainUz": "Ijobiy feʼl bilan 'ikkalasidan hech biri' maʼnosi neither bilan beriladi."
+  },
+  {
+    "id": "u089-07",
+    "unit": 89,
+    "q": "She can speak ___ French and German fluently.",
+    "options": [
+      "both",
+      "either",
+      "neither",
+      "all"
+    ],
+    "answer": "both",
+    "explainUz": "both … and — 'ham …, ham …'."
+  },
+  {
+    "id": "u089-08",
+    "unit": 89,
+    "q": "I don't like ___ of these two jackets. Let's look in another shop.",
+    "options": [
+      "all",
+      "either",
+      "neither",
+      "each"
+    ],
+    "answer": "either",
+    "explainUz": "Inkor gapda (don't) either ishlatiladi; neither ishlatilsa ikki inkor boʻlib qoladi."
+  },
+  {
+    "id": "u089-09",
+    "unit": 89,
+    "q": "___ of the twins came to school today — they're both ill.",
+    "options": [
+      "Either",
+      "Both",
+      "None",
+      "Neither"
+    ],
+    "answer": "Neither",
+    "explainUz": "Egizaklarning ikkalasi ham kelmadi — 'hech biri' maʼnosida neither."
+  },
+  {
+    "id": "u089-10",
+    "unit": 89,
+    "q": "Paris and Rome are ___ beautiful cities, and I'd love to visit them again.",
+    "options": [
+      "both",
+      "either",
+      "neither",
+      "each"
+    ],
+    "answer": "both",
+    "explainUz": "Ikkala narsaga taalluqli ijobiy fikrda both ishlatiladi."
+  },
+  {
+    "id": "u089-11",
+    "unit": 89,
+    "q": "You can either pay now ___ pay when you collect the order.",
+    "options": [
+      "but",
+      "or",
+      "nor",
+      "and"
+    ],
+    "answer": "or",
+    "explainUz": "either … or — 'yo …, yo …' qolipi."
+  },
+  {
+    "id": "u089-12",
+    "unit": 89,
+    "q": "Can ___ of you help me move this table? I only need one person.",
+    "options": [
+      "neither",
+      "none",
+      "either",
+      "both"
+    ],
+    "answer": "either",
+    "explainUz": "Ikki kishidan 'birortangiz' maʼnosida savolda either ishlatiladi."
+  },
+  {
+    "id": "u090-01",
+    "unit": 90,
+    "q": "___ is ready for the party — let's start.",
+    "options": [
+      "Everything",
+      "All",
+      "Whole",
+      "Every"
+    ],
+    "answer": "Everything",
+    "explainUz": "Yolgʻiz 'hamma narsa' maʼnosida all emas, everything ishlatiladi."
+  },
+  {
+    "id": "u090-02",
+    "unit": 90,
+    "q": "I spent the ___ day cleaning the house.",
+    "options": [
+      "entire of",
+      "whole",
+      "all",
+      "every"
+    ],
+    "answer": "whole",
+    "explainUz": "the whole + birlikdagi ot = 'butun, toʻliq': the whole day."
+  },
+  {
+    "id": "u090-03",
+    "unit": 90,
+    "q": "She goes swimming ___ morning before work.",
+    "options": [
+      "whole",
+      "each of",
+      "every",
+      "all"
+    ],
+    "answer": "every",
+    "explainUz": "Takrorlanishni (har kuni ertalab) bildirish uchun every morning ishlatiladi."
+  },
+  {
+    "id": "u090-04",
+    "unit": 90,
+    "q": "It rained ___ day yesterday, so we stayed in.",
+    "options": [
+      "every",
+      "whole",
+      "the all",
+      "all"
+    ],
+    "answer": "all",
+    "explainUz": "all day = 'kun boʻyi'; every day esa 'har kuni' degani."
+  },
+  {
+    "id": "u090-05",
+    "unit": 90,
+    "q": "___ was happy with the result.",
+    "options": [
+      "Every",
+      "Everybody",
+      "All",
+      "Whole"
+    ],
+    "answer": "Everybody",
+    "explainUz": "'Hamma (odamlar)' maʼnosida yolgʻiz all emas, everybody ishlatiladi."
+  },
+  {
+    "id": "u090-06",
+    "unit": 90,
+    "q": "___ I want is a quiet weekend at home.",
+    "options": [
+      "Every",
+      "Whole",
+      "All",
+      "Everything"
+    ],
+    "answer": "All",
+    "explainUz": "All … = 'faqat shu, boshqa hech narsa'; 'All I want is…' — 'menga faqat … kerak'."
+  },
+  {
+    "id": "u090-07",
+    "unit": 90,
+    "q": "Have you seen ___ the photos from the trip?",
+    "options": [
+      "every",
+      "whole",
+      "each",
+      "all"
+    ],
+    "answer": "all",
+    "explainUz": "Koʻplikdagi ot oldidan the bilan all ishlatiladi: all the photos."
+  },
+  {
+    "id": "u090-08",
+    "unit": 90,
+    "q": "He ate the ___ pizza by himself!",
+    "options": [
+      "whole",
+      "all",
+      "every",
+      "full of"
+    ],
+    "answer": "whole",
+    "explainUz": "the whole pizza = pizzaning butunligicha; 'the all' deyilmaydi."
+  },
+  {
+    "id": "u090-09",
+    "unit": 90,
+    "q": "I've lived here ___ my life.",
+    "options": [
+      "whole",
+      "each",
+      "all",
+      "every"
+    ],
+    "answer": "all",
+    "explainUz": "all my life = 'butun umrim davomida'; whole oldidan my qoʻyilishi kerak edi (my whole life)."
+  },
+  {
+    "id": "u090-10",
+    "unit": 90,
+    "q": "___ student in the class got a certificate.",
+    "options": [
+      "All",
+      "Whole",
+      "All of",
+      "Every"
+    ],
+    "answer": "Every",
+    "explainUz": "Every + birlikdagi ot (student); all koʻplik bilan ishlatiladi."
+  },
+  {
+    "id": "u090-11",
+    "unit": 90,
+    "q": "The children ___ want ice cream.",
+    "options": [
+      "all",
+      "every",
+      "whole",
+      "everything"
+    ],
+    "answer": "all",
+    "explainUz": "Ega bilan birga 'hammasi' maʼnosida all feʼl oldidan keladi: they all want."
+  },
+  {
+    "id": "u090-12",
+    "unit": 90,
+    "q": "___ in the shop was half price, so I bought a lot.",
+    "options": [
+      "Whole",
+      "Everything",
+      "All",
+      "Every"
+    ],
+    "answer": "Everything",
+    "explainUz": "Gapda 'hamma narsa' maʼnosida everything ishlatiladi; yolgʻiz all bunday kelmaydi."
+  },
+  {
+    "id": "u091-01",
+    "unit": 91,
+    "q": "There are four pens on the table, and ___ is a different colour.",
+    "options": [
+      "every",
+      "all",
+      "both",
+      "each"
+    ],
+    "answer": "each",
+    "explainUz": "Each yolgʻiz (otsiz) ishlatilishi mumkin; every esa otsiz kelmaydi."
+  },
+  {
+    "id": "u091-02",
+    "unit": 91,
+    "q": "The concert tickets cost £10 ___.",
+    "options": [
+      "each",
+      "every",
+      "all",
+      "both"
+    ],
+    "answer": "each",
+    "explainUz": "Gap oxirida 'har biri' maʼnosida faqat each ishlatiladi."
+  },
+  {
+    "id": "u091-03",
+    "unit": 91,
+    "q": "___ of the eleven players received a medal.",
+    "options": [
+      "Both",
+      "Each",
+      "Every",
+      "Whole"
+    ],
+    "answer": "Each",
+    "explainUz": "Every dan keyin of kelmaydi; each of the … — 'ularning har biri'."
+  },
+  {
+    "id": "u091-04",
+    "unit": 91,
+    "q": "A football match has two halves, and ___ half lasts 45 minutes.",
+    "options": [
+      "both",
+      "all",
+      "each",
+      "every"
+    ],
+    "answer": "each",
+    "explainUz": "Ikki narsa haqida gapirganda every emas, each ishlatiladi."
+  },
+  {
+    "id": "u091-05",
+    "unit": 91,
+    "q": "I've read ___ single book by that author.",
+    "options": [
+      "every",
+      "each",
+      "all",
+      "whole"
+    ],
+    "answer": "every",
+    "explainUz": "every single — 'birontasini qoldirmay, hammasini' degan kuchaytiruvchi ibora."
+  },
+  {
+    "id": "u091-06",
+    "unit": 91,
+    "q": "My aunt gave the three of us a present ___.",
+    "options": [
+      "whole",
+      "each",
+      "every",
+      "all"
+    ],
+    "answer": "each",
+    "explainUz": "Gap oxirida 'har birimizga' maʼnosida each keladi."
+  },
+  {
+    "id": "u091-07",
+    "unit": 91,
+    "q": "We ___ have our own key to the office.",
+    "options": [
+      "whole",
+      "both of",
+      "each",
+      "every"
+    ],
+    "answer": "each",
+    "explainUz": "Ega va feʼl orasida 'har birimiz' maʼnosida each kelishi mumkin; every bunday ishlatilmaydi."
+  },
+  {
+    "id": "u091-08",
+    "unit": 91,
+    "q": "Take this medicine ___ six hours.",
+    "options": [
+      "each",
+      "all",
+      "whole",
+      "every"
+    ],
+    "answer": "every",
+    "explainUz": "Takrorlanish oraligʻi uchun every + son ishlatiladi: every six hours."
+  },
+  {
+    "id": "u091-09",
+    "unit": 91,
+    "q": "___ of us thanked the teacher at the end of the course.",
+    "options": [
+      "Any",
+      "Each",
+      "Every",
+      "Whole"
+    ],
+    "answer": "Each",
+    "explainUz": "Every dan keyin toʻgʻridan-toʻgʻri of kelmaydi; each of us — 'har birimiz'."
+  },
+  {
+    "id": "u091-10",
+    "unit": 91,
+    "q": "There's a lamp on ___ side of the bed.",
+    "options": [
+      "all",
+      "whole",
+      "each",
+      "every"
+    ],
+    "answer": "each",
+    "explainUz": "Karavotning ikki tomoni bor — ikki narsa uchun every emas, each ishlatiladi."
+  },
+  {
+    "id": "u091-11",
+    "unit": 91,
+    "q": "___ everyone ready to leave?",
+    "options": [
+      "Are",
+      "Is"
+    ],
+    "answer": "Is",
+    "explainUz": "Everyone grammatik jihatdan birlikda, shuning uchun is ishlatiladi."
+  },
+  {
+    "id": "u091-12",
+    "unit": 91,
+    "q": "I've been to that museum several times, and ___ time I see something new.",
+    "options": [
+      "every",
+      "all",
+      "whole",
+      "both"
+    ],
+    "answer": "every",
+    "explainUz": "every + birlikdagi ot: every time — 'har safar'."
+  },
+  {
+    "id": "u092-01",
+    "unit": 92,
+    "q": "A dentist is a person ___ looks after people's teeth.",
+    "options": [
+      "what",
+      "whose",
+      "who",
+      "which"
+    ],
+    "answer": "who",
+    "explainUz": "Odamlar haqida relative clause'da who ishlatiladi; which narsalar uchun."
+  },
+  {
+    "id": "u092-02",
+    "unit": 92,
+    "q": "I've lost the umbrella ___ you gave me for my birthday.",
+    "options": [
+      "who",
+      "what",
+      "whose",
+      "that"
+    ],
+    "answer": "that",
+    "explainUz": "Narsalar uchun that (yoki which) ishlatiladi; what bu yerda ishlatilmaydi."
+  },
+  {
+    "id": "u092-03",
+    "unit": 92,
+    "q": "___ happened at the meeting was a surprise to everyone.",
+    "options": [
+      "What",
+      "That",
+      "Which",
+      "Who"
+    ],
+    "answer": "What",
+    "explainUz": "What = 'the thing that' — oldida ot yoʻq, shuning uchun what keladi."
+  },
+  {
+    "id": "u092-04",
+    "unit": 92,
+    "q": "The woman ___ lives next door is a pilot.",
+    "options": [
+      "she",
+      "who",
+      "which",
+      "what"
+    ],
+    "answer": "who",
+    "explainUz": "Odam uchun who; relative clause ichida she kabi olmosh takrorlanmaydi."
+  },
+  {
+    "id": "u092-05",
+    "unit": 92,
+    "q": "Where's the cheese ___ was in the fridge?",
+    "options": [
+      "what",
+      "who",
+      "it",
+      "that"
+    ],
+    "answer": "that",
+    "explainUz": "Narsa (cheese) uchun that/which; ot mavjud boʻlgani uchun what emas."
+  },
+  {
+    "id": "u092-06",
+    "unit": 92,
+    "q": "I didn't understand ___ he said.",
+    "options": [
+      "what",
+      "that",
+      "which",
+      "who"
+    ],
+    "answer": "what",
+    "explainUz": "Oldida ot boʻlmasa 'nima' maʼnosida what ishlatiladi (= the thing that)."
+  },
+  {
+    "id": "u092-07",
+    "unit": 92,
+    "q": "The bus ___ goes to the airport leaves every twenty minutes.",
+    "options": [
+      "it",
+      "which",
+      "who",
+      "what"
+    ],
+    "answer": "which",
+    "explainUz": "Narsa (bus) uchun which; who faqat odamlar uchun."
+  },
+  {
+    "id": "u092-08",
+    "unit": 92,
+    "q": "The man ___ phoned you didn't give his name.",
+    "options": [
+      "what",
+      "whom",
+      "who",
+      "which"
+    ],
+    "answer": "who",
+    "explainUz": "Ega vazifasidagi odam uchun who; whom faqat toʻldiruvchi vazifasida keladi."
+  },
+  {
+    "id": "u092-09",
+    "unit": 92,
+    "q": "Everything ___ she told us turned out to be true.",
+    "options": [
+      "that",
+      "what",
+      "who",
+      "whose"
+    ],
+    "answer": "that",
+    "explainUz": "everything, anything, nothing dan keyin what emas, that ishlatiladi."
+  },
+  {
+    "id": "u092-10",
+    "unit": 92,
+    "q": "The photos ___ were taken at the wedding are lovely.",
+    "options": [
+      "they",
+      "that",
+      "what",
+      "who"
+    ],
+    "answer": "that",
+    "explainUz": "Narsalar uchun that; relative clause ichida they takrorlanmaydi."
+  },
+  {
+    "id": "u092-11",
+    "unit": 92,
+    "q": "An athlete ___ wins three gold medals at one Olympics becomes famous overnight.",
+    "options": [
+      "what",
+      "whose",
+      "who",
+      "which"
+    ],
+    "answer": "who",
+    "explainUz": "Odam (athlete) haqida qoʻshimcha maʼlumot uchun who ishlatiladi."
+  },
+  {
+    "id": "u092-12",
+    "unit": 92,
+    "q": "Don't worry — I'll do ___ I can to help you.",
+    "options": [
+      "that",
+      "which",
+      "who",
+      "what"
+    ],
+    "answer": "what",
+    "explainUz": "Oldida ot yoʻq: 'qoʻlimdan kelganini' — what I can."
+  },
+  {
+    "id": "u093-01",
+    "unit": 93,
+    "q": "The film ___ last night was really boring.",
+    "options": [
+      "who we watched",
+      "we watched",
+      "we watched it",
+      "which we watched it"
+    ],
+    "answer": "we watched",
+    "explainUz": "Relative pronoun toʻldiruvchi boʻlsa, uni tushirib qoldirish mumkin; lekin it ni takrorlab boʻlmaydi."
+  },
+  {
+    "id": "u093-02",
+    "unit": 93,
+    "q": "Is this the book ___?",
+    "options": [
+      "about you were talking",
+      "that you were talking",
+      "you were talking about",
+      "you were talking about it"
+    ],
+    "answer": "you were talking about",
+    "explainUz": "Predlog relative clause oxirida qoladi: the book (that) you were talking about."
+  },
+  {
+    "id": "u093-03",
+    "unit": 93,
+    "q": "The woman ___ to was very helpful.",
+    "options": [
+      "I spoke her",
+      "which I spoke",
+      "what I spoke",
+      "I spoke"
+    ],
+    "answer": "I spoke",
+    "explainUz": "Odam toʻldiruvchi boʻlsa who/that tushib qolishi mumkin; her takrorlanmaydi, which esa odam uchun emas."
+  },
+  {
+    "id": "u093-04",
+    "unit": 93,
+    "q": "The man ___ the accident called an ambulance.",
+    "options": [
+      "who saw",
+      "saw",
+      "he saw",
+      "which saw"
+    ],
+    "answer": "who saw",
+    "explainUz": "Relative pronoun ega boʻlsa (who saw), uni tushirib qoldirib boʻlmaydi."
+  },
+  {
+    "id": "u093-05",
+    "unit": 93,
+    "q": "Everything ___ turned out to be true.",
+    "options": [
+      "what he said",
+      "which said",
+      "he said",
+      "he said it"
+    ],
+    "answer": "he said",
+    "explainUz": "Toʻldiruvchi vazifasidagi that tushirilishi mumkin: everything (that) he said."
+  },
+  {
+    "id": "u093-06",
+    "unit": 93,
+    "q": "The hotel ___ was very comfortable.",
+    "options": [
+      "we stayed",
+      "we stayed at it",
+      "where we stayed at",
+      "we stayed at"
+    ],
+    "answer": "we stayed at",
+    "explainUz": "stay at + joy: predlog clause oxirida qoladi, it qoʻshilmaydi; where bilan at ishlatilmaydi."
+  },
+  {
+    "id": "u093-07",
+    "unit": 93,
+    "q": "The people ___ next door are very friendly.",
+    "options": [
+      "who live",
+      "live",
+      "they live",
+      "which live"
+    ],
+    "answer": "who live",
+    "explainUz": "who ega vazifasida — tushirib boʻlmaydi; odamlar uchun which emas."
+  },
+  {
+    "id": "u093-08",
+    "unit": 93,
+    "q": "Did you like the present ___ you?",
+    "options": [
+      "what I bought",
+      "I bought",
+      "I bought it",
+      "which bought"
+    ],
+    "answer": "I bought",
+    "explainUz": "Toʻldiruvchi vazifasidagi relative pronoun tushiriladi: the present (that) I bought you."
+  },
+  {
+    "id": "u093-09",
+    "unit": 93,
+    "q": "The job ___ for pays very well.",
+    "options": [
+      "I applied it",
+      "which I applied it",
+      "what I applied",
+      "I applied"
+    ],
+    "answer": "I applied",
+    "explainUz": "apply for: predlog oxirida qoladi va it takrorlanmaydi."
+  },
+  {
+    "id": "u093-10",
+    "unit": 93,
+    "q": "The only thing ___ is a cup of tea.",
+    "options": [
+      "I need",
+      "I need it",
+      "what I need",
+      "which need"
+    ],
+    "answer": "I need",
+    "explainUz": "the only thing (that) I need — that tushirildi, ot bor boʻlgani uchun what emas."
+  },
+  {
+    "id": "u093-11",
+    "unit": 93,
+    "q": "This is the café ___.",
+    "options": [
+      "I have breakfast in it",
+      "where I have breakfast",
+      "I have breakfast",
+      "which I have breakfast"
+    ],
+    "answer": "where I have breakfast",
+    "explainUz": "Joy uchun where ishlatiladi (yoki … I have breakfast in); 'which I have breakfast' da predlog yetishmaydi."
+  },
+  {
+    "id": "u093-12",
+    "unit": 93,
+    "q": "The car ___ outside belongs to my boss.",
+    "options": [
+      "it is parked",
+      "what is parked",
+      "that is parked",
+      "is parked"
+    ],
+    "answer": "that is parked",
+    "explainUz": "that bu yerda ega vazifasida, shuning uchun uni tushirib boʻlmaydi."
+  },
+  {
+    "id": "u094-01",
+    "unit": 94,
+    "q": "I met a man ___ sister works in your office.",
+    "options": [
+      "whose",
+      "who",
+      "who's",
+      "which"
+    ],
+    "answer": "whose",
+    "explainUz": "Egalik (uning singlisi) maʼnosida whose ishlatiladi; who's = who is."
+  },
+  {
+    "id": "u094-02",
+    "unit": 94,
+    "q": "This is the restaurant ___ we had our first date.",
+    "options": [
+      "who",
+      "where",
+      "which",
+      "whose"
+    ],
+    "answer": "where",
+    "explainUz": "Joy haqida gapirganda (… da) where ishlatiladi; which dan keyin predlog kerak boʻlardi."
+  },
+  {
+    "id": "u094-03",
+    "unit": 94,
+    "q": "Do you remember the day ___ we first met?",
+    "options": [
+      "which",
+      "whose",
+      "when",
+      "where"
+    ],
+    "answer": "when",
+    "explainUz": "Vaqt (the day) dan keyin when ishlatiladi."
+  },
+  {
+    "id": "u094-04",
+    "unit": 94,
+    "q": "The reason ___ I'm calling is to ask about the job.",
+    "options": [
+      "where",
+      "whose",
+      "which",
+      "why"
+    ],
+    "answer": "why",
+    "explainUz": "the reason dan keyin why (yoki that) ishlatiladi."
+  },
+  {
+    "id": "u094-05",
+    "unit": 94,
+    "q": "The professor, ___ I had never met before, was very welcoming.",
+    "options": [
+      "where",
+      "whom",
+      "whose",
+      "which"
+    ],
+    "answer": "whom",
+    "explainUz": "Odam toʻldiruvchi vazifasida boʻlsa, rasmiy uslubda whom ishlatiladi."
+  },
+  {
+    "id": "u094-06",
+    "unit": 94,
+    "q": "A widow is a woman ___ husband has died.",
+    "options": [
+      "who's",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "whose",
+    "explainUz": "whose + ot = 'kimning …i': whose husband — 'eri'."
+  },
+  {
+    "id": "u094-07",
+    "unit": 94,
+    "q": "The hotel ___ we stayed had a beautiful garden.",
+    "options": [
+      "which",
+      "whose",
+      "what",
+      "where"
+    ],
+    "answer": "where",
+    "explainUz": "stay at the hotel → the hotel where we stayed; which boʻlsa oxirida at kerak edi."
+  },
+  {
+    "id": "u094-08",
+    "unit": 94,
+    "q": "The man to ___ I spoke on the phone was very polite.",
+    "options": [
+      "whom",
+      "who",
+      "which",
+      "whose"
+    ],
+    "answer": "whom",
+    "explainUz": "Predlogdan keyin odam uchun whom ishlatiladi: to whom."
+  },
+  {
+    "id": "u094-09",
+    "unit": 94,
+    "q": "I'll never forget the summer ___ we travelled across Europe.",
+    "options": [
+      "whose",
+      "who",
+      "when",
+      "where"
+    ],
+    "answer": "when",
+    "explainUz": "Vaqtni bildiruvchi ot (the summer) dan keyin when keladi."
+  },
+  {
+    "id": "u094-10",
+    "unit": 94,
+    "q": "That's the singer ___ new album everyone is talking about.",
+    "options": [
+      "who",
+      "where",
+      "which",
+      "whose"
+    ],
+    "answer": "whose",
+    "explainUz": "Egalik: qoʻshiqchining albomi — whose new album."
+  },
+  {
+    "id": "u094-11",
+    "unit": 94,
+    "q": "The town ___ I grew up has changed a lot.",
+    "options": [
+      "where",
+      "which",
+      "whose",
+      "when"
+    ],
+    "answer": "where",
+    "explainUz": "grow up in a town → the town where I grew up (in kerak boʻlmaydi)."
+  },
+  {
+    "id": "u094-12",
+    "unit": 94,
+    "q": "The person ___ advice I trust most is my grandmother.",
+    "options": [
+      "which",
+      "whose",
+      "whom",
+      "who"
+    ],
+    "answer": "whose",
+    "explainUz": "Kimningdir maslahati — egalik, shuning uchun whose advice."
+  },
+  {
+    "id": "u095-01",
+    "unit": 95,
+    "q": "My brother, ___ lives in Canada, is coming to visit next month.",
+    "options": [
+      "that",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "who",
+    "explainUz": "Vergul bilan ajratilgan qoʻshimcha maʼlumot gaplarida that ishlatilmaydi; odam uchun who."
+  },
+  {
+    "id": "u095-02",
+    "unit": 95,
+    "q": "We stayed at the Grand Hotel, ___ a friend had recommended to us.",
+    "options": [
+      "which",
+      "that",
+      "who",
+      "what"
+    ],
+    "answer": "which",
+    "explainUz": "Extra information clause'da narsa uchun which ishlatiladi; that mumkin emas."
+  },
+  {
+    "id": "u095-03",
+    "unit": 95,
+    "q": "John's new laptop, ___, was very expensive.",
+    "options": [
+      "what he bought online",
+      "which he bought online",
+      "he bought online",
+      "that he bought online"
+    ],
+    "answer": "which he bought online",
+    "explainUz": "Extra information clause'da relative pronoun tushirib qoldirilmaydi va that ishlatilmaydi."
+  },
+  {
+    "id": "u095-04",
+    "unit": 95,
+    "q": "Ms Karimova, ___ son is in my class, is a doctor.",
+    "options": [
+      "that",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "whose",
+    "explainUz": "Egalik maʼnosi (uning oʻgʻli) whose bilan beriladi."
+  },
+  {
+    "id": "u095-05",
+    "unit": 95,
+    "q": "Last year we went to Samarkand, ___ we saw some amazing buildings.",
+    "options": [
+      "where",
+      "which",
+      "that",
+      "when"
+    ],
+    "answer": "where",
+    "explainUz": "Joy haqida qoʻshimcha maʼlumot (u yerda) where bilan beriladi."
+  },
+  {
+    "id": "u095-06",
+    "unit": 95,
+    "q": "Yesterday I bumped into Aziz, ___ I hadn't seen for years.",
+    "options": [
+      "whose",
+      "who",
+      "that",
+      "which"
+    ],
+    "answer": "who",
+    "explainUz": "Ismdan keyingi qoʻshimcha maʼlumot gapida that emas, who (yoki whom) ishlatiladi."
+  },
+  {
+    "id": "u095-07",
+    "unit": 95,
+    "q": "The Nile, ___ flows through eleven countries, is the longest river in Africa.",
+    "options": [
+      "who",
+      "where",
+      "which",
+      "that"
+    ],
+    "answer": "which",
+    "explainUz": "Vergul bilan ajratilgan gapda narsa uchun faqat which; that ishlatilmaydi."
+  },
+  {
+    "id": "u095-08",
+    "unit": 95,
+    "q": "My new manager, ___ I'll meet tomorrow, has worked here for ten years.",
+    "options": [
+      "that",
+      "which",
+      "whose",
+      "whom"
+    ],
+    "answer": "whom",
+    "explainUz": "Odam toʻldiruvchi boʻlganda whom (yoki who); extra information clause'da that mumkin emas."
+  },
+  {
+    "id": "u095-09",
+    "unit": 95,
+    "q": "In 2010, ___ I finished school, I moved to Tashkent.",
+    "options": [
+      "where",
+      "when",
+      "which",
+      "that"
+    ],
+    "answer": "when",
+    "explainUz": "Vaqt haqida qoʻshimcha maʼlumot when bilan beriladi."
+  },
+  {
+    "id": "u095-10",
+    "unit": 95,
+    "q": "My phone, ___ battery lasts two days, was surprisingly cheap.",
+    "options": [
+      "that",
+      "its",
+      "whose",
+      "which"
+    ],
+    "answer": "whose",
+    "explainUz": "Narsalar uchun ham egalik maʼnosida whose ishlatiladi: whose battery."
+  },
+  {
+    "id": "u095-11",
+    "unit": 95,
+    "q": "Our neighbours, ___ we don't know very well, invited us to dinner.",
+    "options": [
+      "that",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "who",
+    "explainUz": "Odamlar haqidagi vergulli qoʻshimcha gapda that emas, who ishlatiladi."
+  },
+  {
+    "id": "u095-12",
+    "unit": 95,
+    "q": "Bukhara, ___ I visited last spring, is one of the oldest cities in Central Asia.",
+    "options": [
+      "which",
+      "that",
+      "where",
+      "who"
+    ],
+    "answer": "which",
+    "explainUz": "visit predlogsiz toʻldiruvchi oladi, shuning uchun where emas, which; vergulli gapda that ishlatilmaydi."
+  },
+  {
+    "id": "u096-01",
+    "unit": 96,
+    "q": "Mr Ali, to ___ I sent the report, hasn't replied yet.",
+    "options": [
+      "which",
+      "that",
+      "whom",
+      "who"
+    ],
+    "answer": "whom",
+    "explainUz": "Predlogdan keyin odam uchun whom ishlatiladi; that predlogdan keyin kelmaydi."
+  },
+  {
+    "id": "u096-02",
+    "unit": 96,
+    "q": "She lent me some money, ___ was very kind of her.",
+    "options": [
+      "what",
+      "that",
+      "who",
+      "which"
+    ],
+    "answer": "which",
+    "explainUz": "which butun oldingi gapni (pul berganini) bildirishi mumkin; bu holatda what ishlatilmaydi."
+  },
+  {
+    "id": "u096-03",
+    "unit": 96,
+    "q": "I have three cousins, all of ___ live abroad.",
+    "options": [
+      "whom",
+      "them",
+      "who",
+      "which"
+    ],
+    "answer": "whom",
+    "explainUz": "all of / most of / none of + whom (odamlar uchun) — gaplar bogʻlanadi; them bilan ikki gap boʻlib qoladi."
+  },
+  {
+    "id": "u096-04",
+    "unit": 96,
+    "q": "He bought twenty books, most of ___ he has never read.",
+    "options": [
+      "what",
+      "which",
+      "them",
+      "that"
+    ],
+    "answer": "which",
+    "explainUz": "Narsalar uchun most of which ishlatiladi."
+  },
+  {
+    "id": "u096-05",
+    "unit": 96,
+    "q": "The meeting, at ___ the new plan was discussed, lasted three hours.",
+    "options": [
+      "that",
+      "where",
+      "what",
+      "which"
+    ],
+    "answer": "which",
+    "explainUz": "Predlogdan keyin narsa uchun which keladi: at which."
+  },
+  {
+    "id": "u096-06",
+    "unit": 96,
+    "q": "Our train was cancelled, ___ meant we had to take a taxi.",
+    "options": [
+      "which",
+      "what",
+      "that",
+      "it"
+    ],
+    "answer": "which",
+    "explainUz": "Butun vaziyatga (poyezd bekor qilingani) ishora qilish uchun which ishlatiladi."
+  },
+  {
+    "id": "u096-07",
+    "unit": 96,
+    "q": "Two people were in the car, neither of ___ was hurt.",
+    "options": [
+      "which",
+      "whom",
+      "them",
+      "who"
+    ],
+    "answer": "whom",
+    "explainUz": "Odamlar uchun neither of whom — gapni bogʻlaydi."
+  },
+  {
+    "id": "u096-08",
+    "unit": 96,
+    "q": "I applied for ten jobs, none of ___ replied.",
+    "options": [
+      "that",
+      "what",
+      "which",
+      "them"
+    ],
+    "answer": "which",
+    "explainUz": "Narsalar (yoki tashkilotlar) uchun none of which ishlatiladi."
+  },
+  {
+    "id": "u096-09",
+    "unit": 96,
+    "q": "Sam, with ___ I share an office, is leaving next month.",
+    "options": [
+      "whom",
+      "who",
+      "which",
+      "that"
+    ],
+    "answer": "whom",
+    "explainUz": "Predlogdan keyin odam uchun whom keladi: with whom."
+  },
+  {
+    "id": "u096-10",
+    "unit": 96,
+    "q": "There's a new restaurant in town, the name of ___ I can't remember.",
+    "options": [
+      "what",
+      "which",
+      "that",
+      "who"
+    ],
+    "answer": "which",
+    "explainUz": "the name of which — narsa haqida 'uning nomi' maʼnosi."
+  },
+  {
+    "id": "u096-11",
+    "unit": 96,
+    "q": "I was shown two flats, ___ of which was suitable.",
+    "options": [
+      "none",
+      "nor",
+      "neither",
+      "either"
+    ],
+    "answer": "neither",
+    "explainUz": "Ikki narsadan hech biri — neither of which; none uchtadan ortiq uchun."
+  },
+  {
+    "id": "u096-12",
+    "unit": 96,
+    "q": "Lots of people came to the festival, some of ___ had travelled hundreds of kilometres.",
+    "options": [
+      "them",
+      "who",
+      "which",
+      "whom"
+    ],
+    "answer": "whom",
+    "explainUz": "some of whom — odamlar haqida qoʻshimcha maʼlumotni bitta gapga bogʻlaydi."
+  },
+  {
+    "id": "u097-01",
+    "unit": 97,
+    "q": "The woman ___ to the manager is my aunt.",
+    "options": [
+      "talks",
+      "talking",
+      "talked",
+      "who talking"
+    ],
+    "answer": "talking",
+    "explainUz": "-ing clause = 'who is talking'; harakat hozir davom etmoqda."
+  },
+  {
+    "id": "u097-02",
+    "unit": 97,
+    "q": "Most of the goods ___ in this factory are exported.",
+    "options": [
+      "are made",
+      "which made",
+      "made",
+      "making"
+    ],
+    "answer": "made",
+    "explainUz": "-ed clause passiv maʼno beradi: made = which are made."
+  },
+  {
+    "id": "u097-03",
+    "unit": 97,
+    "q": "Anyone ___ to join the club should contact Mr Ahmed.",
+    "options": [
+      "wanted",
+      "who wanting",
+      "wants",
+      "wanting"
+    ],
+    "answer": "wanting",
+    "explainUz": "-ing clause 'who wants' oʻrnida keladi: anyone wanting to …"
+  },
+  {
+    "id": "u097-04",
+    "unit": 97,
+    "q": "The window ___ in the storm has been repaired.",
+    "options": [
+      "broken",
+      "breaking",
+      "was broken",
+      "broke"
+    ],
+    "answer": "broken",
+    "explainUz": "Oynani boʻron sindirgan — passiv maʼno, shuning uchun -ed/V3: broken."
+  },
+  {
+    "id": "u097-05",
+    "unit": 97,
+    "q": "There's somebody ___ for you at the door.",
+    "options": [
+      "waits",
+      "is waiting",
+      "waiting",
+      "waited"
+    ],
+    "answer": "waiting",
+    "explainUz": "there is + ot + -ing: There's somebody waiting."
+  },
+  {
+    "id": "u097-06",
+    "unit": 97,
+    "q": "The road ___ the two villages is very narrow.",
+    "options": [
+      "joined",
+      "joins it",
+      "is joining",
+      "joining"
+    ],
+    "answer": "joining",
+    "explainUz": "-ing clause doimiy holatni ham bildiradi: joining = which joins."
+  },
+  {
+    "id": "u097-07",
+    "unit": 97,
+    "q": "The people ___ to the party arrived late.",
+    "options": [
+      "invited",
+      "inviting",
+      "were invited",
+      "invite"
+    ],
+    "answer": "invited",
+    "explainUz": "Odamlar taklif qilingan — passiv maʼno: invited = who were invited."
+  },
+  {
+    "id": "u097-08",
+    "unit": 97,
+    "q": "I was woken up by a dog ___ loudly outside.",
+    "options": [
+      "was barking",
+      "barking",
+      "barked",
+      "barks"
+    ],
+    "answer": "barking",
+    "explainUz": "Faol harakat: a dog barking = a dog which was barking."
+  },
+  {
+    "id": "u097-09",
+    "unit": 97,
+    "q": "There were a lot of people ___ in the accident.",
+    "options": [
+      "injuring",
+      "were injured",
+      "injure",
+      "injured"
+    ],
+    "answer": "injured",
+    "explainUz": "Odamlar jarohat olgan — passiv: injured = who were injured."
+  },
+  {
+    "id": "u097-10",
+    "unit": 97,
+    "q": "Passengers ___ to London should change at the next station.",
+    "options": [
+      "travelling",
+      "travelled",
+      "travel",
+      "are travelling"
+    ],
+    "answer": "travelling",
+    "explainUz": "Yoʻlovchilarning oʻzi sayohat qilmoqda — faol maʼno: travelling."
+  },
+  {
+    "id": "u097-11",
+    "unit": 97,
+    "q": "A lot of the money ___ at the concert went to charity.",
+    "options": [
+      "raises",
+      "raised",
+      "raising",
+      "was raised"
+    ],
+    "answer": "raised",
+    "explainUz": "Pul yigʻilgan — passiv maʼno: raised = which was raised."
+  },
+  {
+    "id": "u097-12",
+    "unit": 97,
+    "q": "There isn't much food ___ in the fridge — we should go shopping.",
+    "options": [
+      "leaves",
+      "is left",
+      "left",
+      "leaving"
+    ],
+    "answer": "left",
+    "explainUz": "'Qolgan' maʼnosida left ishlatiladi: food left = food which is left."
+  }
+]

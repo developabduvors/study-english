@@ -1,4 +1,5 @@
 import {
+  BookMarked,
   BookOpenText,
   Bot,
   Brain,
@@ -14,7 +15,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-export type SectionKey = "home" | "grammar" | "vocabulary" | "listening" | "reading" | "writing" | "speaking" | "mock" | "coach" | "mistakes" | "lessons" | "analytics";
+export type SectionKey = "home" | "grammar" | "murphy" | "vocabulary" | "listening" | "reading" | "writing" | "speaking" | "mock" | "coach" | "mistakes" | "lessons" | "analytics";
 
 export interface Section {
   key: SectionKey;
@@ -30,6 +31,7 @@ export interface Section {
 export const SECTIONS: Record<SectionKey, Section> = {
   home: { key: "home", href: "/", label: "Bosh sahifa", icon: House, tile: "bg-primary/12 text-primary", gradient: "from-primary to-secondary" },
   grammar: { key: "grammar", href: "/grammar", label: "Grammar", icon: Brain, tile: "bg-violet-500/12 text-violet-600 dark:text-violet-300", gradient: "from-violet-600 to-fuchsia-500" },
+  murphy: { key: "murphy", href: "/murphy", label: "Blue Murphy", icon: BookMarked, tile: "bg-blue-500/12 text-blue-600 dark:text-blue-300", gradient: "from-blue-700 to-sky-500" },
   vocabulary: { key: "vocabulary", href: "/vocabulary", label: "Lugʻat", icon: SpellCheck, tile: "bg-lime-500/15 text-lime-700 dark:text-lime-300", gradient: "from-lime-600 to-emerald-500" },
   listening: { key: "listening", href: "/listening", label: "Listening", icon: Headphones, tile: "bg-sky-500/12 text-sky-600 dark:text-sky-300", gradient: "from-sky-600 to-cyan-400" },
   reading: { key: "reading", href: "/reading", label: "Reading", icon: BookOpenText, tile: "bg-emerald-500/12 text-emerald-600 dark:text-emerald-300", gradient: "from-emerald-600 to-teal-400" },
@@ -44,7 +46,7 @@ export const SECTIONS: Record<SectionKey, Section> = {
 
 export const NAV_GROUPS: { title: string; items: SectionKey[] }[] = [
   { title: "", items: ["home"] },
-  { title: "Koʻnikmalar", items: ["grammar", "vocabulary", "listening", "reading", "writing", "speaking"] },
+  { title: "Koʻnikmalar", items: ["grammar", "murphy", "vocabulary", "listening", "reading", "writing", "speaking"] },
   { title: "Imtihon", items: ["mock", "mistakes"] },
   { title: "Agent", items: ["lessons", "coach", "analytics"] },
 ];
