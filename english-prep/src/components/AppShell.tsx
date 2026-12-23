@@ -5,10 +5,12 @@ import { usePathname } from "next/navigation";
 import { useState, type ReactNode } from "react";
 import { Menu, Sparkles } from "lucide-react";
 import { useAiStatus } from "@/lib/ai/client";
+import { isAuthPage } from "@/lib/auth/shared";
 import { useNow } from "@/lib/hooks";
 import { DEFAULT_SETTINGS, SETTINGS_KEY, type Settings } from "@/lib/progress";
 import { NAV_GROUPS, SECTIONS } from "@/lib/skills";
 import { useStored } from "@/lib/storage";
+import { AccountChip } from "./auth/AccountChip";
 import { MemorySync } from "./MemorySync";
 import { GoalToast, StudyTracker } from "./study/StudyTracker";
 import { StudyWidget } from "./study/StudyWidget";
@@ -49,6 +51,11 @@ function AiChip(): ReactNode {
 export function AppShell({ children }: { children: ReactNode }): ReactNode {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+
+  // Login, signup and reset pages stand alone: no sidebar, no study trackers.
+  if (isAuthPage(pathname)) {
+    return <main className="grid min-h-screen place-items-center bg-base-200 p-4">{children}</main>;
+  }
 
   return (
     <div className="drawer lg:drawer-open">
@@ -114,6 +121,7 @@ export function AppShell({ children }: { children: ReactNode }): ReactNode {
             <StudyWidget />
             <ExamChip />
             <AiChip />
+            <AccountChip />
           </div>
         </aside>
       </div>

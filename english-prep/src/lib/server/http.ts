@@ -12,14 +12,19 @@ function clientKey(request: Request): string {
   return request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
 }
 
-/** Small in-memory limiter: protects the free AI quota from runaway loops. */
-export function isRateLimited(request: Request): boolean {
-  const key = clientKey(request);
+/** Per-IP limiter with its own budget per bucket, e.g. stricter for login attempts. */
+export function isRateLimitedBy(request: Request, bucket: string, maxPerMinute: number): boolean {
+  const key = `${bucket}:${clientKey(request)}`;
   const now = Date.now();
   const recent = (hits.get(key) ?? []).filter((t) => now - t < WINDOW_MS);
   recent.push(now);
   hits.set(key, recent);
-  return recent.length > MAX_REQUESTS_PER_WINDOW;
+  return recent.length > maxPerMinute;
+}
+
+/** Small in-memory limiter: protects the free AI quota from runaway loops. */
+export function isRateLimited(request: Request): boolean {
+  return isRateLimitedBy(request, "ai", MAX_REQUESTS_PER_WINDOW);
 }
 
 export function jsonError(status: number, message: string): Response {

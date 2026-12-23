@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { reloadTo } from "@/lib/auth/navigate";
 import type { z } from "zod";
 import {
   generatedChoiceSchema,
@@ -85,6 +86,11 @@ async function post(url: string, body: unknown): Promise<unknown> {
     response = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   } catch {
     throw new AiError("Server bilan aloqa yoʻq.");
+  }
+  if (response.status === 401) {
+    // Session ended (logged out elsewhere or expired): back to the login page, then return here.
+    reloadTo(`/login?next=${encodeURIComponent(window.location.pathname)}`);
+    throw new AiError("Sessiya tugadi. Qayta kiring.");
   }
   const data: unknown = await response.json().catch(() => null);
   if (!response.ok) {
