@@ -1,0 +1,1841 @@
+[
+  {
+    "id": "u098-01",
+    "unit": 98,
+    "q": "I was really ___ when the train was cancelled for the third time this week.",
+    "options": [
+      "annoyed",
+      "annoying",
+      "annoy",
+      "annoyance"
+    ],
+    "answer": "annoyed",
+    "explainUz": "-ed sifat odamning his-tuygʻusini bildiradi: men asabiylashdim (annoyed). -ing esa sababni (annoying vaziyat) bildiradi."
+  },
+  {
+    "id": "u098-02",
+    "unit": 98,
+    "q": "Have you seen the new documentary about whales? It's absolutely ___.",
+    "options": [
+      "fascinated",
+      "fascinating",
+      "fascinate",
+      "fascination"
+    ],
+    "answer": "fascinating",
+    "explainUz": "Hujjatli film qanday ekanini tasvirlayapmiz, shuning uchun -ing sifat kerak: u odamni qiziqtiradi (fascinating)."
+  },
+  {
+    "id": "u098-03",
+    "unit": 98,
+    "q": "My little brother gets ___ very easily, so we always take games on long car journeys.",
+    "options": [
+      "boring",
+      "bore",
+      "bored",
+      "boredom"
+    ],
+    "answer": "bored",
+    "explainUz": "Ukaning his-tuygʻusi haqida gap ketyapti — u zerikadi, shuning uchun -ed sifat (bored) ishlatiladi."
+  },
+  {
+    "id": "u098-04",
+    "unit": 98,
+    "q": "The exam results were a bit ___. I expected to do much better.",
+    "options": [
+      "disappointed",
+      "disappoint",
+      "disappointment",
+      "disappointing"
+    ],
+    "answer": "disappointing",
+    "explainUz": "Natijalar his qila olmaydi, ular odamni hafsalasini pir qiladi, shuning uchun -ing sifat (disappointing) kerak."
+  },
+  {
+    "id": "u098-05",
+    "unit": 98,
+    "q": "Aziz seemed ___ about his interview tomorrow, so I tried to calm him down.",
+    "options": [
+      "worried",
+      "worrying",
+      "worry",
+      "worries"
+    ],
+    "answer": "worried",
+    "explainUz": "Azizning ichki holati (xavotiri) tasvirlanyapti, shuning uchun -ed sifat (worried) ishlatiladi."
+  },
+  {
+    "id": "u098-06",
+    "unit": 98,
+    "q": "It's ___ that so few people voted in the local election.",
+    "options": [
+      "surprised",
+      "surprising",
+      "surprise",
+      "surprisingly"
+    ],
+    "answer": "surprising",
+    "explainUz": "Bu yerda vaziyat qanday ekani aytilyapti — u odamni ajablantiradi, shuning uchun -ing sifat (surprising) kerak."
+  },
+  {
+    "id": "u098-07",
+    "unit": 98,
+    "q": "We were completely ___ after climbing all those stairs.",
+    "options": [
+      "exhausting",
+      "exhaust",
+      "exhausted",
+      "exhaustion"
+    ],
+    "answer": "exhausted",
+    "explainUz": "Biz qanday his qilganimiz (charchaganimiz) haqida gapiryapmiz, shuning uchun -ed sifat (exhausted) ishlatiladi."
+  },
+  {
+    "id": "u098-08",
+    "unit": 98,
+    "q": "Walking alone through the dark forest was a ___ experience.",
+    "options": [
+      "frightened",
+      "fright",
+      "frighten",
+      "frightening"
+    ],
+    "answer": "frightening",
+    "explainUz": "Tajriba odamni qoʻrqitadi — u sabab boʻlgani uchun -ing sifat (frightening) ishlatiladi."
+  },
+  {
+    "id": "u098-09",
+    "unit": 98,
+    "q": "Are you ___ in modern art? There's an exhibition at the gallery this week.",
+    "options": [
+      "interested",
+      "interesting",
+      "interest",
+      "interestingly"
+    ],
+    "answer": "interested",
+    "explainUz": "Odamning qiziqishi (his-tuygʻusi) soʻralyapti, shuning uchun -ed sifat: be interested in."
+  },
+  {
+    "id": "u098-10",
+    "unit": 98,
+    "q": "I find these new tax rules very ___. Can you explain them again?",
+    "options": [
+      "confused",
+      "confusing",
+      "confuse",
+      "confusion"
+    ],
+    "answer": "confusing",
+    "explainUz": "Qoidalar odamni chalkashtiradi, ya'ni ular sabab — shuning uchun -ing sifat (confusing) kerak."
+  },
+  {
+    "id": "u098-11",
+    "unit": 98,
+    "q": "Jasur told us a really ___ story about his trip, and we all laughed.",
+    "options": [
+      "amused",
+      "amuse",
+      "amusing",
+      "amusement"
+    ],
+    "answer": "amusing",
+    "explainUz": "Hikoya qanday ekani tasvirlanyapti — u kuldiradi, shuning uchun -ing sifat (amusing) ishlatiladi."
+  },
+  {
+    "id": "u098-12",
+    "unit": 98,
+    "q": "I felt so ___ when I called my teacher 'Mum' in front of the whole class.",
+    "options": [
+      "embarrassing",
+      "embarrass",
+      "embarrassment",
+      "embarrassed"
+    ],
+    "answer": "embarrassed",
+    "explainUz": "felt dan keyin odamning his-tuygʻusi keladi — u uyaldi, shuning uchun -ed sifat (embarrassed) kerak."
+  },
+  {
+    "id": "u099-01",
+    "unit": 99,
+    "q": "They live in a ___ house near the river.",
+    "options": [
+      "lovely old stone",
+      "old lovely stone",
+      "stone lovely old",
+      "lovely stone old"
+    ],
+    "answer": "lovely old stone",
+    "explainUz": "Fikr bildiruvchi sifat (lovely) birinchi, keyin yosh (old), oxirida material (stone) keladi."
+  },
+  {
+    "id": "u099-02",
+    "unit": 99,
+    "q": "My grandmother gave me a ___ scarf for my birthday.",
+    "options": [
+      "long beautiful red",
+      "beautiful long red",
+      "red long beautiful",
+      "beautiful red long"
+    ],
+    "answer": "beautiful long red",
+    "explainUz": "Tartib: fikr (beautiful) → oʻlcham (long) → rang (red)."
+  },
+  {
+    "id": "u099-03",
+    "unit": 99,
+    "q": "He bought a ___ table for the kitchen.",
+    "options": [
+      "round large wooden",
+      "wooden large round",
+      "large round wooden",
+      "large wooden round"
+    ],
+    "answer": "large round wooden",
+    "explainUz": "Fakt sifatlarida tartib: oʻlcham (large) → shakl (round) → material (wooden)."
+  },
+  {
+    "id": "u099-04",
+    "unit": 99,
+    "q": "We had dinner at a ___ restaurant last night.",
+    "options": [
+      "little cosy Italian",
+      "Italian cosy little",
+      "cosy Italian little",
+      "cosy little Italian"
+    ],
+    "answer": "cosy little Italian",
+    "explainUz": "Fikr (cosy) oʻlchamdan (little) oldin, kelib chiqish (Italian) esa ulardan keyin, otga yaqin turadi."
+  },
+  {
+    "id": "u099-05",
+    "unit": 99,
+    "q": "I need some ___ shoes for the marathon.",
+    "options": [
+      "new running",
+      "running new"
+    ],
+    "answer": "new running",
+    "explainUz": "Maqsadni bildiruvchi soʻz (running — yugurish uchun) har doim otning oldida turadi, yosh (new) undan oldin keladi."
+  },
+  {
+    "id": "u099-06",
+    "unit": 99,
+    "q": "This soup tastes ___. Did you add garlic?",
+    "options": [
+      "deliciously",
+      "delicious"
+    ],
+    "answer": "delicious",
+    "explainUz": "taste, look, feel, sound, smell, seem fe'llaridan keyin ravish emas, sifat ishlatiladi."
+  },
+  {
+    "id": "u099-07",
+    "unit": 99,
+    "q": "You look ___. Did you sleep badly?",
+    "options": [
+      "tired",
+      "tiredly"
+    ],
+    "answer": "tired",
+    "explainUz": "look (koʻrinmoq) fe'lidan keyin odamning holatini sifat (tired) bildiradi, ravish emas."
+  },
+  {
+    "id": "u099-08",
+    "unit": 99,
+    "q": "The music in the café sounded a bit too ___ for me.",
+    "options": [
+      "loudly",
+      "loud"
+    ],
+    "answer": "loud",
+    "explainUz": "sound (eshitilmoq) fe'lidan keyin sifat keladi: sounded loud."
+  },
+  {
+    "id": "u099-09",
+    "unit": 99,
+    "q": "Your plan seems ___ to me, but let's ask the manager.",
+    "options": [
+      "reasonable",
+      "reasonably"
+    ],
+    "answer": "reasonable",
+    "explainUz": "seem fe'li holatni bildiradi, undan keyin sifat (reasonable) ishlatiladi."
+  },
+  {
+    "id": "u099-10",
+    "unit": 99,
+    "q": "I didn't enjoy ___ days of the holiday because it rained.",
+    "options": [
+      "the first two",
+      "the two first",
+      "two the first"
+    ],
+    "answer": "the first two",
+    "explainUz": "Inglizchada son tartib son (first, last, next) dan keyin keladi: the first two days."
+  },
+  {
+    "id": "u099-11",
+    "unit": 99,
+    "q": "These towels feel really ___ now that I've washed them with the new softener.",
+    "options": [
+      "soft",
+      "softly"
+    ],
+    "answer": "soft",
+    "explainUz": "feel fe'lidan keyin narsaning qanday ekanini sifat (soft) bildiradi."
+  },
+  {
+    "id": "u099-12",
+    "unit": 99,
+    "q": "Someone left a ___ bag outside our door.",
+    "options": [
+      "blue big plastic",
+      "plastic big blue",
+      "big plastic blue",
+      "big blue plastic"
+    ],
+    "answer": "big blue plastic",
+    "explainUz": "Tartib: oʻlcham (big) → rang (blue) → material (plastic)."
+  },
+  {
+    "id": "u100-01",
+    "unit": 100,
+    "q": "Please drive ___ — the roads are icy tonight.",
+    "options": [
+      "carefully",
+      "careful"
+    ],
+    "answer": "carefully",
+    "explainUz": "Fe'lni (drive) qanday bajarishni ravish bildiradi: carefully."
+  },
+  {
+    "id": "u100-02",
+    "unit": 100,
+    "q": "Dilnoza is a very ___ driver; she's never had an accident.",
+    "options": [
+      "carefully",
+      "careful"
+    ],
+    "answer": "careful",
+    "explainUz": "Ot (driver) oldida sifat ishlatiladi: a careful driver."
+  },
+  {
+    "id": "u100-03",
+    "unit": 100,
+    "q": "Nodira felt ___ after she shouted at her little sister.",
+    "options": [
+      "guilty",
+      "guiltily"
+    ],
+    "answer": "guilty",
+    "explainUz": "feel fe'li holatni bildiradi, undan keyin ravish emas, sifat (guilty) keladi."
+  },
+  {
+    "id": "u100-04",
+    "unit": 100,
+    "q": "I was ___ surprised by how cheap the tickets were.",
+    "options": [
+      "pleasant",
+      "pleasantly"
+    ],
+    "answer": "pleasantly",
+    "explainUz": "Sifatni (surprised) aniqlashtirish uchun ravish ishlatiladi: pleasantly surprised."
+  },
+  {
+    "id": "u100-05",
+    "unit": 100,
+    "q": "The museum was ___ quiet for a Saturday afternoon.",
+    "options": [
+      "unusually",
+      "unusual"
+    ],
+    "answer": "unusually",
+    "explainUz": "Sifat (quiet) oldida uni kuchaytiruvchi soʻz ravish boʻladi: unusually quiet."
+  },
+  {
+    "id": "u100-06",
+    "unit": 100,
+    "q": "Our neighbour is ___ ill and has been in hospital for a week.",
+    "options": [
+      "serious",
+      "seriously"
+    ],
+    "answer": "seriously",
+    "explainUz": "ill sifatini tasvirlash uchun ravish kerak: seriously ill."
+  },
+  {
+    "id": "u100-07",
+    "unit": 100,
+    "q": "He speaks English ___, although he only started learning it two years ago.",
+    "options": [
+      "fluently",
+      "fluent"
+    ],
+    "answer": "fluently",
+    "explainUz": "speak fe'li qanday bajarilishini ravish (fluently) bildiradi."
+  },
+  {
+    "id": "u100-08",
+    "unit": 100,
+    "q": "Don't worry, you can trust Bekzod. He's completely ___.",
+    "options": [
+      "honestly",
+      "honest"
+    ],
+    "answer": "honest",
+    "explainUz": "be fe'lidan keyin odamning xususiyatini sifat (honest) bildiradi."
+  },
+  {
+    "id": "u100-09",
+    "unit": 100,
+    "q": "Everything happened so ___ that I couldn't remember the car's number plate.",
+    "options": [
+      "suddenly",
+      "sudden"
+    ],
+    "answer": "suddenly",
+    "explainUz": "happen fe'li qanday sodir boʻlganini ravish (suddenly) bildiradi."
+  },
+  {
+    "id": "u100-10",
+    "unit": 100,
+    "q": "The children were playing ___ in the garden, so we left them alone.",
+    "options": [
+      "happy",
+      "happily"
+    ],
+    "answer": "happily",
+    "explainUz": "play fe'lining qanday bajarilishini ravish (happily) bildiradi."
+  },
+  {
+    "id": "u100-11",
+    "unit": 100,
+    "q": "Our team played ___ yesterday, so the coach was angry.",
+    "options": [
+      "badly",
+      "bad"
+    ],
+    "answer": "badly",
+    "explainUz": "play fe'lidan keyin harakat tarzini ravish bildiradi: played badly."
+  },
+  {
+    "id": "u100-12",
+    "unit": 100,
+    "q": "The instructions were ___ written, so nobody understood them.",
+    "options": [
+      "poor",
+      "poorly"
+    ],
+    "answer": "poorly",
+    "explainUz": "written (sifatdosh) ni tasvirlash uchun ravish kerak: poorly written."
+  },
+  {
+    "id": "u101-01",
+    "unit": 101,
+    "q": "You speak Uzbek very ___. Where did you learn it?",
+    "options": [
+      "well",
+      "good"
+    ],
+    "answer": "well",
+    "explainUz": "good — sifat, well — uning ravishi. Fe'lni (speak) tasvirlash uchun well kerak."
+  },
+  {
+    "id": "u101-02",
+    "unit": 101,
+    "q": "The new bridge is very ___ designed; it looks great.",
+    "options": [
+      "good",
+      "well"
+    ],
+    "answer": "well",
+    "explainUz": "Sifatdosh (designed) oldida ravish ishlatiladi: well designed."
+  },
+  {
+    "id": "u101-03",
+    "unit": 101,
+    "q": "Don't work too ___ — you need some rest too.",
+    "options": [
+      "hard",
+      "hardly"
+    ],
+    "answer": "hard",
+    "explainUz": "hard ham sifat, ham ravish (qattiq, koʻp). hardly esa 'deyarli yoʻq' degan boshqa ma'noni bildiradi."
+  },
+  {
+    "id": "u101-04",
+    "unit": 101,
+    "q": "I ___ know my neighbours; we've only spoken once.",
+    "options": [
+      "hard",
+      "hardly"
+    ],
+    "answer": "hardly",
+    "explainUz": "hardly = deyarli ... emas. Qoʻshnilarni deyarli tanimayman degan ma'no."
+  },
+  {
+    "id": "u101-05",
+    "unit": 101,
+    "q": "There's ___ any milk left. Can you buy some on your way home?",
+    "options": [
+      "hard",
+      "hardly",
+      "harder"
+    ],
+    "answer": "hardly",
+    "explainUz": "hardly any = deyarli yoʻq. Sut juda kam qolganini bildiradi."
+  },
+  {
+    "id": "u101-06",
+    "unit": 101,
+    "q": "The train arrived twenty minutes ___, so I missed my meeting.",
+    "options": [
+      "lately",
+      "late"
+    ],
+    "answer": "late",
+    "explainUz": "late ravish sifatida ham late shaklida qoladi (kech). lately esa 'soʻnggi paytlarda' degani."
+  },
+  {
+    "id": "u101-07",
+    "unit": 101,
+    "q": "Have you seen any good films ___?",
+    "options": [
+      "lately",
+      "late"
+    ],
+    "answer": "lately",
+    "explainUz": "lately = recently, soʻnggi paytlarda. late esa 'kech' ma'nosini beradi."
+  },
+  {
+    "id": "u101-08",
+    "unit": 101,
+    "q": "She runs really ___ — she won every race at school.",
+    "options": [
+      "fastly",
+      "fast"
+    ],
+    "answer": "fast",
+    "explainUz": "fast ham sifat, ham ravish; fastly degan soʻz yoʻq."
+  },
+  {
+    "id": "u101-09",
+    "unit": 101,
+    "q": "It was raining ___, so we decided to stay in.",
+    "options": [
+      "hard",
+      "hardly"
+    ],
+    "answer": "hard",
+    "explainUz": "Kuchli yomgʻir haqida gap ketyapti — hard ravishi (qattiq). hardly 'deyarli yoʻq' degani, bu yerda ma'no teskari boʻladi."
+  },
+  {
+    "id": "u101-10",
+    "unit": 101,
+    "q": "The baby slept ___ last night, so we're all rested.",
+    "options": [
+      "good",
+      "well"
+    ],
+    "answer": "well",
+    "explainUz": "Fe'lni (slept) tasvirlash uchun ravish well ishlatiladi, good esa sifat."
+  },
+  {
+    "id": "u101-11",
+    "unit": 101,
+    "q": "She's a ___ cook — her plov is the best I've ever tasted.",
+    "options": [
+      "good",
+      "well"
+    ],
+    "answer": "good",
+    "explainUz": "Ot (cook) oldida sifat keladi: a good cook."
+  },
+  {
+    "id": "u101-12",
+    "unit": 101,
+    "q": "The concert was badly advertised, so ___ came.",
+    "options": [
+      "hardly no one",
+      "hard anyone",
+      "hardly anyone"
+    ],
+    "answer": "hardly anyone",
+    "explainUz": "hardly oʻzi inkor ma'nosini beradi, shuning uchun undan keyin anyone ishlatiladi, no one emas."
+  },
+  {
+    "id": "u102-01",
+    "unit": 102,
+    "q": "It was ___ a lovely day that we had lunch in the park.",
+    "options": [
+      "such",
+      "so"
+    ],
+    "answer": "such",
+    "explainUz": "a + sifat + ot oldida such ishlatiladi: such a lovely day."
+  },
+  {
+    "id": "u102-02",
+    "unit": 102,
+    "q": "The film was ___ long that I fell asleep halfway through.",
+    "options": [
+      "such",
+      "so"
+    ],
+    "answer": "so",
+    "explainUz": "Otsiz yolgʻiz sifat oldida so ishlatiladi: so long."
+  },
+  {
+    "id": "u102-03",
+    "unit": 102,
+    "q": "Why are you in ___ a hurry? The shop doesn't close until nine.",
+    "options": [
+      "such",
+      "so"
+    ],
+    "answer": "such",
+    "explainUz": "a + ot (a hurry) oldida such keladi; so esa faqat sifat yoki ravish bilan."
+  },
+  {
+    "id": "u102-04",
+    "unit": 102,
+    "q": "We haven't seen each other for ___!",
+    "options": [
+      "such a long time",
+      "so long time",
+      "so a long time"
+    ],
+    "answer": "such a long time",
+    "explainUz": "a long time ot birikmasi, shuning uchun such a long time deyiladi (yoki faqat so long)."
+  },
+  {
+    "id": "u102-05",
+    "unit": 102,
+    "q": "There were ___ people at the market that we could hardly move.",
+    "options": [
+      "such many",
+      "so many",
+      "so much"
+    ],
+    "answer": "so many",
+    "explainUz": "many va much oldida so ishlatiladi; people sanaladigan, shuning uchun so many."
+  },
+  {
+    "id": "u102-06",
+    "unit": 102,
+    "q": "Your English is improving ___ quickly!",
+    "options": [
+      "such",
+      "so"
+    ],
+    "answer": "so",
+    "explainUz": "Ravish (quickly) oldida so ishlatiladi; such faqat ot birikmasi oldida keladi."
+  },
+  {
+    "id": "u102-07",
+    "unit": 102,
+    "q": "It's ___ weather today — let's go to the beach.",
+    "options": [
+      "such lovely",
+      "so lovely",
+      "such a lovely"
+    ],
+    "answer": "such lovely",
+    "explainUz": "weather sanalmaydigan ot, shuning uchun a ishlatilmaydi: such + sifat + ot."
+  },
+  {
+    "id": "u102-08",
+    "unit": 102,
+    "q": "I didn't know Malika lived ___ far from the city centre.",
+    "options": [
+      "such",
+      "so"
+    ],
+    "answer": "so",
+    "explainUz": "far ravish, undan oldin so keladi: so far."
+  },
+  {
+    "id": "u102-09",
+    "unit": 102,
+    "q": "He spent ___ money on his car that he couldn't pay his rent.",
+    "options": [
+      "such much",
+      "so many",
+      "so much"
+    ],
+    "answer": "so much",
+    "explainUz": "money sanalmaydi, shuning uchun much; much oldida so ishlatiladi."
+  },
+  {
+    "id": "u102-10",
+    "unit": 102,
+    "q": "Thank you for the meal — you're ___ cook!",
+    "options": [
+      "such a good",
+      "so good",
+      "so a good"
+    ],
+    "answer": "such a good",
+    "explainUz": "a + sifat + ot oldida such ishlatiladi: such a good cook."
+  },
+  {
+    "id": "u102-11",
+    "unit": 102,
+    "q": "The questions were ___ that nobody finished the test.",
+    "options": [
+      "such difficult",
+      "so difficult",
+      "such a difficult"
+    ],
+    "answer": "so difficult",
+    "explainUz": "Bu yerda ot yoʻq, faqat sifat bor, shuning uchun so difficult."
+  },
+  {
+    "id": "u102-12",
+    "unit": 102,
+    "q": "I've never seen ___ before.",
+    "options": [
+      "so beautiful sunset",
+      "a so beautiful sunset",
+      "such a beautiful sunset"
+    ],
+    "answer": "such a beautiful sunset",
+    "explainUz": "Sanaladigan birlikdagi ot birikmasi oldida such a ishlatiladi."
+  },
+  {
+    "id": "u103-01",
+    "unit": 103,
+    "q": "We can't all sit down in the kitchen — it isn't ___.",
+    "options": [
+      "big enough",
+      "enough big",
+      "too big"
+    ],
+    "answer": "big enough",
+    "explainUz": "enough sifatdan keyin keladi: big enough."
+  },
+  {
+    "id": "u103-02",
+    "unit": 103,
+    "q": "Have we got ___ for everyone?",
+    "options": [
+      "chairs enough",
+      "enough chairs",
+      "too chairs"
+    ],
+    "answer": "enough chairs",
+    "explainUz": "enough otdan oldin keladi: enough chairs."
+  },
+  {
+    "id": "u103-03",
+    "unit": 103,
+    "q": "This coffee is ___ to drink. I'll wait a few minutes.",
+    "options": [
+      "hot enough",
+      "enough hot",
+      "too hot"
+    ],
+    "answer": "too hot",
+    "explainUz": "too = keragidan ortiq; kofe juda issiq, shuning uchun hozir ichib boʻlmaydi."
+  },
+  {
+    "id": "u103-04",
+    "unit": 103,
+    "q": "Kamola is only fifteen — she's ___ to drive a car.",
+    "options": [
+      "too young",
+      "enough young",
+      "young enough"
+    ],
+    "answer": "too young",
+    "explainUz": "Yoshi yetarli emas, ya'ni keragidan kichik — too young to ..."
+  },
+  {
+    "id": "u103-05",
+    "unit": 103,
+    "q": "There were ___ in the room, so it was hard to breathe.",
+    "options": [
+      "too much people",
+      "too many people",
+      "enough people"
+    ],
+    "answer": "too many people",
+    "explainUz": "people sanaladigan ot, shuning uchun too many ishlatiladi."
+  },
+  {
+    "id": "u103-06",
+    "unit": 103,
+    "q": "This suitcase is too heavy ___.",
+    "options": [
+      "for me to carry it",
+      "to me carry",
+      "for me to carry"
+    ],
+    "answer": "for me to carry",
+    "explainUz": "too + sifat + for + kishi + to-infinitive; oxirida it qoʻshilmaydi, chunki u gapning egasi (suitcase) bilan bir xil."
+  },
+  {
+    "id": "u103-07",
+    "unit": 103,
+    "q": "The lake wasn't warm ___ swim in.",
+    "options": [
+      "enough for us to",
+      "enough us to",
+      "for us enough to"
+    ],
+    "answer": "enough for us to",
+    "explainUz": "Tartib: sifat + enough + for + kishi + to-infinitive."
+  },
+  {
+    "id": "u103-08",
+    "unit": 103,
+    "q": "He didn't work ___ to pass the exam.",
+    "options": [
+      "enough hard",
+      "hard enough",
+      "too hard"
+    ],
+    "answer": "hard enough",
+    "explainUz": "enough ravishdan keyin keladi: hard enough."
+  },
+  {
+    "id": "u103-09",
+    "unit": 103,
+    "q": "I'm afraid there's ___ time to visit the museum before our flight. Maybe next time.",
+    "options": [
+      "too much",
+      "enough",
+      "not enough"
+    ],
+    "answer": "not enough",
+    "explainUz": "Vaqt yetmaydi degan ma'no kerak — not enough time."
+  },
+  {
+    "id": "u103-10",
+    "unit": 103,
+    "q": "We didn't let our kids watch the film. It was ___ for young children.",
+    "options": [
+      "too violent",
+      "enough violent",
+      "too much violent"
+    ],
+    "answer": "too violent",
+    "explainUz": "Sifat oldida too ishlatiladi (too much emas): too violent."
+  },
+  {
+    "id": "u103-11",
+    "unit": 103,
+    "q": "These trousers are ___ me — I need a bigger size.",
+    "options": [
+      "too small to",
+      "too small for",
+      "small enough for"
+    ],
+    "answer": "too small for",
+    "explainUz": "too + sifat + for + kishi: kimga nisbatan ortiqchaligini for bildiradi."
+  },
+  {
+    "id": "u103-12",
+    "unit": 103,
+    "q": "Is your English ___ to understand the news on the radio?",
+    "options": [
+      "enough good",
+      "too good",
+      "good enough"
+    ],
+    "answer": "good enough",
+    "explainUz": "enough sifatdan keyin keladi: good enough to ..."
+  },
+  {
+    "id": "u104-01",
+    "unit": 104,
+    "q": "It's ___ day, so let's go for a walk.",
+    "options": [
+      "quite a nice",
+      "a quite nice",
+      "quite nice"
+    ],
+    "answer": "quite a nice",
+    "explainUz": "quite odatda a dan oldin keladi: quite a nice day."
+  },
+  {
+    "id": "u104-02",
+    "unit": 104,
+    "q": "This exercise is ___ impossible — nobody in the class could do it.",
+    "options": [
+      "fairly",
+      "quite",
+      "a bit"
+    ],
+    "answer": "quite",
+    "explainUz": "impossible kabi 'mutlaq' sifatlar bilan quite 'butunlay' ma'nosini beradi; fairly yoki a bit bunday sifat bilan ishlatilmaydi."
+  },
+  {
+    "id": "u104-03",
+    "unit": 104,
+    "q": "The test was ___ easier than I expected.",
+    "options": [
+      "fairly",
+      "quite",
+      "rather",
+      "very"
+    ],
+    "answer": "rather",
+    "explainUz": "Qiyosiy daraja (easier) oldida rather ishlatilishi mumkin; quite, fairly va very bunday ishlatilmaydi."
+  },
+  {
+    "id": "u104-04",
+    "unit": 104,
+    "q": "I'm not ___ ready yet — give me five more minutes.",
+    "options": [
+      "rather",
+      "pretty",
+      "fairly",
+      "quite"
+    ],
+    "answer": "quite",
+    "explainUz": "not quite = toʻliq emas, hali biroz qolgan."
+  },
+  {
+    "id": "u104-05",
+    "unit": 104,
+    "q": "It's ___ shame that you can't come to the wedding.",
+    "options": [
+      "a rather",
+      "rather a",
+      "rather"
+    ],
+    "answer": "rather a",
+    "explainUz": "rather ot oldida a dan oldin keladi: rather a shame."
+  },
+  {
+    "id": "u104-06",
+    "unit": 104,
+    "q": "We stayed in ___ hotel near the station.",
+    "options": [
+      "fairly a good",
+      "fairly good",
+      "a fairly good"
+    ],
+    "answer": "a fairly good",
+    "explainUz": "fairly har doim a dan keyin keladi: a fairly good hotel (quite dan farqli ravishda)."
+  },
+  {
+    "id": "u104-07",
+    "unit": 104,
+    "q": "You're ___ right — I should have listened to you.",
+    "options": [
+      "fairly",
+      "pretty",
+      "quite",
+      "rather"
+    ],
+    "answer": "quite",
+    "explainUz": "quite right = butunlay haq. Bu yerda quite 'toʻliq' ma'nosida ishlatiladi."
+  },
+  {
+    "id": "u104-08",
+    "unit": 104,
+    "q": "The exam was harder than I expected — there were ___ questions I couldn't answer.",
+    "options": [
+      "a quite lot of",
+      "quite a lot of",
+      "quite lot of"
+    ],
+    "answer": "quite a lot of",
+    "explainUz": "quite a lot of = ancha koʻp; quite a dan oldin turadi."
+  },
+  {
+    "id": "u104-09",
+    "unit": 104,
+    "q": "I ___ like spicy food, but not every day.",
+    "options": [
+      "pretty",
+      "fairly",
+      "quite"
+    ],
+    "answer": "quite",
+    "explainUz": "Fe'l oldida quite ishlatish mumkin (I quite like = menga ancha yoqadi); pretty va fairly fe'l bilan ishlatilmaydi."
+  },
+  {
+    "id": "u104-10",
+    "unit": 104,
+    "q": "These trousers are ___ too long for you — let's find a shorter pair.",
+    "options": [
+      "rather",
+      "fairly",
+      "quite"
+    ],
+    "answer": "rather",
+    "explainUz": "too oldida rather ishlatiladi (rather too long = biroz ortiqcha uzun); fairly va quite bunday ishlatilmaydi."
+  },
+  {
+    "id": "u104-11",
+    "unit": 104,
+    "q": "No more cake, thanks — I've had ___.",
+    "options": [
+      "enough quite",
+      "quite enough",
+      "rather enough"
+    ],
+    "answer": "quite enough",
+    "explainUz": "quite enough = yetarlidan ham koʻp, butunlay yetarli; quite bu yerda 'toʻliq' ma'nosida."
+  },
+  {
+    "id": "u104-12",
+    "unit": 104,
+    "q": "I think it's ___ good idea, actually.",
+    "options": [
+      "pretty a",
+      "a pretty"
+    ],
+    "answer": "a pretty",
+    "explainUz": "pretty (quite dan farqli) a dan keyin keladi: a pretty good idea."
+  },
+  {
+    "id": "u105-01",
+    "unit": 105,
+    "q": "Bus tickets are much ___ than taxi fares.",
+    "options": [
+      "cheaper",
+      "more cheap",
+      "cheapier"
+    ],
+    "answer": "cheaper",
+    "explainUz": "Bir boʻgʻinli sifatlarga -er qoʻshiladi: cheap → cheaper."
+  },
+  {
+    "id": "u105-02",
+    "unit": 105,
+    "q": "This chair is ___ than the old one.",
+    "options": [
+      "comfortabler",
+      "more comfortable",
+      "comfortable"
+    ],
+    "answer": "more comfortable",
+    "explainUz": "Uzun sifatlar oldidan more qoʻyiladi: more comfortable."
+  },
+  {
+    "id": "u105-03",
+    "unit": 105,
+    "q": "Could you speak a bit ___? I can't follow you.",
+    "options": [
+      "slowlier",
+      "slowly more",
+      "more slowly"
+    ],
+    "answer": "more slowly",
+    "explainUz": "-ly bilan tugaydigan ravishlar more orqali qiyoslanadi: more slowly."
+  },
+  {
+    "id": "u105-04",
+    "unit": 105,
+    "q": "My cold is ___ today than it was yesterday — I can't stop coughing.",
+    "options": [
+      "worser",
+      "badder",
+      "more bad",
+      "worse"
+    ],
+    "answer": "worse",
+    "explainUz": "bad notoʻgʻri qiyoslanadi: bad → worse."
+  },
+  {
+    "id": "u105-05",
+    "unit": 105,
+    "q": "Do you need ___ information? Just ask at reception.",
+    "options": [
+      "farther",
+      "further",
+      "more far"
+    ],
+    "answer": "further",
+    "explainUz": "'Qoʻshimcha' ma'nosida faqat further ishlatiladi; farther faqat masofa uchun."
+  },
+  {
+    "id": "u105-06",
+    "unit": 105,
+    "q": "Living in the city is ___ than living in a village.",
+    "options": [
+      "expensiver",
+      "most expensive",
+      "more expensive"
+    ],
+    "answer": "more expensive",
+    "explainUz": "Koʻp boʻgʻinli sifat: more + sifat + than."
+  },
+  {
+    "id": "u105-07",
+    "unit": 105,
+    "q": "The streets are ___ than usual today because of the holiday.",
+    "options": [
+      "busier",
+      "more busy",
+      "busyer"
+    ],
+    "answer": "busier",
+    "explainUz": "-y bilan tugaydigan ikki boʻgʻinli sifatlarda y → i va -er: busy → busier."
+  },
+  {
+    "id": "u105-08",
+    "unit": 105,
+    "q": "My brother's garden is ___ than ours.",
+    "options": [
+      "biger",
+      "bigger",
+      "more big"
+    ],
+    "answer": "bigger",
+    "explainUz": "Unli + bitta undosh bilan tugagan qisqa sifatda undosh ikkilanadi: big → bigger."
+  },
+  {
+    "id": "u105-09",
+    "unit": 105,
+    "q": "These days I drink ___ coffee than I used to.",
+    "options": [
+      "fewer",
+      "lesser",
+      "less"
+    ],
+    "answer": "less",
+    "explainUz": "coffee sanalmaydigan ot, shuning uchun less + ot + than."
+  },
+  {
+    "id": "u105-10",
+    "unit": 105,
+    "q": "My exam results were ___ than I expected.",
+    "options": [
+      "better",
+      "more good",
+      "gooder"
+    ],
+    "answer": "better",
+    "explainUz": "good notoʻgʻri qiyoslanadi: good → better."
+  },
+  {
+    "id": "u105-11",
+    "unit": 105,
+    "q": "Everyone in the office works ___ since the new manager arrived.",
+    "options": [
+      "more hard",
+      "harder",
+      "more hardly"
+    ],
+    "answer": "harder",
+    "explainUz": "hard bir boʻgʻinli ravish, -er oladi: harder."
+  },
+  {
+    "id": "u105-12",
+    "unit": 105,
+    "q": "Today's lesson was ___ than yesterday's.",
+    "options": [
+      "interestinger",
+      "interesting more",
+      "more interesting"
+    ],
+    "answer": "more interesting",
+    "explainUz": "Uzun sifatlar more bilan qiyoslanadi: more interesting."
+  },
+  {
+    "id": "u106-01",
+    "unit": 106,
+    "q": "This hotel is ___ than the one we stayed in last year.",
+    "options": [
+      "much nicer",
+      "very nicer",
+      "more nicer"
+    ],
+    "answer": "much nicer",
+    "explainUz": "Qiyosiy daraja oldida very emas, much/a lot/far ishlatiladi."
+  },
+  {
+    "id": "u106-02",
+    "unit": 106,
+    "q": "The second exam was ___ harder than the first.",
+    "options": [
+      "very",
+      "a bit",
+      "a few"
+    ],
+    "answer": "a bit",
+    "explainUz": "Qiyosiy daraja oldida kichik farqni a bit/a little/slightly bildiradi."
+  },
+  {
+    "id": "u106-03",
+    "unit": 106,
+    "q": "I waited for half an hour, but the queue didn't get ___.",
+    "options": [
+      "no shorter",
+      "some shorter",
+      "any shorter"
+    ],
+    "answer": "any shorter",
+    "explainUz": "Inkor gapda any + qiyosiy daraja ishlatiladi; didn't bilan no qoʻshilsa ikki inkor boʻladi."
+  },
+  {
+    "id": "u106-04",
+    "unit": 106,
+    "q": "The weather is getting ___ — it's like summer already.",
+    "options": [
+      "warmer and warmer",
+      "more warmer",
+      "warm and warmer"
+    ],
+    "answer": "warmer and warmer",
+    "explainUz": "Doimiy oʻsish 'qiyosiy + and + qiyosiy' bilan beriladi: warmer and warmer."
+  },
+  {
+    "id": "u106-05",
+    "unit": 106,
+    "q": "___ you practise, the more confident you'll become.",
+    "options": [
+      "More",
+      "The more",
+      "The most"
+    ],
+    "answer": "The more",
+    "explainUz": "Bogʻliq oʻzgarish: the + qiyosiy ..., the + qiyosiy ..."
+  },
+  {
+    "id": "u106-06",
+    "unit": 106,
+    "q": "Akmal is three years ___ than his sister.",
+    "options": [
+      "elder",
+      "older"
+    ],
+    "answer": "older",
+    "explainUz": "than bilan faqat older ishlatiladi; elder faqat ot oldida (my elder sister) keladi."
+  },
+  {
+    "id": "u106-07",
+    "unit": 106,
+    "q": "This laptop is ___ than the one I had before — it's just as slow.",
+    "options": [
+      "no faster",
+      "any faster",
+      "none faster"
+    ],
+    "answer": "no faster",
+    "explainUz": "no + qiyosiy = umuman ... emas; tasdiq gapda any emas, no ishlatiladi."
+  },
+  {
+    "id": "u106-08",
+    "unit": 106,
+    "q": "Prices are rising ___ quickly.",
+    "options": [
+      "more and most",
+      "more and more",
+      "the more"
+    ],
+    "answer": "more and more",
+    "explainUz": "Uzun soʻz va ravishlarda doimiy oʻsish more and more + soʻz bilan beriladi."
+  },
+  {
+    "id": "u106-09",
+    "unit": 106,
+    "q": "___ the flat is, the higher the rent.",
+    "options": [
+      "Bigger",
+      "The biggest",
+      "The bigger"
+    ],
+    "answer": "The bigger",
+    "explainUz": "the + qiyosiy ..., the + qiyosiy ... qolipi: The bigger ..., the higher ..."
+  },
+  {
+    "id": "u106-10",
+    "unit": 106,
+    "q": "Your English is ___ than it was a year ago.",
+    "options": [
+      "far better",
+      "far more better",
+      "far gooder"
+    ],
+    "answer": "far better",
+    "explainUz": "far + qiyosiy = ancha; better oʻzi qiyosiy, oldiga more qoʻshilmaydi."
+  },
+  {
+    "id": "u106-11",
+    "unit": 106,
+    "q": "Is your mother feeling ___ today?",
+    "options": [
+      "some better",
+      "any better",
+      "more better"
+    ],
+    "answer": "any better",
+    "explainUz": "Soʻroq gapda any + qiyosiy ishlatiladi: any better."
+  },
+  {
+    "id": "u106-12",
+    "unit": 106,
+    "q": "Our new flat is ___ than the old one, so we've got space for a piano.",
+    "options": [
+      "a lot of bigger",
+      "lots more big",
+      "a lot bigger"
+    ],
+    "answer": "a lot bigger",
+    "explainUz": "a lot + qiyosiy = ancha; of qoʻshilmaydi."
+  },
+  {
+    "id": "u107-01",
+    "unit": 107,
+    "q": "The film wasn't ___ the book.",
+    "options": [
+      "as good as",
+      "as good than",
+      "so good than"
+    ],
+    "answer": "as good as",
+    "explainUz": "Tenglik/tengsizlik: (not) as + sifat + as; than bilan aralashtirilmaydi."
+  },
+  {
+    "id": "u107-02",
+    "unit": 107,
+    "q": "My brother is taller ___.",
+    "options": [
+      "as me",
+      "than me",
+      "that me"
+    ],
+    "answer": "than me",
+    "explainUz": "Qiyosiy darajadan keyin than ishlatiladi; fe'lsiz holda olmoshning obyekt shakli (me) keladi."
+  },
+  {
+    "id": "u107-03",
+    "unit": 107,
+    "q": "I can't run ___ fast as you.",
+    "options": [
+      "than",
+      "like",
+      "as"
+    ],
+    "answer": "as",
+    "explainUz": "as + ravish + as qolipi: as fast as."
+  },
+  {
+    "id": "u107-04",
+    "unit": 107,
+    "q": "Our new flat is ___ big as our old one.",
+    "options": [
+      "twice as",
+      "twice so",
+      "as twice"
+    ],
+    "answer": "twice as",
+    "explainUz": "Necha marta katta ekanini bildirish: twice/three times + as ... as."
+  },
+  {
+    "id": "u107-05",
+    "unit": 107,
+    "q": "Your phone is the same ___ mine.",
+    "options": [
+      "like",
+      "as",
+      "than"
+    ],
+    "answer": "as",
+    "explainUz": "the same dan keyin har doim as ishlatiladi."
+  },
+  {
+    "id": "u107-06",
+    "unit": 107,
+    "q": "She earns more money ___.",
+    "options": [
+      "than him does",
+      "as he does",
+      "than he does"
+    ],
+    "answer": "than he does",
+    "explainUz": "than dan keyin fe'l kelsa, olmosh ega shaklida boʻladi: than he does."
+  },
+  {
+    "id": "u107-07",
+    "unit": 107,
+    "q": "There aren't ___ tourists here as there were in the summer.",
+    "options": [
+      "as many",
+      "as much",
+      "so much"
+    ],
+    "answer": "as many",
+    "explainUz": "tourists sanaladigan ot, shuning uchun as many ... as."
+  },
+  {
+    "id": "u107-08",
+    "unit": 107,
+    "q": "Come ___ you can — the taxi's waiting.",
+    "options": [
+      "as quickly than",
+      "as quickly as",
+      "quickly as"
+    ],
+    "answer": "as quickly as",
+    "explainUz": "as + ravish + as + you can = imkon qadar tez."
+  },
+  {
+    "id": "u107-09",
+    "unit": 107,
+    "q": "It's not as cold today ___ it was yesterday.",
+    "options": [
+      "than",
+      "that",
+      "as"
+    ],
+    "answer": "as",
+    "explainUz": "not as ... as qolipida ikkinchi qism ham as boʻladi."
+  },
+  {
+    "id": "u107-10",
+    "unit": 107,
+    "q": "This bag costs ___ that one.",
+    "options": [
+      "the same price as",
+      "the same price than",
+      "same price like"
+    ],
+    "answer": "the same price as",
+    "explainUz": "the same + ot + as qolipi ishlatiladi."
+  },
+  {
+    "id": "u107-11",
+    "unit": 107,
+    "q": "The train is ___ comfortable than the bus.",
+    "options": [
+      "fewer",
+      "less",
+      "least"
+    ],
+    "answer": "less",
+    "explainUz": "Sifat oldida 'kamroq' ma'nosi less + sifat + than bilan beriladi."
+  },
+  {
+    "id": "u107-12",
+    "unit": 107,
+    "q": "I've known Nigora ___ you have.",
+    "options": [
+      "so long as",
+      "as long like",
+      "as long as"
+    ],
+    "answer": "as long as",
+    "explainUz": "Tenglikni bildirish uchun as long as; so long as esa 'agar ... boʻlsa' ma'nosini beradi."
+  },
+  {
+    "id": "u108-01",
+    "unit": 108,
+    "q": "It's ___ building in the city.",
+    "options": [
+      "the tallest",
+      "the most tall",
+      "the taller"
+    ],
+    "answer": "the tallest",
+    "explainUz": "Qisqa sifatlarda orttirma daraja: the + sifat + -est."
+  },
+  {
+    "id": "u108-02",
+    "unit": 108,
+    "q": "That was ___ film I've ever seen.",
+    "options": [
+      "the boringest",
+      "the most boring",
+      "the more boring"
+    ],
+    "answer": "the most boring",
+    "explainUz": "Uzun sifatlarda orttirma daraja: the most + sifat."
+  },
+  {
+    "id": "u108-03",
+    "unit": 108,
+    "q": "Who is the best player ___ the team?",
+    "options": [
+      "of",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Guruh yoki joy (team, class, city) bilan orttirma darajadan keyin in ishlatiladi."
+  },
+  {
+    "id": "u108-04",
+    "unit": 108,
+    "q": "Our wedding was the happiest day ___ my life.",
+    "options": [
+      "of",
+      "in",
+      "at"
+    ],
+    "answer": "of",
+    "explainUz": "Davr (my life, the year) bilan orttirma darajadan keyin odatda of ishlatiladi."
+  },
+  {
+    "id": "u108-05",
+    "unit": 108,
+    "q": "That was the funniest film I've ___ seen — I couldn't stop laughing.",
+    "options": [
+      "never",
+      "ever",
+      "yet"
+    ],
+    "answer": "ever",
+    "explainUz": "Orttirma daraja + present perfect + ever = hayotimda koʻrgan/qilganlarim ichida."
+  },
+  {
+    "id": "u108-06",
+    "unit": 108,
+    "q": "That was ___ meal I've had in months.",
+    "options": [
+      "the baddest",
+      "the most bad",
+      "the worst"
+    ],
+    "answer": "the worst",
+    "explainUz": "bad ning orttirma darajasi notoʻgʻri: bad → worse → the worst."
+  },
+  {
+    "id": "u108-07",
+    "unit": 108,
+    "q": "Which is ___ way to get to the station?",
+    "options": [
+      "the quickest",
+      "the most quick",
+      "quickest the"
+    ],
+    "answer": "the quickest",
+    "explainUz": "Bir boʻgʻinli sifat: the + -est: the quickest."
+  },
+  {
+    "id": "u108-08",
+    "unit": 108,
+    "q": "Lola is ___ student in our class.",
+    "options": [
+      "the intelligentest",
+      "the most intelligent",
+      "the more intelligent"
+    ],
+    "answer": "the most intelligent",
+    "explainUz": "Koʻp boʻgʻinli sifat: the most intelligent."
+  },
+  {
+    "id": "u108-09",
+    "unit": 108,
+    "q": "It's one of ___ in the country.",
+    "options": [
+      "the oldest university",
+      "the older universities",
+      "the oldest universities"
+    ],
+    "answer": "the oldest universities",
+    "explainUz": "one of the + orttirma daraja + koʻplikdagi ot."
+  },
+  {
+    "id": "u108-10",
+    "unit": 108,
+    "q": "Of the three brothers, Rustam is ___.",
+    "options": [
+      "the youngest",
+      "the younger",
+      "younger"
+    ],
+    "answer": "the youngest",
+    "explainUz": "Uch yoki undan koʻp kishi qiyoslanganda orttirma daraja ishlatiladi."
+  },
+  {
+    "id": "u108-11",
+    "unit": 108,
+    "q": "Which planet is ___ from the sun?",
+    "options": [
+      "the most far",
+      "the furthest",
+      "the farer"
+    ],
+    "answer": "the furthest",
+    "explainUz": "far notoʻgʻri: far → further/farther → the furthest/farthest."
+  },
+  {
+    "id": "u108-12",
+    "unit": 108,
+    "q": "Yesterday was ___ day of the year so far.",
+    "options": [
+      "the most cold",
+      "the colder",
+      "the coldest"
+    ],
+    "answer": "the coldest",
+    "explainUz": "cold bir boʻgʻinli: the coldest; davr bilan of ishlatilgan."
+  },
+  {
+    "id": "u109-01",
+    "unit": 109,
+    "q": "She ___.",
+    "options": [
+      "speaks English very well",
+      "speaks very well English",
+      "very well speaks English"
+    ],
+    "answer": "speaks English very well",
+    "explainUz": "Fe'l va toʻldiruvchi (speaks English) ajratilmaydi; ravish undan keyin keladi."
+  },
+  {
+    "id": "u109-02",
+    "unit": 109,
+    "q": "I ___ this morning.",
+    "options": [
+      "met at the bus stop Anvar",
+      "met Anvar at the bus stop",
+      "at the bus stop met Anvar"
+    ],
+    "answer": "met Anvar at the bus stop",
+    "explainUz": "Fe'ldan keyin darhol toʻldiruvchi (Anvar), keyin joy keladi."
+  },
+  {
+    "id": "u109-03",
+    "unit": 109,
+    "q": "We're going ___.",
+    "options": [
+      "to the cinema on Saturday",
+      "on Saturday to the cinema"
+    ],
+    "answer": "to the cinema on Saturday",
+    "explainUz": "Odatda joy (qayerga) vaqtdan (qachon) oldin keladi."
+  },
+  {
+    "id": "u109-04",
+    "unit": 109,
+    "q": "My father ___.",
+    "options": [
+      "reads the newspaper every morning",
+      "reads every morning the newspaper",
+      "every morning reads the newspaper"
+    ],
+    "answer": "reads the newspaper every morning",
+    "explainUz": "Fe'l + toʻldiruvchi birga turadi, vaqt gap oxiriga (yoki boshiga) qoʻyiladi."
+  },
+  {
+    "id": "u109-05",
+    "unit": 109,
+    "q": "Did you ___?",
+    "options": [
+      "enjoy the party last night",
+      "enjoy last night the party"
+    ],
+    "answer": "enjoy the party last night",
+    "explainUz": "Toʻldiruvchi (the party) fe'ldan ajratilmaydi, vaqt undan keyin keladi."
+  },
+  {
+    "id": "u109-06",
+    "unit": 109,
+    "q": "We arrived ___.",
+    "options": [
+      "late at night at the hotel",
+      "at the hotel late at night"
+    ],
+    "answer": "at the hotel late at night",
+    "explainUz": "Tartib: joy (at the hotel) + vaqt (late at night)."
+  },
+  {
+    "id": "u109-07",
+    "unit": 109,
+    "q": "Please ___.",
+    "options": [
+      "close the door quietly",
+      "close quietly the door"
+    ],
+    "answer": "close the door quietly",
+    "explainUz": "Ravish fe'l va toʻldiruvchi orasiga qoʻyilmaydi: close the door quietly."
+  },
+  {
+    "id": "u109-08",
+    "unit": 109,
+    "q": "Sardor ___.",
+    "options": [
+      "plays every Sunday football in the park",
+      "plays football in the park every Sunday",
+      "plays in the park football every Sunday"
+    ],
+    "answer": "plays football in the park every Sunday",
+    "explainUz": "Tartib: fe'l + toʻldiruvchi + joy + vaqt."
+  },
+  {
+    "id": "u109-09",
+    "unit": 109,
+    "q": "I ___ last week.",
+    "options": [
+      "lost my keys at the station",
+      "lost at the station my keys"
+    ],
+    "answer": "lost my keys at the station",
+    "explainUz": "Toʻldiruvchi (my keys) fe'ldan keyin darhol keladi, joy undan keyin."
+  },
+  {
+    "id": "u109-10",
+    "unit": 109,
+    "q": "Why do you always ___?",
+    "options": [
+      "leave in the hall your shoes",
+      "leave your shoes in the hall"
+    ],
+    "answer": "leave your shoes in the hall",
+    "explainUz": "Fe'l + toʻldiruvchi + joy tartibi."
+  },
+  {
+    "id": "u109-11",
+    "unit": 109,
+    "q": "She has lived ___.",
+    "options": [
+      "in Samarkand since 2015",
+      "since 2015 in Samarkand"
+    ],
+    "answer": "in Samarkand since 2015",
+    "explainUz": "Odatda joy vaqtdan oldin keladi: in Samarkand since 2015."
+  },
+  {
+    "id": "u109-12",
+    "unit": 109,
+    "q": "I didn't like ___.",
+    "options": [
+      "very much the film",
+      "the film very much"
+    ],
+    "answer": "the film very much",
+    "explainUz": "very much fe'l va toʻldiruvchi orasiga qoʻyilmaydi, toʻldiruvchidan keyin keladi."
+  },
+  {
+    "id": "u110-01",
+    "unit": 110,
+    "q": "My sister ___ breakfast.",
+    "options": [
+      "never eats",
+      "eats never"
+    ],
+    "answer": "never eats",
+    "explainUz": "never, always, often kabi ravishlar asosiy fe'ldan oldin keladi."
+  },
+  {
+    "id": "u110-02",
+    "unit": 110,
+    "q": "Our manager ___ late for meetings.",
+    "options": [
+      "always is",
+      "is always"
+    ],
+    "answer": "is always",
+    "explainUz": "be fe'li bilan bunday ravishlar be dan keyin keladi: is always."
+  },
+  {
+    "id": "u110-03",
+    "unit": 110,
+    "q": "I ___ to Paris.",
+    "options": [
+      "have been never",
+      "never been have",
+      "have never been"
+    ],
+    "answer": "have never been",
+    "explainUz": "Yordamchi fe'l boʻlsa, ravish birinchi yordamchi fe'ldan keyin keladi: have never been."
+  },
+  {
+    "id": "u110-04",
+    "unit": 110,
+    "q": "We ___ out on Friday evenings.",
+    "options": [
+      "go usually",
+      "usually go"
+    ],
+    "answer": "usually go",
+    "explainUz": "usually asosiy fe'ldan oldin turadi: usually go."
+  },
+  {
+    "id": "u110-05",
+    "unit": 110,
+    "q": "My grandparents ___ in Bukhara.",
+    "options": [
+      "both live",
+      "live both"
+    ],
+    "answer": "both live",
+    "explainUz": "both va all asosiy fe'ldan oldin keladi: both live."
+  },
+  {
+    "id": "u110-06",
+    "unit": 110,
+    "q": "The children ___ tired after the trip.",
+    "options": [
+      "all were",
+      "were all"
+    ],
+    "answer": "were all",
+    "explainUz": "be fe'li bilan all/both be dan keyin keladi: were all."
+  },
+  {
+    "id": "u110-07",
+    "unit": 110,
+    "q": "Shahzoda plays the piano. She ___ the guitar.",
+    "options": [
+      "also plays",
+      "plays also"
+    ],
+    "answer": "also plays",
+    "explainUz": "also asosiy fe'ldan oldin keladi: also plays."
+  },
+  {
+    "id": "u110-08",
+    "unit": 110,
+    "q": "I ___ be at home this evening — I've got a meeting.",
+    "options": [
+      "won't probably",
+      "probably won't"
+    ],
+    "answer": "probably won't",
+    "explainUz": "Inkor gapda probably/definitely inkor soʻzdan (won't) oldin keladi."
+  },
+  {
+    "id": "u110-09",
+    "unit": 110,
+    "q": "Do you ___ to school?",
+    "options": [
+      "always walk",
+      "walk always"
+    ],
+    "answer": "always walk",
+    "explainUz": "Soʻroq gapda ham always asosiy fe'ldan oldin turadi."
+  },
+  {
+    "id": "u110-10",
+    "unit": 110,
+    "q": "My parents ___ me with my homework when I was little.",
+    "options": [
+      "helped often",
+      "often helped"
+    ],
+    "answer": "often helped",
+    "explainUz": "often asosiy fe'ldan oldin keladi va fe'l bilan toʻldiruvchi ajratilmaydi."
+  },
+  {
+    "id": "u110-11",
+    "unit": 110,
+    "q": "Bobur is a nice guy, but he ___ his promises — sometimes he forgets.",
+    "options": [
+      "doesn't always keep",
+      "always doesn't keep"
+    ],
+    "answer": "doesn't always keep",
+    "explainUz": "Ravish yordamchi fe'ldan (doesn't) keyin keladi; doesn't always = har doim ham emas."
+  },
+  {
+    "id": "u110-12",
+    "unit": 110,
+    "q": "Mr Karimov is a teacher. He ___ a writer.",
+    "options": [
+      "also is",
+      "is also"
+    ],
+    "answer": "is also",
+    "explainUz": "be fe'li bilan also be dan keyin keladi: is also."
+  }
+]

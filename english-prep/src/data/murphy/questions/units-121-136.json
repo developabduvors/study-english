@@ -1,0 +1,2495 @@
+[
+  {
+    "id": "u121-01",
+    "unit": 121,
+    "q": "My flight leaves ___ 6.15 tomorrow morning.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "at",
+    "explainUz": "Aniq soat va vaqt oldidan at ishlatiladi (at 6.15, at midnight)."
+  },
+  {
+    "id": "u121-02",
+    "unit": 121,
+    "q": "We usually visit my grandparents ___ the weekend.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Britaniya ingliz tilida \"at the weekend\" deyiladi; at bayramlar va qisqa davrlar bilan ham keladi."
+  },
+  {
+    "id": "u121-03",
+    "unit": 121,
+    "q": "Her birthday is ___ 14 March.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Aniq sana va hafta kunlari oldidan on ishlatiladi."
+  },
+  {
+    "id": "u121-04",
+    "unit": 121,
+    "q": "The museum was built ___ 1887.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "— (nothing)"
+    ],
+    "answer": "in",
+    "explainUz": "Yillar, oylar va fasllar oldidan in ishlatiladi."
+  },
+  {
+    "id": "u121-05",
+    "unit": 121,
+    "q": "I often feel tired ___ the afternoon.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "— (nothing)"
+    ],
+    "answer": "in",
+    "explainUz": "Kunning qismlari bilan in the morning / in the afternoon / in the evening deyiladi."
+  },
+  {
+    "id": "u121-06",
+    "unit": 121,
+    "q": "Let's meet ___ Sunday afternoon.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "— (nothing)"
+    ],
+    "answer": "on",
+    "explainUz": "Kun nomi qoʻshilsa (Sunday afternoon) on ishlatiladi, chunki asosiy soʻz hafta kuni."
+  },
+  {
+    "id": "u121-07",
+    "unit": 121,
+    "q": "I'm going to start a new job ___ next Monday.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "— (nothing)"
+    ],
+    "answer": "— (nothing)",
+    "explainUz": "next, last, this, every soʻzlaridan oldin predlog qoʻyilmaydi: next Monday."
+  },
+  {
+    "id": "u121-08",
+    "unit": 121,
+    "q": "The streets are very quiet ___ night.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "— (nothing)"
+    ],
+    "answer": "at",
+    "explainUz": "\"at night\" turgʻun ibora: tun haqida umumiy gapirganda at ishlatiladi."
+  },
+  {
+    "id": "u121-09",
+    "unit": 121,
+    "q": "We always go to my parents' house ___ Christmas and stay for a few days.",
+    "options": [
+      "at",
+      "in",
+      "to",
+      "— (nothing)"
+    ],
+    "answer": "at",
+    "explainUz": "Bayram davri (Christmas, Easter) haqida gapirganda at ishlatiladi."
+  },
+  {
+    "id": "u121-10",
+    "unit": 121,
+    "q": "The film starts ___ ten minutes, so hurry up.",
+    "options": [
+      "after",
+      "in",
+      "at",
+      "on"
+    ],
+    "answer": "in",
+    "explainUz": "Hozirdan boshlab kelajakdagi vaqtni bildirish uchun in ishlatiladi: in ten minutes = oʻn daqiqadan keyin."
+  },
+  {
+    "id": "u121-11",
+    "unit": 121,
+    "q": "The trees here look amazing ___ autumn.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Fasllar (in autumn, in winter) oldidan in ishlatiladi."
+  },
+  {
+    "id": "u121-12",
+    "unit": 121,
+    "q": "My father grew up ___ the 1970s.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Oʻn yilliklar va asrlar kabi uzun davrlar oldidan in ishlatiladi."
+  },
+  {
+    "id": "u122-01",
+    "unit": 122,
+    "q": "The train left exactly ___ time, at 8.00 sharp.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "on time = aynan belgilangan vaqtda, kechikmasdan."
+  },
+  {
+    "id": "u122-02",
+    "unit": 122,
+    "q": "We got to the cinema just ___ time to see the start of the film.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "answer": "in",
+    "explainUz": "in time (for/to do) = biror narsaga ulgurish uchun yetarlicha erta."
+  },
+  {
+    "id": "u122-03",
+    "unit": 122,
+    "q": "If you don't hurry, you won't be home ___ time to watch the match.",
+    "options": [
+      "at",
+      "on",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Biror narsaga ulgurish ma'nosida in time ishlatiladi; on time esa faqat jadvalga koʻra oʻz vaqtida degani."
+  },
+  {
+    "id": "u122-04",
+    "unit": 122,
+    "q": "Our meetings always start ___ time, so please don't be late.",
+    "options": [
+      "on",
+      "in",
+      "at"
+    ],
+    "answer": "on",
+    "explainUz": "Rejalashtirilgan vaqtda, kechikmasdan boshlanish on time bilan ifodalanadi."
+  },
+  {
+    "id": "u122-05",
+    "unit": 122,
+    "q": "I'll pay you back ___ the end of the month.",
+    "options": [
+      "in",
+      "to",
+      "on",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "at the end of something = biror narsaning oxirgi nuqtasida (at the end of the month)."
+  },
+  {
+    "id": "u122-06",
+    "unit": 122,
+    "q": "We waited for hours, but ___ the end we decided to go home.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "by"
+    ],
+    "answer": "in",
+    "explainUz": "in the end = oxir-oqibat, uzoq jarayondan soʻng; undan keyin of kelmaydi."
+  },
+  {
+    "id": "u122-07",
+    "unit": 122,
+    "q": "She didn't want to come at first, but ___ the end she enjoyed the trip.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "answer": "in",
+    "explainUz": "Vaziyat oxirida nima boʻlganini aytganda in the end (= finally) ishlatiladi."
+  },
+  {
+    "id": "u122-08",
+    "unit": 122,
+    "q": "There's a short quiz ___ the end of every lesson.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "by"
+    ],
+    "answer": "at",
+    "explainUz": "at the end of + ot: biror narsaning tugash nuqtasi."
+  },
+  {
+    "id": "u122-09",
+    "unit": 122,
+    "q": "We're going on holiday ___ the beginning of July.",
+    "options": [
+      "on",
+      "to",
+      "for",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "at the beginning of / at the end of iboralarida at ishlatiladi."
+  },
+  {
+    "id": "u122-10",
+    "unit": 122,
+    "q": "The bus was late, but luckily I got to the airport ___ time for my flight.",
+    "options": [
+      "on",
+      "at",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "in time for something = biror narsaga ulgurib."
+  },
+  {
+    "id": "u122-11",
+    "unit": 122,
+    "q": "The company is famous for being punctual: its trains almost always run ___ time.",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Jadvalga muvofiq, kechikmasdan = on time."
+  },
+  {
+    "id": "u122-12",
+    "unit": 122,
+    "q": "Everybody in the cinema was crying ___ the end of the film.",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "Filmning oxirgi qismida degan ma'noda at the end of the film deyiladi."
+  },
+  {
+    "id": "u123-01",
+    "unit": 123,
+    "q": "There were only two people ___ the waiting room.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Xona, bino kabi yopiq joy ichida boʻlish in bilan ifodalanadi."
+  },
+  {
+    "id": "u123-02",
+    "unit": 123,
+    "q": "Some children were swimming ___ the lake.",
+    "options": [
+      "at",
+      "on",
+      "to",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Suv ichida (in the sea, in the lake) boʻlish in bilan aytiladi."
+  },
+  {
+    "id": "u123-03",
+    "unit": 123,
+    "q": "Wait for me ___ the bus stop opposite the bank.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Bekat, eshik kabi ma'lum bir nuqtada boʻlish at bilan ifodalanadi."
+  },
+  {
+    "id": "u123-04",
+    "unit": 123,
+    "q": "Turn right ___ the second set of traffic lights.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Yoʻnalish koʻrsatishda burilish nuqtasi (svetofor, chorraha) oldidan at ishlatiladi."
+  },
+  {
+    "id": "u123-05",
+    "unit": 123,
+    "q": "Somebody is knocking. There's someone ___ the door.",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "Eshik oldida turgan odam at the door boʻladi; on the door esa eshik yuzasidagi narsa."
+  },
+  {
+    "id": "u123-06",
+    "unit": 123,
+    "q": "There's a big poster of a footballer ___ the wall in his bedroom.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "on",
+    "explainUz": "Devor, shift kabi yuzaga yopishgan narsa uchun on ishlatiladi."
+  },
+  {
+    "id": "u123-07",
+    "unit": 123,
+    "q": "You've got some ketchup ___ your chin.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "to"
+    ],
+    "answer": "on",
+    "explainUz": "Biror yuza ustidagi dogʻ yoki narsa on bilan ifodalanadi."
+  },
+  {
+    "id": "u123-08",
+    "unit": 123,
+    "q": "The full recipe is ___ page 42 of the magazine.",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Sahifa yuzasidagi ma'lumot uchun on page ... deyiladi."
+  },
+  {
+    "id": "u123-09",
+    "unit": 123,
+    "q": "They spent their honeymoon ___ a tiny island in the Pacific.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "answer": "on",
+    "explainUz": "Orolda boʻlish on an island deb aytiladi."
+  },
+  {
+    "id": "u123-10",
+    "unit": 123,
+    "q": "There's no milk left ___ the fridge.",
+    "options": [
+      "at",
+      "on",
+      "by",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Muzlatkich ichidagi narsa in bilan ifodalanadi, chunki u yopiq idish."
+  },
+  {
+    "id": "u123-11",
+    "unit": 123,
+    "q": "Please leave your key ___ reception when you go out.",
+    "options": [
+      "on",
+      "at",
+      "to",
+      "for"
+    ],
+    "answer": "at",
+    "explainUz": "Mehmonxona qabulxonasi (reception desk) nuqta sifatida at bilan aytiladi."
+  },
+  {
+    "id": "u123-12",
+    "unit": 123,
+    "q": "There's a label ___ the jar, but I can't read it.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "on",
+    "explainUz": "Idish ichidagi narsa in, uning sirtidagi yorliq esa on bilan ifodalanadi."
+  },
+  {
+    "id": "u124-01",
+    "unit": 124,
+    "q": "We waited ___ a long queue to buy tickets.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Navbat, qator, safda turish in a queue / in a row / in a line deyiladi."
+  },
+  {
+    "id": "u124-02",
+    "unit": 124,
+    "q": "Who's the girl standing next to you ___ this photo?",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "answer": "in",
+    "explainUz": "Rasm yoki fotosuratdagi odam in a picture / in a photo bilan aytiladi."
+  },
+  {
+    "id": "u124-03",
+    "unit": 124,
+    "q": "Look at the stars! There isn't a single cloud ___ the sky.",
+    "options": [
+      "at",
+      "on",
+      "to",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Osmonda boʻlish in the sky deb aytiladi."
+  },
+  {
+    "id": "u124-04",
+    "unit": 124,
+    "q": "In the UK, people drive ___ the left.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Chap yoki oʻng tomon on the left / on the right bilan ifodalanadi."
+  },
+  {
+    "id": "u124-05",
+    "unit": 124,
+    "q": "Our office is ___ the third floor, so we usually take the lift.",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Binoning qavatlari on the ground floor / on the third floor deyiladi."
+  },
+  {
+    "id": "u124-06",
+    "unit": 124,
+    "q": "I can't find this village ___ the map.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "to"
+    ],
+    "answer": "on",
+    "explainUz": "Xarita, roʻyxat, menyu va sahifadagi narsa on bilan ifodalanadi."
+  },
+  {
+    "id": "u124-07",
+    "unit": 124,
+    "q": "Brighton is a popular town ___ the south coast of England.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "to"
+    ],
+    "answer": "on",
+    "explainUz": "Joy daryo, yoʻl yoki qirgʻoq boʻyida boʻlsa on ishlatiladi (on the coast)."
+  },
+  {
+    "id": "u124-08",
+    "unit": 124,
+    "q": "I lost my umbrella somewhere ___ the way to work.",
+    "options": [
+      "at",
+      "by",
+      "in",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Bir joydan boshqasiga ketayotib = on the way."
+  },
+  {
+    "id": "u124-09",
+    "unit": 124,
+    "q": "Sign your name ___ the bottom of the form.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "at the top / at the bottom / at the end of ... iboralarida at ishlatiladi."
+  },
+  {
+    "id": "u124-10",
+    "unit": 124,
+    "q": "There's a lamp ___ the corner of the living room.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Xonaning burchagi ichida boʻlish in the corner of a room deyiladi; koʻcha burchagi esa at/on."
+  },
+  {
+    "id": "u124-11",
+    "unit": 124,
+    "q": "I wrote her phone number ___ the back of an envelope.",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Konvert yoki qogʻozning orqa yuzasiga yozilgan narsa on the back of ... bilan aytiladi."
+  },
+  {
+    "id": "u124-12",
+    "unit": 124,
+    "q": "Two children were asleep ___ the back of the car.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Mashinaning ichida, orqa oʻrindiqda boʻlish in the back of the car deyiladi."
+  },
+  {
+    "id": "u125-01",
+    "unit": 125,
+    "q": "Mark broke his leg and he's still ___ hospital.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Kasalxonada yotish in hospital (artiklsiz) deb aytiladi, xuddi in bed, in prison kabi."
+  },
+  {
+    "id": "u125-02",
+    "unit": 125,
+    "q": "I can't talk now: I'm ___ work until six.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Ishda, uyda, maktabda boʻlish at work / at home / at school deyiladi."
+  },
+  {
+    "id": "u125-03",
+    "unit": 125,
+    "q": "My younger brother is still ___ school; he's only fifteen.",
+    "options": [
+      "on",
+      "in",
+      "to",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "Britaniyada maktabda oʻqish at school deb aytiladi."
+  },
+  {
+    "id": "u125-04",
+    "unit": 125,
+    "q": "Do you want to go out tonight or eat ___ home?",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Uyda biror ish qilish at home bilan ifodalanadi."
+  },
+  {
+    "id": "u125-05",
+    "unit": 125,
+    "q": "I met my wife ___ a friend's wedding.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Toʻy, ziyofat, konsert kabi tadbirlarda boʻlish at bilan aytiladi."
+  },
+  {
+    "id": "u125-06",
+    "unit": 125,
+    "q": "Did you have a good time ___ Sophie's party?",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Tadbir (party, concert, conference) oldidan at ishlatiladi."
+  },
+  {
+    "id": "u125-07",
+    "unit": 125,
+    "q": "It's always freezing ___ my grandmother's house because the heating is old.",
+    "options": [
+      "at",
+      "on",
+      "to",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Binoning oʻzi, uning ichi haqida gapirganda in ishlatiladi (ichida sovuq)."
+  },
+  {
+    "id": "u125-08",
+    "unit": 125,
+    "q": "I was ___ the dentist's for an hour this morning.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Kimningdir uyi yoki ish joyi (at the dentist's, at Tom's) at bilan aytiladi."
+  },
+  {
+    "id": "u125-09",
+    "unit": 125,
+    "q": "My aunt lives ___ a small village near Cambridge.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "Shahar, qishloq va mamlakatlar oldidan odatda in ishlatiladi."
+  },
+  {
+    "id": "u125-10",
+    "unit": 125,
+    "q": "Does this train stop ___ Leeds?",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "Shaharni yoʻldagi bekat (nuqta) sifatida oʻylasak at ishlatiladi."
+  },
+  {
+    "id": "u125-11",
+    "unit": 125,
+    "q": "There were so many passengers ___ the bus that I had to stand.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Avtobus, poyezd, samolyotda boʻlish on bilan ifodalanadi."
+  },
+  {
+    "id": "u125-12",
+    "unit": 125,
+    "q": "She arrived at the hotel ___ a taxi.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "by"
+    ],
+    "answer": "in",
+    "explainUz": "Mashina va taksida boʻlish in bilan aytiladi; \"by\" faqat artiklsiz keladi (by taxi)."
+  },
+  {
+    "id": "u126-01",
+    "unit": 126,
+    "q": "When are you going back ___ Turkey?",
+    "options": [
+      "in",
+      "to",
+      "at",
+      "into"
+    ],
+    "answer": "to",
+    "explainUz": "Harakat yoʻnalishini bildiruvchi go/come/return fe'llaridan keyin to ishlatiladi."
+  },
+  {
+    "id": "u126-02",
+    "unit": 126,
+    "q": "Have you ever been ___ a rugby match?",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "into"
+    ],
+    "answer": "to",
+    "explainUz": "Biror joy yoki tadbirga borgan boʻlish have been to bilan ifodalanadi."
+  },
+  {
+    "id": "u126-03",
+    "unit": 126,
+    "q": "What time did you get ___ the party last night?",
+    "options": [
+      "in",
+      "at",
+      "— (nothing)",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "get + joy = yetib kelmoq; bu ma'noda get to ishlatiladi."
+  },
+  {
+    "id": "u126-04",
+    "unit": 126,
+    "q": "They arrived ___ Tashkent late on Friday evening.",
+    "options": [
+      "to",
+      "in",
+      "at",
+      "into"
+    ],
+    "answer": "in",
+    "explainUz": "arrive dan keyin to kelmaydi; shahar va mamlakat bilan arrive in deyiladi."
+  },
+  {
+    "id": "u126-05",
+    "unit": 126,
+    "q": "We arrived ___ the station ten minutes before the train left.",
+    "options": [
+      "at",
+      "to",
+      "in",
+      "into"
+    ],
+    "answer": "at",
+    "explainUz": "Bino, bekat va tadbirlar bilan arrive at ishlatiladi."
+  },
+  {
+    "id": "u126-06",
+    "unit": 126,
+    "q": "I was so tired that I went straight to bed when I got ___ home.",
+    "options": [
+      "to",
+      "at",
+      "in",
+      "— (nothing)"
+    ],
+    "answer": "— (nothing)",
+    "explainUz": "home soʻzidan oldin go/get/arrive bilan predlog qoʻyilmaydi: get home."
+  },
+  {
+    "id": "u126-07",
+    "unit": 126,
+    "q": "Welcome ___ our school! We hope you enjoy your first day.",
+    "options": [
+      "in",
+      "to",
+      "at",
+      "into"
+    ],
+    "answer": "to",
+    "explainUz": "Welcome dan keyin har doim to keladi (Welcome to ...)."
+  },
+  {
+    "id": "u126-08",
+    "unit": 126,
+    "q": "The thief broke the window and climbed ___ the house.",
+    "options": [
+      "to",
+      "at",
+      "on",
+      "into"
+    ],
+    "answer": "into",
+    "explainUz": "into = ichkariga kirish harakati; derazadan uy ichiga kirdi."
+  },
+  {
+    "id": "u126-09",
+    "unit": 126,
+    "q": "Their son is studying in Canada, so they're planning a trip ___ Toronto.",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "into"
+    ],
+    "answer": "to",
+    "explainUz": "trip, visit, journey otlaridan keyin manzil to bilan keladi."
+  },
+  {
+    "id": "u126-10",
+    "unit": 126,
+    "q": "Can you come ___ my house on Saturday?",
+    "options": [
+      "to",
+      "in",
+      "at",
+      "into"
+    ],
+    "answer": "to",
+    "explainUz": "Biror joyga kelish/borish harakati to bilan ifodalanadi."
+  },
+  {
+    "id": "u126-11",
+    "unit": 126,
+    "q": "They live ___ Italy, but they work in Switzerland.",
+    "options": [
+      "to",
+      "at",
+      "in",
+      "into"
+    ],
+    "answer": "in",
+    "explainUz": "live harakat emas, joylashuvni bildiradi, shuning uchun mamlakat oldidan in ishlatiladi."
+  },
+  {
+    "id": "u126-12",
+    "unit": 126,
+    "q": "I'll see you ___ the conference next week.",
+    "options": [
+      "to",
+      "into",
+      "at",
+      "in"
+    ],
+    "answer": "at",
+    "explainUz": "Tadbirda (conference, party) boʻlish at bilan aytiladi; to esa faqat harakatda."
+  },
+  {
+    "id": "u127-01",
+    "unit": 127,
+    "q": "Let's sit ___ the shade; it's too hot here.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "in",
+    "explainUz": "Ob-havo va yorugʻlik sharoiti bilan in ishlatiladi: in the shade, in the sun, in the rain."
+  },
+  {
+    "id": "u127-02",
+    "unit": 127,
+    "q": "How do you say 'good luck' ___ Uzbek?",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "with"
+    ],
+    "answer": "in",
+    "explainUz": "Til va valyutalar oldidan in ishlatiladi: in English, in dollars."
+  },
+  {
+    "id": "u127-03",
+    "unit": 127,
+    "q": "Don't talk to him now: he's ___ a terrible mood.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "with"
+    ],
+    "answer": "in",
+    "explainUz": "Kayfiyat in a good/bad mood iborasi bilan ifodalanadi."
+  },
+  {
+    "id": "u127-04",
+    "unit": 127,
+    "q": "___ my opinion, the second book was better than the first.",
+    "options": [
+      "On",
+      "For",
+      "At",
+      "In"
+    ],
+    "answer": "In",
+    "explainUz": "Fikr bildirishda in my opinion iborasi ishlatiladi."
+  },
+  {
+    "id": "u127-05",
+    "unit": 127,
+    "q": "Did you watch the football match ___ TV last night?",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Televizor, radio, telefon orqali: on TV, on the radio, on the phone."
+  },
+  {
+    "id": "u127-06",
+    "unit": 127,
+    "q": "Sorry, Dad can't come to the door; he's ___ the phone.",
+    "options": [
+      "on",
+      "in",
+      "at",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Telefonda gaplashayotgan boʻlish on the phone deyiladi."
+  },
+  {
+    "id": "u127-07",
+    "unit": 127,
+    "q": "Quick, call the fire brigade! That building is ___ fire!",
+    "options": [
+      "in",
+      "at",
+      "by",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Yonayotgan narsa on fire deb aytiladi."
+  },
+  {
+    "id": "u127-08",
+    "unit": 127,
+    "q": "I'm sure she broke the vase ___ purpose, not by accident.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Ataylab qilingan ish on purpose bilan ifodalanadi."
+  },
+  {
+    "id": "u127-09",
+    "unit": 127,
+    "q": "Mr Karimov isn't in the office this week; he's away ___ business.",
+    "options": [
+      "by",
+      "in",
+      "on",
+      "at"
+    ],
+    "answer": "on",
+    "explainUz": "Ish safarida boʻlish on business deyiladi, xuddi on holiday kabi."
+  },
+  {
+    "id": "u127-10",
+    "unit": 127,
+    "q": "The bus drivers are ___ strike, so I'll have to walk.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+    ],
+    "answer": "on",
+    "explainUz": "Ish tashlashda boʻlish be/go on strike bilan ifodalanadi."
+  },
+  {
+    "id": "u127-11",
+    "unit": 127,
+    "q": "My grandfather started working ___ the age of fourteen.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "with"
+    ],
+    "answer": "at",
+    "explainUz": "Yoshni bildirishda at the age of ... ishlatiladi."
+  },
+  {
+    "id": "u127-12",
+    "unit": 127,
+    "q": "We're going ___ holiday to Turkey next month.",
+    "options": [
+      "in",
+      "for",
+      "on",
+      "at"
+    ],
+    "answer": "on",
+    "explainUz": "Ta'tilga chiqish go on holiday deb aytiladi (artiklsiz); for esa faqat for a holiday shaklida."
+  },
+  {
+    "id": "u128-01",
+    "unit": 128,
+    "q": "I didn't plan to meet her; I saw her ___ chance in the market.",
+    "options": [
+      "with",
+      "by",
+      "on",
+      "in"
+    ],
+    "answer": "by",
+    "explainUz": "Tasodifan = by chance; by dan keyin artikl ishlatilmaydi."
+  },
+  {
+    "id": "u128-02",
+    "unit": 128,
+    "q": "Most of my colleagues come to work ___ bus.",
+    "options": [
+      "on",
+      "in",
+      "by",
+      "with"
+    ],
+    "answer": "by",
+    "explainUz": "Transport turi artiklsiz kelsa by ishlatiladi: by bus, by car, by train."
+  },
+  {
+    "id": "u128-03",
+    "unit": 128,
+    "q": "We went to the wedding ___ my uncle's car.",
+    "options": [
+      "by",
+      "on",
+      "with",
+      "in"
+    ],
+    "answer": "in",
+    "explainUz": "Aniq mashina (my uncle's car) bilan by emas, in ishlatiladi."
+  },
+  {
+    "id": "u128-04",
+    "unit": 128,
+    "q": "I usually go to school ___ foot because it's very close.",
+    "options": [
+      "on",
+      "by",
+      "in",
+      "with"
+    ],
+    "answer": "on",
+    "explainUz": "Piyoda yurish odatda on foot deb aytiladi, by foot emas."
+  },
+  {
+    "id": "u128-05",
+    "unit": 128,
+    "q": "Can I pay ___ credit card?",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "Toʻlov usulini bildirishda by ishlatiladi: by card, by cheque."
+  },
+  {
+    "id": "u128-06",
+    "unit": 128,
+    "q": "This bridge was designed ___ a famous engineer.",
+    "options": [
+      "with",
+      "from",
+      "by",
+      "of"
+    ],
+    "answer": "by",
+    "explainUz": "Passiv gapda ishni bajargan shaxs by bilan koʻrsatiladi."
+  },
+  {
+    "id": "u128-07",
+    "unit": 128,
+    "q": "The lock was opened ___ a screwdriver.",
+    "options": [
+      "by",
+      "with",
+      "from",
+      "of"
+    ],
+    "answer": "with",
+    "explainUz": "Qurol yoki asbob with bilan ifodalanadi; by esa harakatni bajargan shaxs uchun."
+  },
+  {
+    "id": "u128-08",
+    "unit": 128,
+    "q": "Have you read anything ___ Agatha Christie?",
+    "options": [
+      "of",
+      "with",
+      "at",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "Asar muallifini koʻrsatishda by ishlatiladi: a novel by Tolstoy."
+  },
+  {
+    "id": "u128-09",
+    "unit": 128,
+    "q": "Our cottage is right ___ the sea, so we can hear the waves.",
+    "options": [
+      "with",
+      "by",
+      "of",
+      "from"
+    ],
+    "answer": "by",
+    "explainUz": "by bu yerda yonida, yaqinida degan ma'noni beradi."
+  },
+  {
+    "id": "u128-10",
+    "unit": 128,
+    "q": "Prices have gone up ___ 15 per cent since last year.",
+    "options": [
+      "with",
+      "on",
+      "by",
+      "at"
+    ],
+    "answer": "by",
+    "explainUz": "Oʻzgarish miqdori (qanchaga oshdi/kamaydi) by bilan ifodalanadi."
+  },
+  {
+    "id": "u128-11",
+    "unit": 128,
+    "q": "Our team lost the final ___ just one point.",
+    "options": [
+      "for",
+      "with",
+      "on",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "Ikki natija orasidagi farq by bilan koʻrsatiladi: won by five metres."
+  },
+  {
+    "id": "u128-12",
+    "unit": 128,
+    "q": "We travelled ___ the night train to Samarkand.",
+    "options": [
+      "by",
+      "in",
+      "on",
+      "with"
+    ],
+    "answer": "on",
+    "explainUz": "Aniq poyezd (the night train) bilan by emas, on ishlatiladi."
+  },
+  {
+    "id": "u129-01",
+    "unit": 129,
+    "q": "There has been a big increase ___ the number of tourists this year.",
+    "options": [
+      "of",
+      "in",
+      "for",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "increase, decrease, rise, fall otlaridan keyin in keladi."
+  },
+  {
+    "id": "u129-02",
+    "unit": 129,
+    "q": "There's a growing demand ___ electric cars.",
+    "options": [
+      "of",
+      "in",
+      "to",
+      "for"
+    ],
+    "answer": "for",
+    "explainUz": "demand va need otlaridan keyin for ishlatiladi."
+  },
+  {
+    "id": "u129-03",
+    "unit": 129,
+    "q": "Nobody knows the cause ___ the fire yet.",
+    "options": [
+      "of",
+      "for",
+      "to",
+      "in"
+    ],
+    "answer": "of",
+    "explainUz": "cause otidan keyin of keladi (the cause of the fire)."
+  },
+  {
+    "id": "u129-04",
+    "unit": 129,
+    "q": "What was the reason ___ the delay?",
+    "options": [
+      "of",
+      "to",
+      "for",
+      "in"
+    ],
+    "answer": "for",
+    "explainUz": "reason otidan keyin for ishlatiladi, of emas."
+  },
+  {
+    "id": "u129-05",
+    "unit": 129,
+    "q": "The storm caused serious damage ___ several houses.",
+    "options": [
+      "for",
+      "of",
+      "on",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "damage otidan keyin to keladi: damage to something."
+  },
+  {
+    "id": "u129-06",
+    "unit": 129,
+    "q": "Thanks for the invitation ___ your birthday party.",
+    "options": [
+      "to",
+      "of",
+      "at",
+      "for"
+    ],
+    "answer": "to",
+    "explainUz": "invitation (taklifnoma) otidan keyin manzil to bilan keladi."
+  },
+  {
+    "id": "u129-07",
+    "unit": 129,
+    "q": "I still haven't had a reply ___ my email.",
+    "options": [
+      "for",
+      "on",
+      "to",
+      "of"
+    ],
+    "answer": "to",
+    "explainUz": "reply, answer, reaction otlaridan keyin to ishlatiladi."
+  },
+  {
+    "id": "u129-08",
+    "unit": 129,
+    "q": "Do you know the answer ___ question five?",
+    "options": [
+      "for",
+      "of",
+      "on",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "answer otidan keyin to keladi: the answer to a question."
+  },
+  {
+    "id": "u129-09",
+    "unit": 129,
+    "q": "His attitude ___ his colleagues has changed a lot.",
+    "options": [
+      "to",
+      "of",
+      "for",
+      "with"
+    ],
+    "answer": "to",
+    "explainUz": "attitude otidan keyin to yoki towards ishlatiladi."
+  },
+  {
+    "id": "u129-10",
+    "unit": 129,
+    "q": "She has a very good relationship ___ her stepfather.",
+    "options": [
+      "to",
+      "with",
+      "of",
+      "for"
+    ],
+    "answer": "with",
+    "explainUz": "relationship, connection, contact otlaridan keyin with keladi."
+  },
+  {
+    "id": "u129-11",
+    "unit": 129,
+    "q": "What's the difference ___ a crocodile and an alligator?",
+    "options": [
+      "of",
+      "with",
+      "between",
+      "from"
+    ],
+    "answer": "between",
+    "explainUz": "Ikki narsa orasidagi farq difference between A and B deyiladi."
+  },
+  {
+    "id": "u129-12",
+    "unit": 129,
+    "q": "Have you got a photo ___ your new flat?",
+    "options": [
+      "for",
+      "to",
+      "about",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "Rasm yoki surat otidan keyin unda nima tasvirlangani of bilan keladi."
+  },
+  {
+    "id": "u130-01",
+    "unit": 130,
+    "q": "It was very kind ___ you to help me with my bags.",
+    "options": [
+      "for",
+      "of",
+      "to",
+      "with"
+    ],
+    "answer": "of",
+    "explainUz": "kind/nice/generous of somebody (to do something) qolipida of ishlatiladi."
+  },
+  {
+    "id": "u130-02",
+    "unit": 130,
+    "q": "The waiter was really rude ___ my mother.",
+    "options": [
+      "of",
+      "with",
+      "to",
+      "at"
+    ],
+    "answer": "to",
+    "explainUz": "Kimgadir nisbatan xulq-atvor: be rude/nice/polite to somebody."
+  },
+  {
+    "id": "u130-03",
+    "unit": 130,
+    "q": "Why are you so angry ___ me? I didn't do anything wrong.",
+    "options": [
+      "about",
+      "of",
+      "for",
+      "with"
+    ],
+    "answer": "with",
+    "explainUz": "Insonga nisbatan jahl: angry/annoyed with somebody."
+  },
+  {
+    "id": "u130-04",
+    "unit": 130,
+    "q": "She's still annoyed ___ what happened at the meeting.",
+    "options": [
+      "about",
+      "with",
+      "of",
+      "to"
+    ],
+    "answer": "about",
+    "explainUz": "Biror voqea yoki holatdan jahl chiqishi annoyed/angry about something bilan ifodalanadi."
+  },
+  {
+    "id": "u130-05",
+    "unit": 130,
+    "q": "The children are really excited ___ the trip to the zoo.",
+    "options": [
+      "with",
+      "about",
+      "of",
+      "on"
+    ],
+    "answer": "about",
+    "explainUz": "Hayajonlanish, xavotir sabablari excited/worried/nervous about bilan keladi."
+  },
+  {
+    "id": "u130-06",
+    "unit": 130,
+    "q": "I'm a bit nervous ___ my driving test tomorrow.",
+    "options": [
+      "with",
+      "of",
+      "at",
+      "about"
+    ],
+    "answer": "about",
+    "explainUz": "nervous about something = biror narsadan hayajonlanmoq/xavotirlanmoq."
+  },
+  {
+    "id": "u130-07",
+    "unit": 130,
+    "q": "Are you satisfied ___ your exam results?",
+    "options": [
+      "about",
+      "with",
+      "of",
+      "to"
+    ],
+    "answer": "with",
+    "explainUz": "Natijadan mamnunlik satisfied/pleased/disappointed with bilan aytiladi."
+  },
+  {
+    "id": "u130-08",
+    "unit": 130,
+    "q": "Was everyone surprised ___ the news?",
+    "options": [
+      "of",
+      "for",
+      "by",
+      "to"
+    ],
+    "answer": "by",
+    "explainUz": "Hayratlanish surprised/shocked/amazed by (yoki at) bilan ifodalanadi."
+  },
+  {
+    "id": "u130-09",
+    "unit": 130,
+    "q": "It was generous ___ your parents to pay for the meal.",
+    "options": [
+      "for",
+      "with",
+      "to",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "Biror kishining harakatini baholaganda adjective + of + somebody + to ... ishlatiladi."
+  },
+  {
+    "id": "u130-10",
+    "unit": 130,
+    "q": "The manager was furious ___ his staff for arriving late.",
+    "options": [
+      "with",
+      "about",
+      "of",
+      "on"
+    ],
+    "answer": "with",
+    "explainUz": "Odamlarga nisbatan qattiq jahl: furious with somebody (for doing something)."
+  },
+  {
+    "id": "u130-11",
+    "unit": 130,
+    "q": "Everyone was impressed ___ her speech.",
+    "options": [
+      "of",
+      "about",
+      "on",
+      "by"
+    ],
+    "answer": "by",
+    "explainUz": "impressed by/with something = biror narsadan taassurot olmoq."
+  },
+  {
+    "id": "u130-12",
+    "unit": 130,
+    "q": "My sister gets very upset ___ small things.",
+    "options": [
+      "about",
+      "with",
+      "of",
+      "on"
+    ],
+    "answer": "about",
+    "explainUz": "Narsalar yoki voqealar tufayli xafa boʻlish upset about something deyiladi."
+  },
+  {
+    "id": "u131-01",
+    "unit": 131,
+    "q": "My little brother is afraid ___ dogs.",
+    "options": [
+      "from",
+      "of",
+      "with",
+      "about"
+    ],
+    "answer": "of",
+    "explainUz": "afraid/scared/frightened of something; from ishlatilmaydi."
+  },
+  {
+    "id": "u131-02",
+    "unit": 131,
+    "q": "Her parents are very proud ___ her.",
+    "options": [
+      "on",
+      "with",
+      "of",
+      "for"
+    ],
+    "answer": "of",
+    "explainUz": "proud, ashamed, jealous sifatlaridan keyin of keladi."
+  },
+  {
+    "id": "u131-03",
+    "unit": 131,
+    "q": "I'm not very good ___ maths.",
+    "options": [
+      "in",
+      "of",
+      "with",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "Biror sohadagi mahorat good/bad/brilliant at bilan ifodalanadi."
+  },
+  {
+    "id": "u131-04",
+    "unit": 131,
+    "q": "Hannah is married ___ a doctor from Bukhara.",
+    "options": [
+      "to",
+      "with",
+      "by",
+      "for"
+    ],
+    "answer": "to",
+    "explainUz": "married va engaged sifatlaridan keyin to keladi, with emas."
+  },
+  {
+    "id": "u131-05",
+    "unit": 131,
+    "q": "Are you interested ___ photography?",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "about"
+    ],
+    "answer": "in",
+    "explainUz": "interested sifatidan keyin har doim in ishlatiladi."
+  },
+  {
+    "id": "u131-06",
+    "unit": 131,
+    "q": "My son is really keen ___ football.",
+    "options": [
+      "in",
+      "at",
+      "about",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "keen on something = biror narsaga ishqiboz boʻlmoq."
+  },
+  {
+    "id": "u131-07",
+    "unit": 131,
+    "q": "Samarkand is famous ___ its beautiful old buildings.",
+    "options": [
+      "for",
+      "of",
+      "with",
+      "by"
+    ],
+    "answer": "for",
+    "explainUz": "famous for = biror narsasi bilan mashhur."
+  },
+  {
+    "id": "u131-08",
+    "unit": 131,
+    "q": "Your phone is very similar ___ mine.",
+    "options": [
+      "with",
+      "as",
+      "to",
+      "from"
+    ],
+    "answer": "to",
+    "explainUz": "similar sifatidan keyin to keladi."
+  },
+  {
+    "id": "u131-09",
+    "unit": 131,
+    "q": "The streets were crowded ___ tourists.",
+    "options": [
+      "of",
+      "with",
+      "by",
+      "from"
+    ],
+    "answer": "with",
+    "explainUz": "crowded with = biror narsa/odamlar bilan toʻla."
+  },
+  {
+    "id": "u131-10",
+    "unit": 131,
+    "q": "Who's responsible ___ booking the hotel?",
+    "options": [
+      "of",
+      "to",
+      "with",
+      "for"
+    ],
+    "answer": "for",
+    "explainUz": "responsible for = biror ish uchun mas'ul."
+  },
+  {
+    "id": "u131-11",
+    "unit": 131,
+    "q": "Many people aren't aware ___ the dangers of too much sugar.",
+    "options": [
+      "about",
+      "of",
+      "for",
+      "with"
+    ],
+    "answer": "of",
+    "explainUz": "aware va conscious sifatlaridan keyin of ishlatiladi."
+  },
+  {
+    "id": "u131-12",
+    "unit": 131,
+    "q": "I'm tired ___ listening to his complaints.",
+    "options": [
+      "of",
+      "from",
+      "with",
+      "about"
+    ],
+    "answer": "of",
+    "explainUz": "tired of = biror narsadan zerikmoq, jonga tegmoq; tired from esa jismoniy charchoq."
+  },
+  {
+    "id": "u132-01",
+    "unit": 132,
+    "q": "Can I speak ___ the manager, please?",
+    "options": [
+      "at",
+      "to",
+      "for",
+      "— (nothing)"
+    ],
+    "answer": "to",
+    "explainUz": "speak/talk to somebody = kim bilandir gaplashmoq."
+  },
+  {
+    "id": "u132-02",
+    "unit": 132,
+    "q": "She was listening ___ the radio when I came in.",
+    "options": [
+      "— (nothing)",
+      "to",
+      "at",
+      "on"
+    ],
+    "answer": "to",
+    "explainUz": "listen fe'lidan keyin to keladi: listen to music."
+  },
+  {
+    "id": "u132-03",
+    "unit": 132,
+    "q": "I phoned ___ my brother last night to wish him luck.",
+    "options": [
+      "to",
+      "at",
+      "with",
+      "— (nothing)"
+    ],
+    "answer": "— (nothing)",
+    "explainUz": "phone, call, email fe'llaridan keyin predlog kelmaydi: phone somebody."
+  },
+  {
+    "id": "u132-04",
+    "unit": 132,
+    "q": "Could you explain this word ___ me?",
+    "options": [
+      "for",
+      "at",
+      "to",
+      "— (nothing)"
+    ],
+    "answer": "to",
+    "explainUz": "explain something to somebody; explain me deyilmaydi."
+  },
+  {
+    "id": "u132-05",
+    "unit": 132,
+    "q": "He apologised ___ his teacher for being late.",
+    "options": [
+      "to",
+      "for",
+      "at",
+      "— (nothing)"
+    ],
+    "answer": "to",
+    "explainUz": "apologise to somebody (for something)."
+  },
+  {
+    "id": "u132-06",
+    "unit": 132,
+    "q": "Why are you staring ___ me like that?",
+    "options": [
+      "to",
+      "for",
+      "— (nothing)",
+      "at"
+    ],
+    "answer": "at",
+    "explainUz": "look, stare, glance fe'llaridan keyin at ishlatiladi."
+  },
+  {
+    "id": "u132-07",
+    "unit": 132,
+    "q": "Everybody laughed ___ his funny hat.",
+    "options": [
+      "to",
+      "at",
+      "for",
+      "— (nothing)"
+    ],
+    "answer": "at",
+    "explainUz": "Kimdandir yoki nimadandir kulish laugh at bilan ifodalanadi."
+  },
+  {
+    "id": "u132-08",
+    "unit": 132,
+    "q": "Don't shout ___ the children; they're only playing.",
+    "options": [
+      "for",
+      "with",
+      "at",
+      "to"
+    ],
+    "answer": "at",
+    "explainUz": "Jahl bilan baqirish shout at somebody; shout to esa uzoqdagi kishiga eshittirish uchun."
+  },
+  {
+    "id": "u132-09",
+    "unit": 132,
+    "q": "Throw the ball ___ me so I can catch it.",
+    "options": [
+      "— (nothing)",
+      "at",
+      "for",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "Ushlab olishi uchun otish throw to; throw at esa urish maqsadida otish."
+  },
+  {
+    "id": "u132-10",
+    "unit": 132,
+    "q": "Nobody answered ___ my question in class.",
+    "options": [
+      "to",
+      "— (nothing)",
+      "at",
+      "for"
+    ],
+    "answer": "— (nothing)",
+    "explainUz": "answer fe'lidan keyin predlog qoʻyilmaydi: answer a question."
+  },
+  {
+    "id": "u132-11",
+    "unit": 132,
+    "q": "The hunter aimed his gun ___ the bird.",
+    "options": [
+      "on",
+      "to",
+      "at",
+      "for"
+    ],
+    "answer": "at",
+    "explainUz": "Nishonga olish aim/point something at bilan ifodalanadi."
+  },
+  {
+    "id": "u132-12",
+    "unit": 132,
+    "q": "Did you thank ___ your aunt for the present?",
+    "options": [
+      "to",
+      "— (nothing)",
+      "at",
+      "for"
+    ],
+    "answer": "— (nothing)",
+    "explainUz": "thank fe'lidan keyin toʻgʻridan-toʻgʻri toʻldiruvchi keladi: thank somebody."
+  },
+  {
+    "id": "u133-01",
+    "unit": 133,
+    "q": "We talked ___ our plans for the summer.",
+    "options": [
+      "about",
+      "for",
+      "of",
+      "after"
+    ],
+    "answer": "about",
+    "explainUz": "Biror mavzuda gaplashish talk about something bilan ifodalanadi."
+  },
+  {
+    "id": "u133-02",
+    "unit": 133,
+    "q": "I asked the waiter ___ the bill.",
+    "options": [
+      "about",
+      "after",
+      "for",
+      "of"
+    ],
+    "answer": "for",
+    "explainUz": "Biror narsani soʻrab olish ask (somebody) for something."
+  },
+  {
+    "id": "u133-03",
+    "unit": 133,
+    "q": "Why don't you apply ___ that job?",
+    "options": [
+      "to",
+      "at",
+      "about",
+      "for"
+    ],
+    "answer": "for",
+    "explainUz": "Ish yoki oʻqishga ariza berish apply for bilan aytiladi."
+  },
+  {
+    "id": "u133-04",
+    "unit": 133,
+    "q": "We waited ___ the bus for over twenty minutes.",
+    "options": [
+      "for",
+      "about",
+      "to",
+      "after"
+    ],
+    "answer": "for",
+    "explainUz": "wait for somebody/something; wait the bus deyilmaydi."
+  },
+  {
+    "id": "u133-05",
+    "unit": 133,
+    "q": "Police are searching ___ the missing teenager.",
+    "options": [
+      "about",
+      "of",
+      "for",
+      "after"
+    ],
+    "answer": "for",
+    "explainUz": "search/look for = qidirmoq."
+  },
+  {
+    "id": "u133-06",
+    "unit": 133,
+    "q": "Who will look ___ your cat while you're away?",
+    "options": [
+      "for",
+      "about",
+      "of",
+      "after"
+    ],
+    "answer": "after",
+    "explainUz": "look after = gʻamxoʻrlik qilmoq, qarab turmoq."
+  },
+  {
+    "id": "u133-07",
+    "unit": 133,
+    "q": "I'm looking ___ my glasses. Have you seen them?",
+    "options": [
+      "about",
+      "for",
+      "at",
+      "after"
+    ],
+    "answer": "for",
+    "explainUz": "look for = izlamoq; look at esa qaramoq."
+  },
+  {
+    "id": "u133-08",
+    "unit": 133,
+    "q": "They left ___ Istanbul early this morning.",
+    "options": [
+      "for",
+      "to",
+      "about",
+      "at"
+    ],
+    "answer": "for",
+    "explainUz": "Biror joyga joʻnab ketish leave for a place bilan ifodalanadi; leave to deyilmaydi."
+  },
+  {
+    "id": "u133-09",
+    "unit": 133,
+    "q": "I don't care ___ what other people think of me.",
+    "options": [
+      "for",
+      "of",
+      "about",
+      "after"
+    ],
+    "answer": "about",
+    "explainUz": "care about = biror narsani muhim deb bilmoq, unga e'tibor bermoq."
+  },
+  {
+    "id": "u133-10",
+    "unit": 133,
+    "q": "Would you care ___ a cup of tea?",
+    "options": [
+      "about",
+      "for",
+      "of",
+      "after"
+    ],
+    "answer": "for",
+    "explainUz": "Would you care for ...? = ... xohlaysizmi? (care for = yoqtirmoq, xohlamoq)."
+  },
+  {
+    "id": "u133-11",
+    "unit": 133,
+    "q": "Who's going to take care ___ the baby tonight?",
+    "options": [
+      "about",
+      "after",
+      "for",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "take care of = gʻamxoʻrlik qilmoq; bu iborada faqat of ishlatiladi."
+  },
+  {
+    "id": "u133-12",
+    "unit": 133,
+    "q": "Can I ask you ___ your new job? Is it going well?",
+    "options": [
+      "for",
+      "about",
+      "of",
+      "after"
+    ],
+    "answer": "about",
+    "explainUz": "Biror narsa haqida ma'lumot soʻrash ask (somebody) about bilan ifodalanadi."
+  },
+  {
+    "id": "u134-01",
+    "unit": 134,
+    "q": "Did you hear ___ what happened to Lola at work?",
+    "options": [
+      "from",
+      "about",
+      "of",
+      "for"
+    ],
+    "answer": "about",
+    "explainUz": "hear about = biror voqea haqida eshitmoq, xabar topmoq."
+  },
+  {
+    "id": "u134-02",
+    "unit": 134,
+    "q": "Who's that singer? I've never heard ___ her.",
+    "options": [
+      "about",
+      "from",
+      "for",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "hear of = biror kishi yoki narsaning mavjudligini bilmoq."
+  },
+  {
+    "id": "u134-03",
+    "unit": 134,
+    "q": "Have you heard ___ your sister recently? Is she still in London?",
+    "options": [
+      "about",
+      "of",
+      "from",
+      "for"
+    ],
+    "answer": "from",
+    "explainUz": "hear from somebody = kimdandir xabar (xat, qoʻngʻiroq) olmoq."
+  },
+  {
+    "id": "u134-04",
+    "unit": 134,
+    "q": "Close your eyes and think ___ a number between one and ten.",
+    "options": [
+      "about",
+      "on",
+      "for",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "think of = xayolga keltirmoq, oʻylab topmoq."
+  },
+  {
+    "id": "u134-05",
+    "unit": 134,
+    "q": "You look worried. What are you thinking ___?",
+    "options": [
+      "of",
+      "about",
+      "on",
+      "for"
+    ],
+    "answer": "about",
+    "explainUz": "think about = biror narsa haqida oʻylamoq, mulohaza qilmoq."
+  },
+  {
+    "id": "u134-06",
+    "unit": 134,
+    "q": "That's a great idea! I wish I'd thought ___ it.",
+    "options": [
+      "about",
+      "on",
+      "of",
+      "for"
+    ],
+    "answer": "of",
+    "explainUz": "Gʻoyani oʻylab topish think of an idea bilan ifodalanadi."
+  },
+  {
+    "id": "u134-07",
+    "unit": 134,
+    "q": "I'd never dream ___ lying to my parents.",
+    "options": [
+      "about",
+      "on",
+      "for",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "wouldn't dream of doing something = buni hatto xayolimga ham keltirmayman."
+  },
+  {
+    "id": "u134-08",
+    "unit": 134,
+    "q": "This song reminds me ___ my first holiday abroad.",
+    "options": [
+      "of",
+      "about",
+      "on",
+      "for"
+    ],
+    "answer": "of",
+    "explainUz": "remind somebody of = kimgadir biror narsani eslatmoq (oʻxshashlik orqali)."
+  },
+  {
+    "id": "u134-09",
+    "unit": 134,
+    "q": "Please remind me ___ the meeting tomorrow morning.",
+    "options": [
+      "of",
+      "on",
+      "about",
+      "for"
+    ],
+    "answer": "about",
+    "explainUz": "remind somebody about = esdan chiqarmaslik uchun eslatib qoʻymoq."
+  },
+  {
+    "id": "u134-10",
+    "unit": 134,
+    "q": "We complained ___ the noise from the flat upstairs.",
+    "options": [
+      "of",
+      "on",
+      "for",
+      "about"
+    ],
+    "answer": "about",
+    "explainUz": "Biror narsadan noroziligini bildirish complain about bilan ifodalanadi."
+  },
+  {
+    "id": "u134-11",
+    "unit": 134,
+    "q": "I haven't heard ___ Bobur since he moved to Korea.",
+    "options": [
+      "about",
+      "of",
+      "from",
+      "for"
+    ],
+    "answer": "from",
+    "explainUz": "Kimdandir xabar kelmaganini aytishda hear from somebody ishlatiladi."
+  },
+  {
+    "id": "u134-12",
+    "unit": 134,
+    "q": "Have you ever heard ___ a fruit called durian?",
+    "options": [
+      "from",
+      "for",
+      "of",
+      "about"
+    ],
+    "answer": "of",
+    "explainUz": "Biror narsa borligini bilish-bilmaslik haqida soʻrashda hear of ishlatiladi."
+  },
+  {
+    "id": "u135-01",
+    "unit": 135,
+    "q": "The police accused him ___ stealing the car.",
+    "options": [
+      "for",
+      "of",
+      "with",
+      "on"
+    ],
+    "answer": "of",
+    "explainUz": "accuse somebody of (doing) something."
+  },
+  {
+    "id": "u135-02",
+    "unit": 135,
+    "q": "Do your parents approve ___ your new boyfriend?",
+    "options": [
+      "of",
+      "for",
+      "with",
+      "on"
+    ],
+    "answer": "of",
+    "explainUz": "approve of = ma'qullamoq."
+  },
+  {
+    "id": "u135-03",
+    "unit": 135,
+    "q": "This dish consists ___ rice, carrots and lamb.",
+    "options": [
+      "for",
+      "with",
+      "from",
+      "of"
+    ],
+    "answer": "of",
+    "explainUz": "consist of = ...dan iborat boʻlmoq."
+  },
+  {
+    "id": "u135-04",
+    "unit": 135,
+    "q": "Thank you ___ your help yesterday.",
+    "options": [
+      "of",
+      "with",
+      "for",
+      "on"
+    ],
+    "answer": "for",
+    "explainUz": "Nima uchun minnatdorchilik bildirilsa, for ishlatiladi: thank somebody for something."
+  },
+  {
+    "id": "u135-05",
+    "unit": 135,
+    "q": "Who's going to pay ___ the meal?",
+    "options": [
+      "for",
+      "of",
+      "with",
+      "on"
+    ],
+    "answer": "for",
+    "explainUz": "Biror narsa uchun pul toʻlash pay for something deyiladi."
+  },
+  {
+    "id": "u135-06",
+    "unit": 135,
+    "q": "Don't blame me ___ your mistakes!",
+    "options": [
+      "of",
+      "with",
+      "for",
+      "on"
+    ],
+    "answer": "for",
+    "explainUz": "blame somebody for something = kimnidir nimadadir ayblamoq."
+  },
+  {
+    "id": "u135-07",
+    "unit": 135,
+    "q": "The manager blamed the delay ___ bad weather.",
+    "options": [
+      "for",
+      "on",
+      "of",
+      "with"
+    ],
+    "answer": "on",
+    "explainUz": "blame something on somebody/something = aybni kimgadir toʻnkamoq."
+  },
+  {
+    "id": "u135-08",
+    "unit": 135,
+    "q": "My grandmother suffers ___ back pain.",
+    "options": [
+      "for",
+      "of",
+      "on",
+      "from"
+    ],
+    "answer": "from",
+    "explainUz": "Kasallik yoki ogʻriqdan azob chekish suffer from bilan ifodalanadi."
+  },
+  {
+    "id": "u135-09",
+    "unit": 135,
+    "q": "Sunglasses protect your eyes ___ the sun.",
+    "options": [
+      "from",
+      "for",
+      "of",
+      "on"
+    ],
+    "answer": "from",
+    "explainUz": "protect somebody/something from = ...dan himoya qilmoq."
+  },
+  {
+    "id": "u135-10",
+    "unit": 135,
+    "q": "You can always depend ___ Aziz; he never lets you down.",
+    "options": [
+      "for",
+      "of",
+      "on",
+      "from"
+    ],
+    "answer": "on",
+    "explainUz": "depend/rely on = ishonmoq, tayanmoq."
+  },
+  {
+    "id": "u135-11",
+    "unit": 135,
+    "q": "We congratulated her ___ passing her driving test.",
+    "options": [
+      "for",
+      "on",
+      "of",
+      "from"
+    ],
+    "answer": "on",
+    "explainUz": "congratulate somebody on something = biror narsa bilan tabriklamoq."
+  },
+  {
+    "id": "u135-12",
+    "unit": 135,
+    "q": "Students can't live ___ such a small amount of money.",
+    "options": [
+      "of",
+      "from",
+      "for",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "live on (money/food) = ...hisobiga yashamoq."
+  },
+  {
+    "id": "u136-01",
+    "unit": 136,
+    "q": "Do you believe ___ ghosts?",
+    "options": [
+      "on",
+      "in",
+      "to",
+      "into"
+    ],
+    "answer": "in",
+    "explainUz": "Biror narsaning mavjudligiga ishonish believe in bilan ifodalanadi."
+  },
+  {
+    "id": "u136-02",
+    "unit": 136,
+    "q": "This lawyer specialises ___ family law.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "into"
+    ],
+    "answer": "in",
+    "explainUz": "specialise in = biror sohaga ixtisoslashmoq."
+  },
+  {
+    "id": "u136-03",
+    "unit": 136,
+    "q": "She finally succeeded ___ finding a job.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "to"
+    ],
+    "answer": "in",
+    "explainUz": "succeed in (doing) something = biror ishni uddalamoq."
+  },
+  {
+    "id": "u136-04",
+    "unit": 136,
+    "q": "Someone broke ___ our flat while we were on holiday.",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "into"
+    ],
+    "answer": "into",
+    "explainUz": "Bostirib kirish break into a place bilan ifodalanadi."
+  },
+  {
+    "id": "u136-05",
+    "unit": 136,
+    "q": "The driver lost control and crashed ___ a tree.",
+    "options": [
+      "in",
+      "into",
+      "on",
+      "with"
+    ],
+    "answer": "into",
+    "explainUz": "Biror narsaga urilish crash/drive/bump into bilan aytiladi."
+  },
+  {
+    "id": "u136-06",
+    "unit": 136,
+    "q": "Can you translate this letter ___ English for me?",
+    "options": [
+      "in",
+      "on",
+      "into",
+      "with"
+    ],
+    "answer": "into",
+    "explainUz": "Bir tildan boshqa tilga tarjima qilish translate into bilan ifodalanadi."
+  },
+  {
+    "id": "u136-07",
+    "unit": 136,
+    "q": "Fill the bottle ___ water before you leave.",
+    "options": [
+      "of",
+      "by",
+      "from",
+      "with"
+    ],
+    "answer": "with",
+    "explainUz": "fill something with = biror narsani ...bilan toʻldirmoq."
+  },
+  {
+    "id": "u136-08",
+    "unit": 136,
+    "q": "The hotel provided us ___ towels and soap.",
+    "options": [
+      "with",
+      "for",
+      "to",
+      "by"
+    ],
+    "answer": "with",
+    "explainUz": "provide/supply somebody with something."
+  },
+  {
+    "id": "u136-09",
+    "unit": 136,
+    "q": "What happened ___ your car? There's a big scratch on it.",
+    "options": [
+      "at",
+      "to",
+      "on",
+      "in"
+    ],
+    "answer": "to",
+    "explainUz": "Biror narsa yoki kishi bilan nima boʻlganini soʻrashda happen to ishlatiladi."
+  },
+  {
+    "id": "u136-10",
+    "unit": 136,
+    "q": "We've been invited ___ their wedding in June.",
+    "options": [
+      "at",
+      "on",
+      "in",
+      "to"
+    ],
+    "answer": "to",
+    "explainUz": "invite somebody to an event = tadbirga taklif qilmoq."
+  },
+  {
+    "id": "u136-11",
+    "unit": 136,
+    "q": "I wasn't looking where I was going and bumped ___ a lamp post.",
+    "options": [
+      "into",
+      "with",
+      "at",
+      "on"
+    ],
+    "answer": "into",
+    "explainUz": "bump into / crash into / run into — biror narsaga borib urilmoq: bump into."
+  },
+  {
+    "id": "u136-12",
+    "unit": 136,
+    "q": "She spends too much money ___ clothes.",
+    "options": [
+      "in",
+      "at",
+      "to",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "Pul yoki vaqt sarflash spend/waste on bilan ifodalanadi."
+  }
+]

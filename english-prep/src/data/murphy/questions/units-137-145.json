@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "u137-01",
+    "unit": 137,
+    "q": "The bus was already full when it arrived at our stop, so we couldn't get ___.",
+    "options": [
+      "on",
+      "off",
+      "out",
+      "away"
+    ],
+    "answer": "on",
+    "explainUz": "get on (a bus) — avtobusga chiqmoq. Avtobus toʻla edi, shuning uchun chiqa olmadik."
+  },
+  {
+    "id": "u137-02",
+    "unit": 137,
+    "q": "When someone called my name, I turned ___ to see who it was.",
+    "options": [
+      "round",
+      "over",
+      "off",
+      "up"
+    ],
+    "answer": "round",
+    "explainUz": "turn round — orqaga oʻgirilmoq. Kim chaqirganini koʻrish uchun oʻgirildi."
+  },
+  {
+    "id": "u137-03",
+    "unit": 137,
+    "q": "My Spanish isn't perfect, but it's good enough to get ___ when I'm on holiday.",
+    "options": [
+      "by",
+      "up",
+      "off",
+      "over"
+    ],
+    "answer": "by",
+    "explainUz": "get by — qandaydir eplab ketmoq, yetarli darajada boshqarmoq."
+  },
+  {
+    "id": "u137-04",
+    "unit": 137,
+    "q": "We all looked ___ at the sky when we heard the helicopter.",
+    "options": [
+      "down",
+      "in",
+      "off",
+      "up"
+    ],
+    "answer": "up",
+    "explainUz": "look up at — yuqoriga qaramoq. Vertolyotni koʻrish uchun osmonga qarashdi."
+  },
+  {
+    "id": "u137-05",
+    "unit": 137,
+    "q": "Why did you run away ___ me when I called you?",
+    "options": [
+      "to",
+      "with",
+      "of",
+      "from"
+    ],
+    "answer": "from",
+    "explainUz": "run away from — kimdandir qochib ketmoq. Phrasal verbdan keyin «from» predlogi keladi."
+  },
+  {
+    "id": "u137-06",
+    "unit": 137,
+    "q": "Slow down a bit. I can't keep up ___ you.",
+    "options": [
+      "to",
+      "from",
+      "for",
+      "with"
+    ],
+    "answer": "with",
+    "explainUz": "keep up with — kim bilandir bir xil tezlikda yurmoq, ortda qolmaslik."
+  },
+  {
+    "id": "u137-07",
+    "unit": 137,
+    "q": "I'm really looking forward ___ the summer holidays.",
+    "options": [
+      "at",
+      "on",
+      "to",
+      "for"
+    ],
+    "answer": "to",
+    "explainUz": "look forward to — biror narsani intiqlik bilan kutmoq. Doim «to» bilan ishlatiladi."
+  },
+  {
+    "id": "u137-08",
+    "unit": 137,
+    "q": "These boots are soaking wet. I'm going to ___.",
+    "options": [
+      "take off it",
+      "take it off",
+      "take them off",
+      "take off them"
+    ],
+    "answer": "take them off",
+    "explainUz": "Obyekt olmosh (them) boʻlsa, u feʼl bilan yuklama orasiga qoʻyiladi: take them off. «Boots» koʻplikda, shuning uchun «them»."
+  },
+  {
+    "id": "u137-09",
+    "unit": 137,
+    "q": "The baby is sleeping, so please don't ___.",
+    "options": [
+      "wake up she",
+      "wake she up",
+      "wake her up",
+      "wake up her"
+    ],
+    "answer": "wake her up",
+    "explainUz": "Olmosh obyekt (her) feʼl va «up» orasida turadi: wake her up. «wake up her» notoʻgʻri."
+  },
+  {
+    "id": "u137-10",
+    "unit": 137,
+    "q": "It's cold in here and the heating isn't on. Could you ___?",
+    "options": [
+      "turn it",
+      "turn it on",
+      "turn on it",
+      "turn on"
+    ],
+    "answer": "turn it on",
+    "explainUz": "Olmosh obyekt bilan faqat bitta tartib toʻgʻri: turn it on. «turn on it» notoʻgʻri."
+  },
+  {
+    "id": "u137-11",
+    "unit": 137,
+    "q": "I never ___ who left the flowers on my doorstep.",
+    "options": [
+      "took off",
+      "found out",
+      "gave up",
+      "got by"
+    ],
+    "answer": "found out",
+    "explainUz": "find out — bilib olmoq, aniqlamoq. Gullarni kim qoldirganini hech bilmadim."
+  },
+  {
+    "id": "u137-12",
+    "unit": 137,
+    "q": "I tried to fix the computer for two hours, but in the end I ___.",
+    "options": [
+      "turned round",
+      "gave up",
+      "took off",
+      "got on"
+    ],
+    "answer": "gave up",
+    "explainUz": "give up — urinishni toʻxtatmoq, voz kechmoq. Ikki soat urinib, oxiri taslim boʻlgan."
+  },
+  {
+    "id": "u138-01",
+    "unit": 138,
+    "q": "Someone broke ___ while we were on holiday and stole our TV.",
+    "options": [
+      "in",
+      "out",
+      "down",
+      "up"
+    ],
+    "answer": "in",
+    "explainUz": "break in — kuch ishlatib (eshik yoki oynani buzib) uyga kirish. Oʻgʻri uyga kirgan, shuning uchun «in»."
+  },
+  {
+    "id": "u138-02",
+    "unit": 138,
+    "q": "Our new flat is ready at last, so we're moving ___ it on Saturday.",
+    "options": [
+      "into",
+      "in",
+      "out",
+      "inside"
+    ],
+    "answer": "into",
+    "explainUz": "move in — yangi uyga koʻchib kirish. Keyin joy nomi (it) kelsa, «into» ishlatiladi: move into a flat."
+  },
+  {
+    "id": "u138-03",
+    "unit": 138,
+    "q": "As soon as we arrived at the hotel, we went to reception to check ___.",
+    "options": [
+      "in",
+      "out",
+      "up",
+      "off"
+    ],
+    "answer": "in",
+    "explainUz": "check in — mehmonxona yoki aeroportda roʻyxatdan oʻtish. Kelganda «check in», ketayotganda «check out» deyiladi."
+  },
+  {
+    "id": "u138-04",
+    "unit": 138,
+    "q": "I wrote the wrong date on the form, so I crossed it ___ and wrote the correct one.",
+    "options": [
+      "in",
+      "up",
+      "away",
+      "out"
+    ],
+    "answer": "out",
+    "explainUz": "cross out — yozilgan narsaning ustidan chiziq tortib oʻchirish. Notoʻgʻri sanani chizib tashlagan."
+  },
+  {
+    "id": "u138-05",
+    "unit": 138,
+    "q": "If you're ever near our house, ___ for a cup of tea.",
+    "options": [
+      "drop out",
+      "fill in",
+      "leave out",
+      "drop in"
+    ],
+    "answer": "drop in",
+    "explainUz": "drop in — oldindan kelishmasdan birovnikiga kirib oʻtish. Choyga kirib oʻtishga taklif qilinyapti."
+  },
+  {
+    "id": "u138-06",
+    "unit": 138,
+    "q": "I promised to help Ben move house on Sunday, and now I can't get ___ of it.",
+    "options": [
+      "off",
+      "away",
+      "in",
+      "out"
+    ],
+    "answer": "out",
+    "explainUz": "get out of something — kelishilgan ishdan qochib qutulish. Vaʼda berilgan, endi undan qutulib boʻlmaydi."
+  },
+  {
+    "id": "u138-07",
+    "unit": 138,
+    "q": "The kettle isn't working because you haven't plugged it ___.",
+    "options": [
+      "on",
+      "up",
+      "in",
+      "out"
+    ],
+    "answer": "in",
+    "explainUz": "plug in — elektr asbobni rozetkaga ulash. Choynak ishlamayapti, chunki rozetkaga ulanmagan."
+  },
+  {
+    "id": "u138-08",
+    "unit": 138,
+    "q": "He said he was collecting money for a children's hospital, and I believed every word. I was completely taken ___.",
+    "options": [
+      "off",
+      "up",
+      "in",
+      "out"
+    ],
+    "answer": "in",
+    "explainUz": "be taken in — aldanib qolish. Uning soʻzlariga ishonib, aldanib qolgan."
+  },
+  {
+    "id": "u138-09",
+    "unit": 138,
+    "q": "Please ___ this form and give it to the receptionist.",
+    "options": [
+      "drop in",
+      "cross out",
+      "fill in",
+      "fill up"
+    ],
+    "answer": "fill in",
+    "explainUz": "fill in (a form) — blankani toʻldirish. «Fill up» idishni toʻldirish uchun ishlatiladi, blanka uchun emas."
+  },
+  {
+    "id": "u138-10",
+    "unit": 138,
+    "q": "We were too tired to cook, so we decided to eat ___ at the Italian place on the corner.",
+    "options": [
+      "away",
+      "out",
+      "in",
+      "off"
+    ],
+    "answer": "out",
+    "explainUz": "eat out — uyda emas, restoranda ovqatlanish. Pishirishga holi yoʻq, restoranga borishdi."
+  },
+  {
+    "id": "u138-11",
+    "unit": 138,
+    "q": "Karim started a law degree but dropped ___ of university after his first year.",
+    "options": [
+      "away",
+      "out",
+      "in",
+      "off"
+    ],
+    "answer": "out",
+    "explainUz": "drop out (of university/a course) — oʻqishni oxiriga yetkazmay tashlab ketish."
+  },
+  {
+    "id": "u138-12",
+    "unit": 138,
+    "q": "This list of guests isn't complete — you've left ___ my brother's name.",
+    "options": [
+      "away",
+      "out",
+      "in",
+      "up"
+    ],
+    "answer": "out",
+    "explainUz": "leave out — biror narsani kiritmay qoldirish, tushirib qoldirish. Roʻyxat toʻliq emas, chunki ism tushib qolgan."
+  },
+  {
+    "id": "u139-01",
+    "unit": 139,
+    "q": "Firefighters took two hours to put the fire ___.",
+    "options": [
+      "out",
+      "off",
+      "down",
+      "away"
+    ],
+    "answer": "out",
+    "explainUz": "put out (a fire) — olovni oʻchirish. Bu yerda «out» = yonmayotgan holat."
+  },
+  {
+    "id": "u139-02",
+    "unit": 139,
+    "q": "My desk is covered in papers. I really need to sort them ___.",
+    "options": [
+      "out",
+      "off",
+      "away",
+      "down"
+    ],
+    "answer": "out",
+    "explainUz": "sort out — tartibga solish yoki muammoni hal qilish. Qogʻozlarni tartibga keltirish kerak."
+  },
+  {
+    "id": "u139-03",
+    "unit": 139,
+    "q": "Hassan is in great shape because he works ___ at the gym every morning.",
+    "options": [
+      "out",
+      "up",
+      "on",
+      "off"
+    ],
+    "answer": "out",
+    "explainUz": "work out — sport zalida mashq qilish. Har kuni mashq qiladi, shuning uchun formasi yaxshi."
+  },
+  {
+    "id": "u139-04",
+    "unit": 139,
+    "q": "Good luck with your new business. I hope everything works ___ for you.",
+    "options": [
+      "up",
+      "off",
+      "on",
+      "out"
+    ],
+    "answer": "out",
+    "explainUz": "work out — ishlar yaxshi tomonga rivojlanmoq, muvaffaqiyatli boʻlmoq."
+  },
+  {
+    "id": "u139-05",
+    "unit": 139,
+    "q": "This puzzle is really difficult. I can't ___ how to solve it.",
+    "options": [
+      "carry out",
+      "point out",
+      "run out",
+      "work out"
+    ],
+    "answer": "work out",
+    "explainUz": "work out — oʻylab, tushunib yechim topish (= figure out). Boshqotirmani qanday yechishni topa olmayapti."
+  },
+  {
+    "id": "u139-06",
+    "unit": 139,
+    "q": "Scientists will ___ more tests before the new medicine goes on sale.",
+    "options": [
+      "find out",
+      "run out",
+      "turn out",
+      "carry out"
+    ],
+    "answer": "carry out",
+    "explainUz": "carry out — tajriba, tekshiruv, rejani amalga oshirish, oʻtkazish."
+  },
+  {
+    "id": "u139-07",
+    "unit": 139,
+    "q": "I've just ___ that my cousin is getting married next month.",
+    "options": [
+      "tried out",
+      "handed out",
+      "found out",
+      "sorted out"
+    ],
+    "answer": "found out",
+    "explainUz": "find out — maʼlumot bilib olish, xabar topish. Yangilikni yaqinda bilib qolgan."
+  },
+  {
+    "id": "u139-08",
+    "unit": 139,
+    "q": "At the start of the lesson, the teacher ___ the exam papers to the students.",
+    "options": [
+      "ran out",
+      "turned out",
+      "handed out",
+      "pointed out"
+    ],
+    "answer": "handed out",
+    "explainUz": "hand out — har bir kishiga tarqatib berish. Oʻqituvchi imtihon varaqalarini tarqatdi."
+  },
+  {
+    "id": "u139-09",
+    "unit": 139,
+    "q": "I hadn't noticed the spelling mistake until my colleague pointed it ___.",
+    "options": [
+      "off",
+      "in",
+      "out",
+      "up"
+    ],
+    "answer": "out",
+    "explainUz": "point out — eʼtiborni biror narsaga qaratish, koʻrsatib qoʻyish. Hamkasbi xatoni koʻrsatib qoʻydi."
+  },
+  {
+    "id": "u139-10",
+    "unit": 139,
+    "q": "We've run ___ of milk, so I'm going to the shop.",
+    "options": [
+      "down",
+      "out",
+      "off",
+      "away"
+    ],
+    "answer": "out",
+    "explainUz": "run out of — biror narsa tugab qolmoq. Sut tugagan, shuning uchun doʻkonga boradi."
+  },
+  {
+    "id": "u139-11",
+    "unit": 139,
+    "q": "Everyone thought the new player was too young, but he ___ to be the best in the team.",
+    "options": [
+      "worked out",
+      "turned out",
+      "tried out",
+      "sorted out"
+    ],
+    "answer": "turned out",
+    "explainUz": "turn out to be — oxir-oqibat maʼlum boʻlmoq. Keyin u eng yaxshi oʻyinchi ekani maʼlum boʻldi."
+  },
+  {
+    "id": "u139-12",
+    "unit": 139,
+    "q": "The café is ___ a new breakfast menu this month to see if customers like it.",
+    "options": [
+      "carrying out",
+      "trying out",
+      "turning out",
+      "running out"
+    ],
+    "answer": "trying out",
+    "explainUz": "try out — yangi narsani yaxshi-yomonligini bilish uchun sinab koʻrish."
+  },
+  {
+    "id": "u140-01",
+    "unit": 140,
+    "q": "It's getting dark in here. Could you switch the light ___?",
+    "options": [
+      "on",
+      "off",
+      "up",
+      "out"
+    ],
+    "answer": "on",
+    "explainUz": "switch on — chiroq yoki asbobni yoqish. Qorongʻi boʻlyapti, demak chiroqni yoqish kerak."
+  },
+  {
+    "id": "u140-02",
+    "unit": 140,
+    "q": "Don't forget to turn ___ the oven when the cake is ready, or it will burn.",
+    "options": [
+      "off",
+      "on",
+      "up",
+      "in"
+    ],
+    "answer": "off",
+    "explainUz": "turn off — oʻchirish. Pirog tayyor boʻlganda pech oʻchirilishi kerak, aks holda kuyadi."
+  },
+  {
+    "id": "u140-03",
+    "unit": 140,
+    "q": "I'll put the kettle ___ and make us some tea.",
+    "options": [
+      "on",
+      "up",
+      "in",
+      "off"
+    ],
+    "answer": "on",
+    "explainUz": "put the kettle on — choy uchun choynakni (suv qaynatishga) qoʻyish."
+  },
+  {
+    "id": "u140-04",
+    "unit": 140,
+    "q": "There's a lot of shouting in the street. What's going ___?",
+    "options": [
+      "off",
+      "out",
+      "up",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "go on — sodir boʻlmoq. «What's going on?» = Nima boʻlyapti?"
+  },
+  {
+    "id": "u140-05",
+    "unit": 140,
+    "q": "The football match was ___ because of heavy snow.",
+    "options": [
+      "put on",
+      "set off",
+      "taken off",
+      "called off"
+    ],
+    "answer": "called off",
+    "explainUz": "call off — bekor qilish. Qor sababli oʻyin bekor qilindi."
+  },
+  {
+    "id": "u140-06",
+    "unit": 140,
+    "q": "I've been ___ going to the dentist for months, but I really must make an appointment.",
+    "options": [
+      "calling off",
+      "setting off",
+      "seeing off",
+      "putting off"
+    ],
+    "answer": "putting off",
+    "explainUz": "put off doing something — biror ishni keyinga surish, kechiktirish."
+  },
+  {
+    "id": "u140-07",
+    "unit": 140,
+    "q": "It's freezing outside. ___ your hat and scarf before you go.",
+    "options": [
+      "Try on",
+      "Set off",
+      "Put on",
+      "Take off"
+    ],
+    "answer": "Put on",
+    "explainUz": "put on — kiyim, shapka va h.k. kiyish. Sovuq, shuning uchun shapka kiyish kerak."
+  },
+  {
+    "id": "u140-08",
+    "unit": 140,
+    "q": "Since I stopped playing football, I've put ___ five kilos.",
+    "options": [
+      "up",
+      "out",
+      "on",
+      "off"
+    ],
+    "answer": "on",
+    "explainUz": "put on weight — vazn qoʻshish, semirish. Futbolni tashlagach, 5 kilo qoʻshgan."
+  },
+  {
+    "id": "u140-09",
+    "unit": 140,
+    "q": "Can I ___ these trousers? Where are the changing rooms?",
+    "options": [
+      "take off",
+      "see off",
+      "try on",
+      "put off"
+    ],
+    "answer": "try on",
+    "explainUz": "try on — kiyimni oʻlchab koʻrish (mos keladimi, yoʻqmi)."
+  },
+  {
+    "id": "u140-10",
+    "unit": 140,
+    "q": "We ___ at six in the morning so that we could reach the mountains before lunch.",
+    "options": [
+      "tried on",
+      "set off",
+      "called off",
+      "put off"
+    ],
+    "answer": "set off",
+    "explainUz": "set off — yoʻlga chiqmoq, safarni boshlamoq. Erta tongda yoʻlga chiqishdi."
+  },
+  {
+    "id": "u140-11",
+    "unit": 140,
+    "q": "The plane ___ an hour late because of the fog.",
+    "options": [
+      "put off",
+      "took off",
+      "set off",
+      "went on"
+    ],
+    "answer": "took off",
+    "explainUz": "take off — samolyot uchib koʻtarilmoq. Samolyot uchun «take off» ishlatiladi."
+  },
+  {
+    "id": "u140-12",
+    "unit": 140,
+    "q": "My whole family came to the airport to see me ___.",
+    "options": [
+      "away",
+      "off",
+      "on",
+      "out"
+    ],
+    "answer": "off",
+    "explainUz": "see somebody off — kimnidir aeroport yoki vokzalgacha kuzatib qoʻyish, xayrlashish."
+  },
+  {
+    "id": "u141-01",
+    "unit": 141,
+    "q": "Sorry for interrupting. Please carry ___ with your story.",
+    "options": [
+      "on",
+      "off",
+      "up",
+      "out"
+    ],
+    "answer": "on",
+    "explainUz": "carry on with — davom ettirish. Gapni boʻlgani uchun uzr soʻrab, davom ettirishni soʻrayapti."
+  },
+  {
+    "id": "u141-02",
+    "unit": 141,
+    "q": "If you keep ___ eating so many sweets, you'll have problems with your teeth.",
+    "options": [
+      "on",
+      "off",
+      "up",
+      "out"
+    ],
+    "answer": "on",
+    "explainUz": "keep on doing — biror ishni toʻxtamay yoki qayta-qayta qilish."
+  },
+  {
+    "id": "u141-03",
+    "unit": 141,
+    "q": "The teacher told Ali ___ for using his phone in class.",
+    "options": [
+      "off",
+      "on",
+      "up",
+      "out"
+    ],
+    "answer": "off",
+    "explainUz": "tell somebody off — xato qilgani uchun kimnidir koyish, urishish."
+  },
+  {
+    "id": "u141-04",
+    "unit": 141,
+    "q": "I've done most of the painting; I'll finish it ___ tomorrow morning.",
+    "options": [
+      "on",
+      "away",
+      "down",
+      "off"
+    ],
+    "answer": "off",
+    "explainUz": "finish off — ishning oxirgi qismini bajarib tugatish."
+  },
+  {
+    "id": "u141-05",
+    "unit": 141,
+    "q": "You started your new job last week, didn't you? How are you getting ___?",
+    "options": [
+      "off",
+      "up",
+      "out",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "get on — ishlar qanday ketyapti, rivojlanish. «How are you getting on?» = Ishlaring qalay?"
+  },
+  {
+    "id": "u141-06",
+    "unit": 141,
+    "q": "My sister and her mother-in-law don't get ___ very well. They argue all the time.",
+    "options": [
+      "off",
+      "in",
+      "up",
+      "on"
+    ],
+    "answer": "on",
+    "explainUz": "get on (with somebody) — kim bilandir yaxshi munosabatda boʻlish. Ular tez-tez janjallashadi, demak yaxshi chiqisha olmaydi."
+  },
+  {
+    "id": "u141-07",
+    "unit": 141,
+    "q": "I'll answer your questions later. Right now I must get ___ with this report.",
+    "options": [
+      "out",
+      "up",
+      "on",
+      "off"
+    ],
+    "answer": "on",
+    "explainUz": "get on with something — (odatda boʻlingandan keyin) ishni davom ettirish."
+  },
+  {
+    "id": "u141-08",
+    "unit": 141,
+    "q": "The film was so boring that I dozed ___ halfway through.",
+    "options": [
+      "out",
+      "away",
+      "off",
+      "on"
+    ],
+    "answer": "off",
+    "explainUz": "doze off — mudrab uxlab qolish. Film zerikarli boʻlgani uchun uxlab qolgan."
+  },
+  {
+    "id": "u141-09",
+    "unit": 141,
+    "q": "My alarm clock didn't go ___ this morning, so I was late for work.",
+    "options": [
+      "up",
+      "out",
+      "off",
+      "on"
+    ],
+    "answer": "off",
+    "explainUz": "go off — (budilnik, signal) jiringlamoq. Budilnik jiringlamagani uchun kechikkan."
+  },
+  {
+    "id": "u141-10",
+    "unit": 141,
+    "q": "The terrible reviews put me ___ seeing the film.",
+    "options": [
+      "up",
+      "off",
+      "on",
+      "out"
+    ],
+    "answer": "off",
+    "explainUz": "put somebody off — kimningdir xohishini soʻndirish, qiziqishini yoʻqotish. Yomon sharhlar tufayli filmni koʻrgisi kelmay qoldi."
+  },
+  {
+    "id": "u141-11",
+    "unit": 141,
+    "q": "Fifty pounds for a sandwich? You were ripped ___!",
+    "options": [
+      "up",
+      "off",
+      "out",
+      "on"
+    ],
+    "answer": "off",
+    "explainUz": "be ripped off — aldanib, ortiqcha pul toʻlamoq."
+  },
+  {
+    "id": "u141-12",
+    "unit": 141,
+    "q": "He drives his expensive car slowly through the town centre just to show ___.",
+    "options": [
+      "in",
+      "off",
+      "on",
+      "out"
+    ],
+    "answer": "off",
+    "explainUz": "show off — boshqalarga oʻzini koʻrsatish, maqtanish. U odamlarni hayratga solish uchun shunday qiladi."
+  },
+  {
+    "id": "u142-01",
+    "unit": 142,
+    "q": "There's a pen on the floor. Could you pick it ___ for me?",
+    "options": [
+      "up",
+      "down",
+      "off",
+      "out"
+    ],
+    "answer": "up",
+    "explainUz": "pick up — yerdan olish, koʻtarish. Ruchka polda, uni olib berishni soʻrayapti."
+  },
+  {
+    "id": "u142-02",
+    "unit": 142,
+    "q": "I can hardly hear the radio. Can you turn it ___ a little?",
+    "options": [
+      "up",
+      "down",
+      "off",
+      "out"
+    ],
+    "answer": "up",
+    "explainUz": "turn up — ovozni balandlatish. Eshitilmayapti, demak ovozni oshirish kerak."
+  },
+  {
+    "id": "u142-03",
+    "unit": 142,
+    "q": "The music is far too loud. Please turn it ___.",
+    "options": [
+      "down",
+      "up",
+      "on",
+      "in"
+    ],
+    "answer": "down",
+    "explainUz": "turn down — ovozni pasaytirish. Musiqa juda baland, shuning uchun pasaytirish kerak."
+  },
+  {
+    "id": "u142-04",
+    "unit": 142,
+    "q": "Everyone stood ___ when the judge entered the room.",
+    "options": [
+      "down",
+      "off",
+      "out",
+      "up"
+    ],
+    "answer": "up",
+    "explainUz": "stand up — oʻrnidan turish. Sudya kirganda hamma oʻrnidan turdi."
+  },
+  {
+    "id": "u142-05",
+    "unit": 142,
+    "q": "I'll forget the phone number if I don't write it ___.",
+    "options": [
+      "up",
+      "off",
+      "out",
+      "down"
+    ],
+    "answer": "down",
+    "explainUz": "write down — keyinroq kerak boʻladigan maʼlumotni qogʻozga yozib qoʻyish."
+  },
+  {
+    "id": "u142-06",
+    "unit": 142,
+    "q": "They're going to knock ___ the old cinema and build flats there.",
+    "options": [
+      "up",
+      "off",
+      "out",
+      "down"
+    ],
+    "answer": "down",
+    "explainUz": "knock down — binoni buzib tashlash. Eski kinoteatr oʻrniga uylar quriladi."
+  },
+  {
+    "id": "u142-07",
+    "unit": 142,
+    "q": "The wooden house burnt ___ before the fire engines arrived.",
+    "options": [
+      "out",
+      "away",
+      "down",
+      "off"
+    ],
+    "answer": "down",
+    "explainUz": "burn down — yonib kul boʻlmoq (bino haqida). Oʻt oʻchiruvchilar kelguncha uy yonib ketdi."
+  },
+  {
+    "id": "u142-08",
+    "unit": 142,
+    "q": "You're driving much too fast! Slow ___!",
+    "options": [
+      "off",
+      "out",
+      "down",
+      "up"
+    ],
+    "answer": "down",
+    "explainUz": "slow down — sekinlashmoq. Juda tez haydayapti, sekinlashtirish kerak."
+  },
+  {
+    "id": "u142-09",
+    "unit": 142,
+    "q": "My doctor told me to ___ on salt because of my blood pressure.",
+    "options": [
+      "close down",
+      "put down",
+      "cut down",
+      "calm down"
+    ],
+    "answer": "cut down",
+    "explainUz": "cut down on — biror narsani kamroq isteʼmol qilish yoki kamroq qilish."
+  },
+  {
+    "id": "u142-10",
+    "unit": 142,
+    "q": "Our car ___ on the motorway, and we had to wait two hours for help.",
+    "options": [
+      "closed down",
+      "broke down",
+      "let down",
+      "turned down"
+    ],
+    "answer": "broke down",
+    "explainUz": "break down — (mashina, asbob) buzilib qolmoq, ishlamay qolmoq."
+  },
+  {
+    "id": "u142-11",
+    "unit": 142,
+    "q": "I promised to help Maria with her move, and I don't want to let her ___.",
+    "options": [
+      "out",
+      "down",
+      "up",
+      "off"
+    ],
+    "answer": "down",
+    "explainUz": "let somebody down — kimnidir umidini puchga chiqarish, vaʼdani bajarmay xafa qilish."
+  },
+  {
+    "id": "u142-12",
+    "unit": 142,
+    "q": "They offered Tom a job in London, but he turned it ___ because he didn't want to move.",
+    "options": [
+      "over",
+      "down",
+      "up",
+      "off"
+    ],
+    "answer": "down",
+    "explainUz": "turn down — taklifni rad etish. U koʻchishni xohlamagani uchun ishdan voz kechdi."
+  },
+  {
+    "id": "u143-01",
+    "unit": 143,
+    "q": "A tourist came ___ to me in the square and asked the way to the station.",
+    "options": [
+      "up",
+      "down",
+      "out",
+      "off"
+    ],
+    "answer": "up",
+    "explainUz": "come up to somebody — kimgadir yaqinlashib kelish."
+  },
+  {
+    "id": "u143-02",
+    "unit": 143,
+    "q": "Go without me. I'll catch ___ with you later.",
+    "options": [
+      "up",
+      "on",
+      "out",
+      "off"
+    ],
+    "answer": "up",
+    "explainUz": "catch up with — oldindagilarga yetib olish. Keyinroq yetib boraman, demoqda."
+  },
+  {
+    "id": "u143-03",
+    "unit": 143,
+    "q": "Your English has improved a lot. Keep it ___!",
+    "options": [
+      "up",
+      "on",
+      "off",
+      "out"
+    ],
+    "answer": "up",
+    "explainUz": "keep it up — xuddi shunday yaxshi davom ettir. Ragʻbatlantirish iborasi."
+  },
+  {
+    "id": "u143-04",
+    "unit": 143,
+    "q": "My uncle ___ his own company when he was only twenty-five.",
+    "options": [
+      "took up",
+      "grew up",
+      "gave up",
+      "set up"
+    ],
+    "answer": "set up",
+    "explainUz": "set up — kompaniya, tashkilot ochish, tashkil etish."
+  },
+  {
+    "id": "u143-05",
+    "unit": 143,
+    "q": "Last year Dilnoza ___ yoga, and now she goes to classes twice a week.",
+    "options": [
+      "set up",
+      "turned up",
+      "used up",
+      "took up"
+    ],
+    "answer": "took up",
+    "explainUz": "take up — yangi mashgʻulot yoki sport turini boshlash."
+  },
+  {
+    "id": "u143-06",
+    "unit": 143,
+    "q": "I was born in Samarkand, but I ___ in Tashkent.",
+    "options": [
+      "brought up",
+      "ended up",
+      "made up",
+      "grew up"
+    ],
+    "answer": "grew up",
+    "explainUz": "grow up — katta boʻlmoq, voyaga yetmoq. Samarqandda tugʻilgan, lekin Toshkentda ulgʻaygan."
+  },
+  {
+    "id": "u143-07",
+    "unit": 143,
+    "q": "After his parents died, he was ___ by his aunt.",
+    "options": [
+      "set up",
+      "given up",
+      "brought up",
+      "grown up"
+    ],
+    "answer": "brought up",
+    "explainUz": "bring up (a child) — bolani tarbiyalab oʻstirish. Majhul nisbatda: was brought up by."
+  },
+  {
+    "id": "u143-08",
+    "unit": 143,
+    "q": "After the party, it took us two hours to tidy ___.",
+    "options": [
+      "off",
+      "out",
+      "up",
+      "down"
+    ],
+    "answer": "up",
+    "explainUz": "tidy up — tartibga keltirish, yigʻishtirish. Ziyofatdan keyin uyni yigʻishtirishdi."
+  },
+  {
+    "id": "u143-09",
+    "unit": 143,
+    "q": "We took a wrong turn and ___ in a village miles from where we wanted to be.",
+    "options": [
+      "fixed up",
+      "kept up",
+      "ended up",
+      "grew up"
+    ],
+    "answer": "ended up",
+    "explainUz": "end up — oxir-oqibat biror joyga tushib qolmoq (rejalashtirilmagan natija)."
+  },
+  {
+    "id": "u143-10",
+    "unit": 143,
+    "q": "Smoking is really bad for you. You should give it ___.",
+    "options": [
+      "away",
+      "up",
+      "off",
+      "out"
+    ],
+    "answer": "up",
+    "explainUz": "give up — biror odatni tashlash, toʻxtatish. Chekishni tashlash kerak."
+  },
+  {
+    "id": "u143-11",
+    "unit": 143,
+    "q": "Women ___ more than half of the students at this university.",
+    "options": [
+      "end up",
+      "make up",
+      "take up",
+      "set up"
+    ],
+    "answer": "make up",
+    "explainUz": "make up — tashkil etmoq. Talabalarning yarmidan koʻpini ayollar tashkil qiladi."
+  },
+  {
+    "id": "u143-12",
+    "unit": 143,
+    "q": "We waited for Bekzod for an hour, but he never ___.",
+    "options": [
+      "brought up",
+      "turned up",
+      "used up",
+      "cleaned up"
+    ],
+    "answer": "turned up",
+    "explainUz": "turn up — kelmoq, paydo boʻlmoq (= show up). U umuman kelmadi."
+  },
+  {
+    "id": "u144-01",
+    "unit": 144,
+    "q": "Please don't ___ the subject of money at dinner. It always causes arguments.",
+    "options": [
+      "bring up",
+      "come up",
+      "make up",
+      "look up"
+    ],
+    "answer": "bring up",
+    "explainUz": "bring up (a topic) — suhbatda biror mavzuni koʻtarish, ochish."
+  },
+  {
+    "id": "u144-02",
+    "unit": 144,
+    "q": "Did the question of salaries ___ at the meeting yesterday?",
+    "options": [
+      "come up",
+      "bring up",
+      "make up",
+      "do up"
+    ],
+    "answer": "come up",
+    "explainUz": "come up — (mavzu) suhbatda tilga olinmoq. Bu yerda obyekt yoʻq, shuning uchun «come up»."
+  },
+  {
+    "id": "u144-03",
+    "unit": 144,
+    "q": "We need a name for our new café. Can anyone ___ a good idea?",
+    "options": [
+      "come up with",
+      "put up with",
+      "catch up with",
+      "make up"
+    ],
+    "answer": "come up with",
+    "explainUz": "come up with — yangi gʻoya yoki taklif oʻylab topish."
+  },
+  {
+    "id": "u144-04",
+    "unit": 144,
+    "q": "That story about meeting a famous singer isn't true. Rustam made it ___.",
+    "options": [
+      "out",
+      "off",
+      "down",
+      "up"
+    ],
+    "answer": "up",
+    "explainUz": "make up — yolgʻon gapni toʻqib chiqarish. Hikoya rost emas, u oʻylab topgan."
+  },
+  {
+    "id": "u144-05",
+    "unit": 144,
+    "q": "You look miserable. ___! It's not the end of the world.",
+    "options": [
+      "Clear up",
+      "Mix up",
+      "Hold up",
+      "Cheer up"
+    ],
+    "answer": "Cheer up",
+    "explainUz": "cheer up — kayfiyatni koʻtarish, xursand boʻlish. Xafa odamga aytiladi."
+  },
+  {
+    "id": "u144-06",
+    "unit": 144,
+    "q": "I'm saving ___ for a new laptop, so I can't go out much this month.",
+    "options": [
+      "down",
+      "off",
+      "out",
+      "up"
+    ],
+    "answer": "up",
+    "explainUz": "save up for — biror narsa sotib olish uchun pul yigʻish."
+  },
+  {
+    "id": "u144-07",
+    "unit": 144,
+    "q": "It rained all morning, but in the afternoon it cleared ___ and we went to the park.",
+    "options": [
+      "out",
+      "down",
+      "up",
+      "off"
+    ],
+    "answer": "up",
+    "explainUz": "clear up — (ob-havo) ochilmoq, yaxshilanmoq."
+  },
+  {
+    "id": "u144-08",
+    "unit": 144,
+    "q": "After five years together, Aziz and Nodira have split ___.",
+    "options": [
+      "out",
+      "away",
+      "up",
+      "off"
+    ],
+    "answer": "up",
+    "explainUz": "split up (= break up) — ajrashmoq, munosabatni tugatmoq."
+  },
+  {
+    "id": "u144-09",
+    "unit": 144,
+    "q": "Sorry I'm late. I was held ___ in traffic for forty minutes.",
+    "options": [
+      "down",
+      "out",
+      "up",
+      "off"
+    ],
+    "answer": "up",
+    "explainUz": "hold up — kechiktirmoq, ushlab qolmoq. Tirbandlik sababli kechikkan."
+  },
+  {
+    "id": "u144-10",
+    "unit": 144,
+    "q": "It's windy outside. Do ___ your jacket before you go.",
+    "options": [
+      "off",
+      "up",
+      "on",
+      "in"
+    ],
+    "answer": "up",
+    "explainUz": "do up (a coat, buttons) — tugmalarni qadash, kurtkani yopish."
+  },
+  {
+    "id": "u144-11",
+    "unit": 144,
+    "q": "If you don't know what a word means, look it ___ in the dictionary.",
+    "options": [
+      "in",
+      "up",
+      "out",
+      "on"
+    ],
+    "answer": "up",
+    "explainUz": "look up — lugʻat yoki maʼlumotnomadan qidirib topish."
+  },
+  {
+    "id": "u144-12",
+    "unit": 144,
+    "q": "I can't ___ my neighbours' loud music any longer. I'm going to complain.",
+    "options": [
+      "catch up with",
+      "put up with",
+      "keep up with",
+      "come up with"
+    ],
+    "answer": "put up with",
+    "explainUz": "put up with — qiyin vaziyat yoki odamga chidamoq, toqat qilmoq."
+  },
+  {
+    "id": "u145-01",
+    "unit": 145,
+    "q": "I dropped my hat in the river and the current carried it ___. I never saw it again.",
+    "options": [
+      "away",
+      "back",
+      "in",
+      "on"
+    ],
+    "answer": "away",
+    "explainUz": "carry away — olib ketmoq, uzoqlashtirib ketmoq. «away» = joydan uzoqlashish; qayta koʻrmagan."
+  },
+  {
+    "id": "u145-02",
+    "unit": 145,
+    "q": "We're going ___ for the weekend, so could you water our plants?",
+    "options": [
+      "away",
+      "back",
+      "in",
+      "up"
+    ],
+    "answer": "away",
+    "explainUz": "go away — uydan (dam olishga) ketmoq. Shuning uchun gullarni sugʻorishni soʻrayapti."
+  },
+  {
+    "id": "u145-03",
+    "unit": 145,
+    "q": "I'm just going to the shop. I'll be ___ in ten minutes.",
+    "options": [
+      "back",
+      "away",
+      "off",
+      "out"
+    ],
+    "answer": "back",
+    "explainUz": "be back — qaytib kelmoq. Oʻn daqiqada qaytaman, demoqda."
+  },
+  {
+    "id": "u145-04",
+    "unit": 145,
+    "q": "Can I borrow your umbrella? I'll give it ___ tomorrow.",
+    "options": [
+      "away",
+      "off",
+      "up",
+      "back"
+    ],
+    "answer": "back",
+    "explainUz": "give back — qarzga olingan narsani qaytarib berish."
+  },
+  {
+    "id": "u145-05",
+    "unit": 145,
+    "q": "When you've finished with the scissors, please put them ___ where you found them.",
+    "options": [
+      "off",
+      "up",
+      "out",
+      "back"
+    ],
+    "answer": "back",
+    "explainUz": "put back — narsani oldingi joyiga qaytarib qoʻyish. «where you found them» — topgan joyiga."
+  },
+  {
+    "id": "u145-06",
+    "unit": 145,
+    "q": "The police chased the robbers, but they got ___.",
+    "options": [
+      "back",
+      "up",
+      "in",
+      "away"
+    ],
+    "answer": "away",
+    "explainUz": "get away — qochib qutulmoq. Politsiya quvdi, lekin ular qochib ketdi."
+  },
+  {
+    "id": "u145-07",
+    "unit": 145,
+    "q": "He copied his friend's homework and got away ___ it. The teacher didn't notice.",
+    "options": [
+      "of",
+      "for",
+      "with",
+      "from"
+    ],
+    "answer": "with",
+    "explainUz": "get away with something — yomon ishni qilib, jazosiz qolmoq."
+  },
+  {
+    "id": "u145-08",
+    "unit": 145,
+    "q": "Keep ___ from that dog. It sometimes bites.",
+    "options": [
+      "on",
+      "in",
+      "away",
+      "up"
+    ],
+    "answer": "away",
+    "explainUz": "keep away from — biror narsaga yaqinlashmaslik. It tishlashi mumkin."
+  },
+  {
+    "id": "u145-09",
+    "unit": 145,
+    "q": "Rano didn't sell her old clothes. She gave them ___ to a charity.",
+    "options": [
+      "off",
+      "up",
+      "away",
+      "back"
+    ],
+    "answer": "away",
+    "explainUz": "give away — kerak boʻlmagan narsani tekinga berib yuborish."
+  },
+  {
+    "id": "u145-10",
+    "unit": 145,
+    "q": "Don't throw ___ those cardboard boxes. We might need them when we move.",
+    "options": [
+      "up",
+      "away",
+      "back",
+      "off"
+    ],
+    "answer": "away",
+    "explainUz": "throw away — axlatga tashlab yuborish. Qutilar kerak boʻlishi mumkin, tashlama."
+  },
+  {
+    "id": "u145-11",
+    "unit": 145,
+    "q": "I'm in a meeting right now. Can I call you ___ in an hour?",
+    "options": [
+      "out",
+      "back",
+      "away",
+      "off"
+    ],
+    "answer": "back",
+    "explainUz": "call back — qayta qoʻngʻiroq qilish, javob qoʻngʻirogʻi."
+  },
+  {
+    "id": "u145-12",
+    "unit": 145,
+    "q": "Thanks for lending me the money. I'll pay you ___ on Friday.",
+    "options": [
+      "out",
+      "back",
+      "away",
+      "off"
+    ],
+    "answer": "back",
+    "explainUz": "pay somebody back — qarzni qaytarish. Pulni juma kuni qaytaraman."
+  }
+]

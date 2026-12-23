@@ -1,0 +1,2930 @@
+[
+  {
+    "id": "u019-01",
+    "unit": 19,
+    "q": "We ___ dinner with the Karimovs on Friday — they invited us last week.",
+    "options": [
+      "have",
+      "had",
+      "will have had",
+      "are having"
+    ],
+    "answer": "are having",
+    "explainUz": "Kelishib qoʻyilgan shaxsiy reja (arrangement) uchun present continuous ishlatiladi, present simple emas."
+  },
+  {
+    "id": "u019-02",
+    "unit": 19,
+    "q": "According to the timetable, the last bus ___ the station at 11.40 every night.",
+    "options": [
+      "is leaving",
+      "will be leaving",
+      "leaves",
+      "left"
+    ],
+    "answer": "leaves",
+    "explainUz": "Jadval boʻyicha muntazam boʻladigan ishlar (timetable) uchun present simple ishlatiladi."
+  },
+  {
+    "id": "u019-03",
+    "unit": 19,
+    "q": "What time ___ the film start tonight? I don't want to miss the beginning.",
+    "options": [
+      "is",
+      "does",
+      "will have",
+      "did"
+    ],
+    "answer": "does",
+    "explainUz": "Film, poyezd kabi jadvaldagi voqealar haqida soʻraganda present simple: What time does it start?"
+  },
+  {
+    "id": "u019-04",
+    "unit": 19,
+    "q": "— Are you free on Thursday evening? — No, sorry, I ___ my brother move into his new flat.",
+    "options": [
+      "'m helping",
+      "help",
+      "helped",
+      "have helped"
+    ],
+    "answer": "'m helping",
+    "explainUz": "Oldindan kelishilgan aniq reja — present continuous (I'm doing)."
+  },
+  {
+    "id": "u019-05",
+    "unit": 19,
+    "q": "The conference ___ on 3 May and finishes two days later.",
+    "options": [
+      "is beginning",
+      "was beginning",
+      "has begun",
+      "begins"
+    ],
+    "answer": "begins",
+    "explainUz": "Rasmiy dastur va jadvallar (programme) uchun present simple ishlatiladi; 'finishes' ham shuni koʻrsatadi."
+  },
+  {
+    "id": "u019-06",
+    "unit": 19,
+    "q": "Lola ___ to Spain next month. She's got a job in Madrid and the flat is all arranged.",
+    "options": [
+      "moves",
+      "has moved",
+      "is moving",
+      "moved"
+    ],
+    "answer": "is moving",
+    "explainUz": "Hammasi kelishilgan shaxsiy reja — present continuous; present simple faqat jadvallar uchun."
+  },
+  {
+    "id": "u019-07",
+    "unit": 19,
+    "q": "___ out tonight? I can lend you my car if you need it.",
+    "options": [
+      "Do you go",
+      "Are you going",
+      "Did you go",
+      "Have you gone"
+    ],
+    "answer": "Are you going",
+    "explainUz": "Kelajakdagi reja haqida soʻraganda present continuous ishlatiladi: Are you going out tonight?"
+  },
+  {
+    "id": "u019-08",
+    "unit": 19,
+    "q": "The ferry ___ every two hours, so if we miss this one we'll have to wait.",
+    "options": [
+      "goes",
+      "is going",
+      "went",
+      "has gone"
+    ],
+    "answer": "goes",
+    "explainUz": "Muntazam jadval (every two hours) — present simple."
+  },
+  {
+    "id": "u019-09",
+    "unit": 19,
+    "q": "I ___ to the dentist on Tuesday afternoon — I made the appointment this morning.",
+    "options": [
+      "go",
+      "went",
+      "have gone",
+      "'m going"
+    ],
+    "answer": "'m going",
+    "explainUz": "Uchrashuv belgilangan (appointment) — bu arrangement, shuning uchun present continuous."
+  },
+  {
+    "id": "u019-10",
+    "unit": 19,
+    "q": "Sorry, I can't meet you at lunchtime. I ___ a client at one o'clock.",
+    "options": [
+      "meet",
+      "met",
+      "'m meeting",
+      "'ve met"
+    ],
+    "answer": "'m meeting",
+    "explainUz": "Belgilangan uchrashuv kabi shaxsiy rejalar uchun present continuous ishlatiladi."
+  },
+  {
+    "id": "u019-11",
+    "unit": 19,
+    "q": "The museum ___ at 9 a.m. on weekdays, so we can go there first thing tomorrow.",
+    "options": [
+      "is opening",
+      "opens",
+      "opened",
+      "will have opened"
+    ],
+    "answer": "opens",
+    "explainUz": "Ish vaqti, jadval (on weekdays) — present simple bilan ifodalanadi, hatto ertangi kun haqida gapirsak ham."
+  },
+  {
+    "id": "u019-12",
+    "unit": 19,
+    "q": "Tom ___ football with his colleagues after work tomorrow — they booked the pitch yesterday.",
+    "options": [
+      "is playing",
+      "plays",
+      "played",
+      "has played"
+    ],
+    "answer": "is playing",
+    "explainUz": "Maydon band qilingan — kelishilgan reja, shuning uchun present continuous."
+  },
+  {
+    "id": "u020-01",
+    "unit": 20,
+    "q": "I ___ a new laptop next month. I've been saving up for it since the summer.",
+    "options": [
+      "'ll buy",
+      "buy",
+      "bought",
+      "'m going to buy"
+    ],
+    "answer": "'m going to buy",
+    "explainUz": "Oldindan qaror qilingan niyat uchun going to ishlatiladi; will esa gapirish paytida qaror qilinganda."
+  },
+  {
+    "id": "u020-02",
+    "unit": 20,
+    "q": "Look at those dark clouds! It ___ rain.",
+    "options": [
+      "will have",
+      "rains",
+      "'s going to",
+      "is raining to"
+    ],
+    "answer": "'s going to",
+    "explainUz": "Hozirgi belgiga (qora bulutlar) qarab bashorat qilganda going to ishlatiladi."
+  },
+  {
+    "id": "u020-03",
+    "unit": 20,
+    "q": "I ___ phone you last night, but I fell asleep on the sofa.",
+    "options": [
+      "am going to",
+      "was going to",
+      "will",
+      "going to"
+    ],
+    "answer": "was going to",
+    "explainUz": "Oʻtmishda niyat qilingan, lekin bajarilmagan ish uchun was/were going to ishlatiladi."
+  },
+  {
+    "id": "u020-04",
+    "unit": 20,
+    "q": "— Why have you bought so much flour? — I ___ make bread for the whole family.",
+    "options": [
+      "'m going to",
+      "'ll",
+      "was going to",
+      "have"
+    ],
+    "answer": "'m going to",
+    "explainUz": "Un oldindan sotib olingan — demak qaror avval qilingan, shuning uchun going to."
+  },
+  {
+    "id": "u020-05",
+    "unit": 20,
+    "q": "Be careful! That glass ___ fall off the edge of the table.",
+    "options": [
+      "is falling to",
+      "goes to",
+      "was going to",
+      "is going to"
+    ],
+    "answer": "is going to",
+    "explainUz": "Hozirgi holatdan aniq koʻrinib turgan voqea uchun going to ishlatiladi."
+  },
+  {
+    "id": "u020-06",
+    "unit": 20,
+    "q": "I thought the exam ___ be difficult, but it was actually quite easy.",
+    "options": [
+      "is going to",
+      "will",
+      "was going to",
+      "has been going to"
+    ],
+    "answer": "was going to",
+    "explainUz": "Oʻtmishda kutilgan, lekin boshqacha boʻlib chiqqan narsa uchun was going to ishlatiladi."
+  },
+  {
+    "id": "u020-07",
+    "unit": 20,
+    "q": "— Have you decided what to do with the old car? — Yes, we ___ sell it.",
+    "options": [
+      "'ll",
+      "'re going to",
+      "sold",
+      "have been selling"
+    ],
+    "answer": "'re going to",
+    "explainUz": "Qaror allaqachon qabul qilingan (decided) — niyat uchun going to."
+  },
+  {
+    "id": "u020-08",
+    "unit": 20,
+    "q": "Aziz ___ study medicine at university — he made up his mind years ago.",
+    "options": [
+      "is going to",
+      "will have",
+      "goes to",
+      "was going"
+    ],
+    "answer": "is going to",
+    "explainUz": "Koʻp oldin qilingan qaror — going to bilan ifodalanadi."
+  },
+  {
+    "id": "u020-09",
+    "unit": 20,
+    "q": "Oh no, I've left my wallet at home! What ___ do?",
+    "options": [
+      "I am going to",
+      "do I going to",
+      "I'm going",
+      "am I going to"
+    ],
+    "answer": "am I going to",
+    "explainUz": "Savol shaklida going to: am/is/are + ega + going to."
+  },
+  {
+    "id": "u020-10",
+    "unit": 20,
+    "q": "Hurry up! We ___ miss the beginning of the concert.",
+    "options": [
+      "were going to",
+      "go to",
+      "'re going to",
+      "'ve been going to"
+    ],
+    "answer": "'re going to",
+    "explainUz": "Hozirgi vaziyatga (kech qolyapmiz) asoslangan bashorat — going to."
+  },
+  {
+    "id": "u020-11",
+    "unit": 20,
+    "q": "Nodira ___ travel to Japan last year, but she couldn't get a visa.",
+    "options": [
+      "is going to",
+      "was going to",
+      "goes to",
+      "will"
+    ],
+    "answer": "was going to",
+    "explainUz": "Oʻtgan yilgi reja amalga oshmagan — was going to."
+  },
+  {
+    "id": "u020-12",
+    "unit": 20,
+    "q": "— Are you ___ apply for that job? — I'm not sure yet; I need to think about it.",
+    "options": [
+      "going to",
+      "go to",
+      "will",
+      "going"
+    ],
+    "answer": "going to",
+    "explainUz": "Niyat haqida savol: Are you going to + fe'l."
+  },
+  {
+    "id": "u021-01",
+    "unit": 21,
+    "q": "— The phone's ringing. — OK, I ___ it.",
+    "options": [
+      "get",
+      "got",
+      "'ve got",
+      "'ll get"
+    ],
+    "answer": "'ll get",
+    "explainUz": "Gapirish paytida qilingan qaror uchun will (I'll) ishlatiladi."
+  },
+  {
+    "id": "u021-02",
+    "unit": 21,
+    "q": "— I'm really thirsty. — Are you? I ___ you a glass of water.",
+    "options": [
+      "bring",
+      "brought",
+      "'ll bring",
+      "'m bringing"
+    ],
+    "answer": "'ll bring",
+    "explainUz": "Shu zahoti taklif qilish / qaror qilish — I'll."
+  },
+  {
+    "id": "u021-03",
+    "unit": 21,
+    "q": "Thanks for lending me the money. I ___ you back on Friday, I promise.",
+    "options": [
+      "pay",
+      "'ll pay",
+      "paid",
+      "'ve paid"
+    ],
+    "answer": "'ll pay",
+    "explainUz": "Va'da berganda will ishlatiladi: I'll pay you back."
+  },
+  {
+    "id": "u021-04",
+    "unit": 21,
+    "q": "The door ___ open — I think it's locked.",
+    "options": [
+      "won't",
+      "shan't",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "won't",
+    "explainUz": "Narsa yoki odam biror ishni qilishni 'rad etsa' won't ishlatiladi."
+  },
+  {
+    "id": "u021-05",
+    "unit": 21,
+    "q": "___ I open the window? It's very hot in here.",
+    "options": [
+      "Will",
+      "Do",
+      "Am",
+      "Shall"
+    ],
+    "answer": "Shall",
+    "explainUz": "Taklif qilganda (offer) Shall I...? ishlatiladi."
+  },
+  {
+    "id": "u021-06",
+    "unit": 21,
+    "q": "Where ___ we go for lunch? Have you got any ideas?",
+    "options": [
+      "will",
+      "have",
+      "shall",
+      "would"
+    ],
+    "answer": "shall",
+    "explainUz": "Fikr soʻrab taklif qilganda Shall we...? ishlatiladi."
+  },
+  {
+    "id": "u021-07",
+    "unit": 21,
+    "q": "___ you do me a favour and post this letter on your way to work?",
+    "options": [
+      "Shall",
+      "Will",
+      "Are",
+      "Do"
+    ],
+    "answer": "Will",
+    "explainUz": "Biror kishidan iltimos qilganda Will you...? ishlatiladi."
+  },
+  {
+    "id": "u021-08",
+    "unit": 21,
+    "q": "— What would you like to drink? — I ___ an orange juice, please.",
+    "options": [
+      "'ll have",
+      "have",
+      "had",
+      "'ve had"
+    ],
+    "answer": "'ll have",
+    "explainUz": "Shu paytda tanlov qilganda (buyurtma) I'll have ishlatiladi."
+  },
+  {
+    "id": "u021-09",
+    "unit": 21,
+    "q": "I can't meet you tomorrow; I ___ my cousin at the airport — it's been arranged for weeks.",
+    "options": [
+      "'ll meet",
+      "meet",
+      "met",
+      "'m meeting"
+    ],
+    "answer": "'m meeting",
+    "explainUz": "Oldindan kelishilgan ish uchun will emas, present continuous ishlatiladi."
+  },
+  {
+    "id": "u021-10",
+    "unit": 21,
+    "q": "I ___ tell anyone your secret, I promise.",
+    "options": [
+      "don't",
+      "'m not",
+      "won't",
+      "didn't"
+    ],
+    "answer": "won't",
+    "explainUz": "Inkor va'da — won't (will not)."
+  },
+  {
+    "id": "u021-11",
+    "unit": 21,
+    "q": "I've asked him three times, but he ___ tell me where he was last night.",
+    "options": [
+      "isn't",
+      "won't",
+      "mustn't",
+      "shall"
+    ],
+    "answer": "won't",
+    "explainUz": "Biror ishni qilishni xohlamaslik, rad etish — won't."
+  },
+  {
+    "id": "u021-12",
+    "unit": 21,
+    "q": "— Can you help me with these boxes? — Of course I ___ .",
+    "options": [
+      "will",
+      "shall",
+      "do",
+      "am"
+    ],
+    "answer": "will",
+    "explainUz": "Rozilik bildirganda will ishlatiladi: Of course I will."
+  },
+  {
+    "id": "u022-01",
+    "unit": 22,
+    "q": "I think Dilnoza ___ the competition — she's the best player in the team.",
+    "options": [
+      "wins",
+      "is winning",
+      "won",
+      "will win"
+    ],
+    "answer": "will win",
+    "explainUz": "I think bilan fikr/bashorat bildirganda will ishlatiladi."
+  },
+  {
+    "id": "u022-02",
+    "unit": 22,
+    "q": "Don't worry about the exam. I'm sure you ___ fine.",
+    "options": [
+      "are",
+      "were",
+      "'ll be",
+      "'re being"
+    ],
+    "answer": "'ll be",
+    "explainUz": "I'm sure dan keyin kelajak haqidagi ishonch — will."
+  },
+  {
+    "id": "u022-03",
+    "unit": 22,
+    "q": "Do you think it ___ snow tomorrow?",
+    "options": [
+      "does",
+      "will",
+      "is",
+      "has"
+    ],
+    "answer": "will",
+    "explainUz": "Do you think...? savolida kelajak bashorati uchun will ishlatiladi."
+  },
+  {
+    "id": "u022-04",
+    "unit": 22,
+    "q": "I ___ probably be home late tonight, so don't wait for me.",
+    "options": [
+      "'ll",
+      "'m",
+      "have",
+      "do"
+    ],
+    "answer": "'ll",
+    "explainUz": "probably bilan kelajak — will probably: I'll probably be late."
+  },
+  {
+    "id": "u022-05",
+    "unit": 22,
+    "q": "Next year Rustam ___ thirty, so we're planning a big party.",
+    "options": [
+      "is being",
+      "be",
+      "has been",
+      "will be"
+    ],
+    "answer": "will be",
+    "explainUz": "Kelajakdagi fakt (yosh) uchun will be ishlatiladi."
+  },
+  {
+    "id": "u022-06",
+    "unit": 22,
+    "q": "I don't think the shop ___ open on Sunday morning.",
+    "options": [
+      "is being",
+      "be",
+      "will be",
+      "was"
+    ],
+    "answer": "will be",
+    "explainUz": "I don't think + will — kelajak haqida fikr."
+  },
+  {
+    "id": "u022-07",
+    "unit": 22,
+    "q": "I wonder what ___ in the next ten years.",
+    "options": [
+      "happens",
+      "will happen",
+      "is happening",
+      "happened"
+    ],
+    "answer": "will happen",
+    "explainUz": "I wonder dan keyin kelajak haqida taxmin — will."
+  },
+  {
+    "id": "u022-08",
+    "unit": 22,
+    "q": "— Where are you going for your holiday? — We ___ to Samarkand; we've booked the hotel.",
+    "options": [
+      "'re going",
+      "'ll go",
+      "go",
+      "went"
+    ],
+    "answer": "'re going",
+    "explainUz": "Kelishilgan reja uchun will emas, present continuous ishlatiladi."
+  },
+  {
+    "id": "u022-09",
+    "unit": 22,
+    "q": "Nobody knows what the weather will be like, but it probably ___ rain.",
+    "options": [
+      "isn't",
+      "doesn't",
+      "not",
+      "won't"
+    ],
+    "answer": "won't",
+    "explainUz": "Inkor bashoratda probably won't tartibi ishlatiladi."
+  },
+  {
+    "id": "u022-10",
+    "unit": 22,
+    "q": "I'm sure your parents ___ the present you've chosen for them.",
+    "options": [
+      "are loving",
+      "loved",
+      "will love",
+      "have loved"
+    ],
+    "answer": "will love",
+    "explainUz": "I'm sure bilan kelajakdagi natijani bashorat qilish — will."
+  },
+  {
+    "id": "u022-11",
+    "unit": 22,
+    "q": "— I'm worried about the job interview. — Don't be — I'm sure it ___ well.",
+    "options": [
+      "goes",
+      "will go",
+      "went",
+      "is going"
+    ],
+    "answer": "will go",
+    "explainUz": "Kelajak haqida ishonch bildirish — will."
+  },
+  {
+    "id": "u022-12",
+    "unit": 22,
+    "q": "In my opinion, ten years from now most people ___ electric cars.",
+    "options": [
+      "will drive",
+      "are driving",
+      "drove",
+      "have driven"
+    ],
+    "answer": "will drive",
+    "explainUz": "Shaxsiy fikr (in my opinion) asosidagi kelajak bashorati — will."
+  },
+  {
+    "id": "u023-01",
+    "unit": 23,
+    "q": "— We've run out of bread. — Have we? I ___ some when I go out.",
+    "options": [
+      "'m going to get",
+      "'ll get"
+    ],
+    "answer": "'ll get",
+    "explainUz": "Hozir bilib, shu zahoti qaror qilindi — will."
+  },
+  {
+    "id": "u023-02",
+    "unit": 23,
+    "q": "— Why are you putting on your coat? — I ___ some bread; we've run out.",
+    "options": [
+      "'m going to buy",
+      "'ll buy"
+    ],
+    "answer": "'m going to buy",
+    "explainUz": "Qaror avvaldan qilingan (palto kiyyapti) — going to."
+  },
+  {
+    "id": "u023-03",
+    "unit": 23,
+    "q": "— Did you remember to call the plumber? — Oh no, I forgot. I ___ him now.",
+    "options": [
+      "'m going to call",
+      "'ll call"
+    ],
+    "answer": "'ll call",
+    "explainUz": "Esladi va shu paytda qaror qildi — will."
+  },
+  {
+    "id": "u023-04",
+    "unit": 23,
+    "q": "I've already decided: I ___ for that job in Bukhara.",
+    "options": [
+      "'m going to apply",
+      "'ll apply"
+    ],
+    "answer": "'m going to apply",
+    "explainUz": "Already decided — oldindan qilingan qaror, going to."
+  },
+  {
+    "id": "u023-05",
+    "unit": 23,
+    "q": "The car in front is braking very hard — it ___ hit the lorry!",
+    "options": [
+      "will",
+      "'s going to"
+    ],
+    "answer": "'s going to",
+    "explainUz": "Hozir koʻrinib turgan belgi asosida boʻladigan voqea — going to."
+  },
+  {
+    "id": "u023-06",
+    "unit": 23,
+    "q": "— Sherzod's coming to dinner tonight. — Is he? I didn't know. I ___ a cake, then.",
+    "options": [
+      "'ll make",
+      "'m going to make"
+    ],
+    "answer": "'ll make",
+    "explainUz": "Yangi ma'lumotga javoban shu zahoti qaror — will."
+  },
+  {
+    "id": "u023-07",
+    "unit": 23,
+    "q": "— Why are you buying so many eggs? — I ___ a cake for Sherzod's birthday.",
+    "options": [
+      "'ll make",
+      "'m going to make"
+    ],
+    "answer": "'m going to make",
+    "explainUz": "Tuxum allaqachon sotib olinmoqda — reja avvaldan bor, going to."
+  },
+  {
+    "id": "u023-08",
+    "unit": 23,
+    "q": "— This box is very heavy. — Give it to me; I ___ it for you.",
+    "options": [
+      "'ll carry",
+      "'m going to carry"
+    ],
+    "answer": "'ll carry",
+    "explainUz": "Yordam taklifi, shu paytda qaror — will."
+  },
+  {
+    "id": "u023-09",
+    "unit": 23,
+    "q": "Gulnora has bought a lot of yellow paint. She ___ the kitchen.",
+    "options": [
+      "'ll paint",
+      "'s going to paint"
+    ],
+    "answer": "'s going to paint",
+    "explainUz": "Boʻyoq sotib olingan — niyat avvaldan bor, going to."
+  },
+  {
+    "id": "u023-10",
+    "unit": 23,
+    "q": "I feel terrible. I think I ___ be sick.",
+    "options": [
+      "'m going to",
+      "'ll"
+    ],
+    "answer": "'m going to",
+    "explainUz": "Hozirgi his-tuygʻuga asoslangan, yaqin boʻladigan narsa — going to."
+  },
+  {
+    "id": "u023-11",
+    "unit": 23,
+    "q": "— Is Bekzod coming to the cinema with us? — No, he ___ his grandmother in hospital this evening; he told me yesterday.",
+    "options": [
+      "'ll visit",
+      "'s going to visit"
+    ],
+    "answer": "'s going to visit",
+    "explainUz": "Kecha aytgan — reja avvaldan qilingan, going to."
+  },
+  {
+    "id": "u023-12",
+    "unit": 23,
+    "q": "— What do you want to eat? — Hmm, let me see… I ___ the soup.",
+    "options": [
+      "'ll have",
+      "'m going to have"
+    ],
+    "answer": "'ll have",
+    "explainUz": "Menyuga qarab shu paytda tanlash — will."
+  },
+  {
+    "id": "u024-01",
+    "unit": 24,
+    "q": "Don't phone me between 7 and 8 — we ___ dinner then.",
+    "options": [
+      "'ll have",
+      "have",
+      "'ll have had",
+      "'ll be having"
+    ],
+    "answer": "'ll be having",
+    "explainUz": "Kelajakda ma'lum vaqtda davom etayotgan ish uchun will be doing ishlatiladi."
+  },
+  {
+    "id": "u024-02",
+    "unit": 24,
+    "q": "By the time you get home, I ___ all the cleaning.",
+    "options": [
+      "'ll be doing",
+      "do",
+      "'ll have done",
+      "did"
+    ],
+    "answer": "'ll have done",
+    "explainUz": "Kelajakdagi ma'lum vaqtgacha tugagan ish — will have done."
+  },
+  {
+    "id": "u024-03",
+    "unit": 24,
+    "q": "This time next week, we ___ on a beach in Turkey.",
+    "options": [
+      "'ll have lain",
+      "'ll be lying",
+      "lie",
+      "'re lying"
+    ],
+    "answer": "'ll be lying",
+    "explainUz": "This time next week — oʻsha paytda jarayonda boʻladigan ish, will be doing."
+  },
+  {
+    "id": "u024-04",
+    "unit": 24,
+    "q": "By next June, Rano ___ at the bank for ten years.",
+    "options": [
+      "will have worked",
+      "will be working",
+      "works",
+      "has worked"
+    ],
+    "answer": "will have worked",
+    "explainUz": "By + kelajak vaqt: oʻsha paytgacha qancha davom etgani — will have done."
+  },
+  {
+    "id": "u024-05",
+    "unit": 24,
+    "q": "___ the car tomorrow? If not, I'd like to borrow it.",
+    "options": [
+      "Will you have used",
+      "Do you use",
+      "Did you use",
+      "Will you be using"
+    ],
+    "answer": "Will you be using",
+    "explainUz": "Birovning rejasini xushmuomala soʻrash uchun Will you be -ing...? ishlatiladi."
+  },
+  {
+    "id": "u024-06",
+    "unit": 24,
+    "q": "If we arrive at 8.20, the film ___ — it starts at 8.",
+    "options": [
+      "will already start",
+      "already starts",
+      "will already have started",
+      "will be starting already"
+    ],
+    "answer": "will already have started",
+    "explainUz": "Biz kelguncha film boshlanib boʻlgan boʻladi — will have done."
+  },
+  {
+    "id": "u024-07",
+    "unit": 24,
+    "q": "I ___ Malika at the meeting tomorrow, so I can give her your message.",
+    "options": [
+      "'ll have seen",
+      "'ll be seeing",
+      "see",
+      "saw"
+    ],
+    "answer": "'ll be seeing",
+    "explainUz": "Odatdagi tartibda boʻladigan kelajak ish uchun will be doing ishlatiladi."
+  },
+  {
+    "id": "u024-08",
+    "unit": 24,
+    "q": "In two hours' time, the plane ___ over the Caspian Sea.",
+    "options": [
+      "will be flying",
+      "will have flown",
+      "flies",
+      "has flown"
+    ],
+    "answer": "will be flying",
+    "explainUz": "Kelajakdagi ma'lum paytda davom etayotgan harakat — will be doing."
+  },
+  {
+    "id": "u024-09",
+    "unit": 24,
+    "q": "Our guests are arriving at six; I hope I ___ the soup by then.",
+    "options": [
+      "'ll be making",
+      "make",
+      "'m making",
+      "'ll have made"
+    ],
+    "answer": "'ll have made",
+    "explainUz": "By then — oʻsha vaqtgacha tugagan boʻlishi kerak, will have done."
+  },
+  {
+    "id": "u024-10",
+    "unit": 24,
+    "q": "Call me at about ten — I ___ to bed by then.",
+    "options": [
+      "won't go",
+      "don't go",
+      "won't have gone",
+      "didn't go"
+    ],
+    "answer": "won't have gone",
+    "explainUz": "Soat 10 gacha hali yotmagan boʻlaman — inkor will have done: won't have gone."
+  },
+  {
+    "id": "u024-11",
+    "unit": 24,
+    "q": "At five o'clock I'll still ___, so I can't meet you at the station.",
+    "options": [
+      "have worked",
+      "be working",
+      "work",
+      "working"
+    ],
+    "answer": "be working",
+    "explainUz": "Oʻsha paytda hali ham davom etadigan ish — will be doing."
+  },
+  {
+    "id": "u024-12",
+    "unit": 24,
+    "q": "By the end of this year, I ___ over two hundred books in English.",
+    "options": [
+      "will have read",
+      "will be reading",
+      "read",
+      "am reading"
+    ],
+    "answer": "will have read",
+    "explainUz": "Yil oxirigacha yakunlangan natija — will have done."
+  },
+  {
+    "id": "u025-01",
+    "unit": 25,
+    "q": "I'll phone you when I ___ at the hotel.",
+    "options": [
+      "will arrive",
+      "arrived",
+      "would arrive",
+      "arrive"
+    ],
+    "answer": "arrive",
+    "explainUz": "when, as soon as kabi vaqt bogʻlovchilaridan keyin kelajak uchun present simple ishlatiladi, will emas."
+  },
+  {
+    "id": "u025-02",
+    "unit": 25,
+    "q": "Wait here until I ___ back.",
+    "options": [
+      "will come",
+      "came",
+      "come",
+      "would come"
+    ],
+    "answer": "come",
+    "explainUz": "until dan keyin kelajak ma'nosida present simple ishlatiladi."
+  },
+  {
+    "id": "u025-03",
+    "unit": 25,
+    "q": "When you ___ reading this book, can you lend it to me?",
+    "options": [
+      "'ll finish",
+      "'ve finished",
+      "'ll have finished",
+      "finished"
+    ],
+    "answer": "'ve finished",
+    "explainUz": "Bir ish tugagandan keyin ikkinchisi boʻlishini koʻrsatish uchun when + present perfect ishlatiladi."
+  },
+  {
+    "id": "u025-04",
+    "unit": 25,
+    "q": "We'll go out as soon as it ___ raining.",
+    "options": [
+      "stops",
+      "will stop",
+      "stopped",
+      "is stopping"
+    ],
+    "answer": "stops",
+    "explainUz": "as soon as dan keyin kelajak uchun present simple."
+  },
+  {
+    "id": "u025-05",
+    "unit": 25,
+    "q": "If it ___ fine tomorrow, we'll have a barbecue in the garden.",
+    "options": [
+      "will be",
+      "would be",
+      "was",
+      "is"
+    ],
+    "answer": "is",
+    "explainUz": "if dan keyin kelajak ma'nosida present simple ishlatiladi."
+  },
+  {
+    "id": "u025-06",
+    "unit": 25,
+    "q": "— I'm going shopping later. — ___ you go, can you buy some milk?",
+    "options": [
+      "When",
+      "If"
+    ],
+    "answer": "When",
+    "explainUz": "Albatta boʻladigan ish uchun when, ehtimoliy ish uchun if ishlatiladi; u borishi aniq."
+  },
+  {
+    "id": "u025-07",
+    "unit": 25,
+    "q": "___ I don't feel better tomorrow, I'll go to the doctor.",
+    "options": [
+      "When",
+      "If"
+    ],
+    "answer": "If",
+    "explainUz": "Boʻlishi noaniq holat uchun if ishlatiladi."
+  },
+  {
+    "id": "u025-08",
+    "unit": 25,
+    "q": "Before you ___ the house, check that all the windows are closed.",
+    "options": [
+      "leave",
+      "will leave",
+      "left",
+      "are going to leave"
+    ],
+    "answer": "leave",
+    "explainUz": "before dan keyin kelajak ma'nosida present simple."
+  },
+  {
+    "id": "u025-09",
+    "unit": 25,
+    "q": "After I ___ my exams, I'm going to sleep for a whole week.",
+    "options": [
+      "'ll do",
+      "'ll have done",
+      "did",
+      "'ve done"
+    ],
+    "answer": "'ve done",
+    "explainUz": "after + present perfect birinchi ish tugashini ta'kidlaydi; will ishlatilmaydi."
+  },
+  {
+    "id": "u025-10",
+    "unit": 25,
+    "q": "Don't worry ___ I'm late tonight — I might have to stay at work.",
+    "options": [
+      "if",
+      "when"
+    ],
+    "answer": "if",
+    "explainUz": "Kech qolish faqat ehtimol (might) — shuning uchun if."
+  },
+  {
+    "id": "u025-11",
+    "unit": 25,
+    "q": "I'll lend you this novel once I ___ it myself.",
+    "options": [
+      "'ll read",
+      "'ve read",
+      "'ll have read",
+      "would read"
+    ],
+    "answer": "'ve read",
+    "explainUz": "once (= as soon as) dan keyin tugallangan ish uchun present perfect, will emas."
+  },
+  {
+    "id": "u025-12",
+    "unit": 25,
+    "q": "I'll look after your cat while you ___ away.",
+    "options": [
+      "'re",
+      "'ll be",
+      "were",
+      "would be"
+    ],
+    "answer": "'re",
+    "explainUz": "while dan keyin kelajak ma'nosida present simple ishlatiladi."
+  },
+  {
+    "id": "u026-01",
+    "unit": 26,
+    "q": "I haven't ___ sleep well since I moved to this noisy street.",
+    "options": [
+      "could",
+      "can",
+      "be able",
+      "been able to"
+    ],
+    "answer": "been able to",
+    "explainUz": "can ning present perfect shakli yoʻq, shuning uchun have been able to ishlatiladi."
+  },
+  {
+    "id": "u026-02",
+    "unit": 26,
+    "q": "She ___ play the piano when she was only five years old.",
+    "options": [
+      "can",
+      "has been able to",
+      "could",
+      "is able"
+    ],
+    "answer": "could",
+    "explainUz": "Oʻtmishdagi umumiy qobiliyat uchun could ishlatiladi."
+  },
+  {
+    "id": "u026-03",
+    "unit": 26,
+    "q": "The fire spread quickly, but everyone ___ escape from the building.",
+    "options": [
+      "could",
+      "was able to",
+      "can",
+      "is able to"
+    ],
+    "answer": "was able to",
+    "explainUz": "Oʻtmishdagi aniq bir vaziyatda uddalangan ish uchun was able to (managed to), could emas."
+  },
+  {
+    "id": "u026-04",
+    "unit": 26,
+    "q": "I'd like to ___ speak Chinese one day.",
+    "options": [
+      "be able to",
+      "can",
+      "could",
+      "been able to"
+    ],
+    "answer": "be able to",
+    "explainUz": "to dan keyin can ishlatib boʻlmaydi — be able to kerak."
+  },
+  {
+    "id": "u026-05",
+    "unit": 26,
+    "q": "I looked everywhere, but I ___ find my keys.",
+    "options": [
+      "can't",
+      "am not able",
+      "wasn't able",
+      "couldn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "Inkor shaklda couldn't aniq vaziyat uchun ham ishlatiladi; gap oʻtgan zamonda."
+  },
+  {
+    "id": "u026-06",
+    "unit": 26,
+    "q": "You ___ see the mountains from our hotel window — it's a lovely view.",
+    "options": [
+      "could have",
+      "are able",
+      "can",
+      "be able to"
+    ],
+    "answer": "can",
+    "explainUz": "Hozirgi imkoniyat uchun can ishlatiladi (see, hear bilan ham)."
+  },
+  {
+    "id": "u026-07",
+    "unit": 26,
+    "q": "If you practise every day, you ___ to swim by the end of the summer.",
+    "options": [
+      "can",
+      "'ll be able",
+      "could",
+      "'re can"
+    ],
+    "answer": "'ll be able",
+    "explainUz": "Kelajak uchun will be able to ishlatiladi; can dan keyin to kelmaydi."
+  },
+  {
+    "id": "u026-08",
+    "unit": 26,
+    "q": "The exam was difficult, but Javohir ___ pass it with a good mark.",
+    "options": [
+      "managed to",
+      "could",
+      "can",
+      "manages"
+    ],
+    "answer": "managed to",
+    "explainUz": "Qiyinchilikka qaramay uddalangan aniq ish — managed to (was able to)."
+  },
+  {
+    "id": "u026-09",
+    "unit": 26,
+    "q": "I ___ hear what the teacher was saying because of the noise outside.",
+    "options": [
+      "can't",
+      "haven't been able",
+      "not could",
+      "couldn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "Oʻtmishda (was saying) qila olmaslik — couldn't."
+  },
+  {
+    "id": "u026-10",
+    "unit": 26,
+    "q": "Will you ___ come to my party on Saturday?",
+    "options": [
+      "can",
+      "could",
+      "be able to",
+      "able"
+    ],
+    "answer": "be able to",
+    "explainUz": "will dan keyin can emas, be able to ishlatiladi."
+  },
+  {
+    "id": "u026-11",
+    "unit": 26,
+    "q": "Nobody ___ answer the last question in yesterday's quiz.",
+    "options": [
+      "can",
+      "could",
+      "has been able",
+      "is able"
+    ],
+    "answer": "could",
+    "explainUz": "Inkor ma'nodagi oʻtmish (nobody) uchun could ishlatish mumkin."
+  },
+  {
+    "id": "u026-12",
+    "unit": 26,
+    "q": "Ask Farrukh to fix your computer — he ___ repair almost anything.",
+    "options": [
+      "can",
+      "could have",
+      "is able",
+      "be able to"
+    ],
+    "answer": "can",
+    "explainUz": "Hozirgi qobiliyat — can."
+  },
+  {
+    "id": "u027-01",
+    "unit": 27,
+    "q": "— What shall we do this evening? — We ___ go to the cinema.",
+    "options": [
+      "could have",
+      "can't",
+      "couldn't",
+      "could"
+    ],
+    "answer": "could",
+    "explainUz": "Taklif berganda could ishlatiladi: We could go..."
+  },
+  {
+    "id": "u027-02",
+    "unit": 27,
+    "q": "I ___ live in a big city — I'd hate all the noise.",
+    "options": [
+      "can't have",
+      "couldn't have",
+      "couldn't",
+      "mustn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "couldn't = would not be able to: tasavvurdagi holatda imkonsizlik."
+  },
+  {
+    "id": "u027-03",
+    "unit": 27,
+    "q": "Why did you take a taxi? You ___ walked — it's only five minutes away.",
+    "options": [
+      "must have",
+      "could have",
+      "can't have",
+      "should"
+    ],
+    "answer": "could have",
+    "explainUz": "Oʻtmishda mumkin boʻlgan, lekin qilinmagan ish — could have done."
+  },
+  {
+    "id": "u027-04",
+    "unit": 27,
+    "q": "The weather ___ change, so take an umbrella just in case.",
+    "options": [
+      "could",
+      "could have",
+      "couldn't",
+      "can't"
+    ],
+    "answer": "could",
+    "explainUz": "Kelajakdagi ehtimol uchun could (= might) ishlatiladi."
+  },
+  {
+    "id": "u027-05",
+    "unit": 27,
+    "q": "We were lucky — the accident ___ much worse.",
+    "options": [
+      "could be",
+      "can be",
+      "was able to be",
+      "could have been"
+    ],
+    "answer": "could have been",
+    "explainUz": "Oʻtmishda boʻlishi mumkin boʻlgan, lekin boʻlmagan holat — could have been."
+  },
+  {
+    "id": "u027-06",
+    "unit": 27,
+    "q": "I'm so tired I ___ sleep for a week.",
+    "options": [
+      "can",
+      "could have",
+      "could",
+      "was able to"
+    ],
+    "answer": "could",
+    "explainUz": "Tasavvurdagi holat (= would be able to) uchun could ishlatiladi."
+  },
+  {
+    "id": "u027-07",
+    "unit": 27,
+    "q": "We had a great time at the wedding — it ___ have been better.",
+    "options": [
+      "could",
+      "couldn't",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "couldn't have been better = bundan yaxshi boʻlishi mumkin emas edi."
+  },
+  {
+    "id": "u027-08",
+    "unit": 27,
+    "q": "Why didn't you ask me? I ___ you the money.",
+    "options": [
+      "could have lent",
+      "could lend",
+      "can lend",
+      "could have lend"
+    ],
+    "answer": "could have lent",
+    "explainUz": "Qilish imkoni bor edi, lekin qilinmadi — could have + V3."
+  },
+  {
+    "id": "u027-09",
+    "unit": 27,
+    "q": "— Where's Ulugʻbek? — I don't know. He ___ be in the library, or maybe he's gone home.",
+    "options": [
+      "could have",
+      "couldn't",
+      "can't",
+      "could"
+    ],
+    "answer": "could",
+    "explainUz": "Hozirgi ehtimol (= might be) uchun could ishlatiladi."
+  },
+  {
+    "id": "u027-10",
+    "unit": 27,
+    "q": "Kamol ___ the race if he hadn't fallen over near the finish.",
+    "options": [
+      "could win",
+      "can win",
+      "could have won",
+      "could won"
+    ],
+    "answer": "could have won",
+    "explainUz": "Oʻtmishdagi real boʻlmagan natija — could have + V3."
+  },
+  {
+    "id": "u027-11",
+    "unit": 27,
+    "q": "This old bike is too slow. I ___ get a new one if I had more money.",
+    "options": [
+      "could have",
+      "could",
+      "can",
+      "was able to"
+    ],
+    "answer": "could",
+    "explainUz": "Hozirgi tasavvurdagi holat (if I had) — could = would be able to."
+  },
+  {
+    "id": "u027-12",
+    "unit": 27,
+    "q": "I left my phone on the bus — anyone ___ taken it!",
+    "options": [
+      "could have",
+      "should have",
+      "can",
+      "could"
+    ],
+    "answer": "could have",
+    "explainUz": "Oʻtmishdagi ehtimol — could have + V3."
+  },
+  {
+    "id": "u028-01",
+    "unit": 28,
+    "q": "You've been travelling all day. You ___ be exhausted.",
+    "options": [
+      "can't",
+      "mustn't",
+      "needn't",
+      "must"
+    ],
+    "answer": "must",
+    "explainUz": "Mantiqiy xulosa, ishonch bilan — must be."
+  },
+  {
+    "id": "u028-02",
+    "unit": 28,
+    "q": "That ___ be Laziz at the door — he's in London this week.",
+    "options": [
+      "must",
+      "mustn't",
+      "can't",
+      "needn't"
+    ],
+    "answer": "can't",
+    "explainUz": "Imkonsizligiga ishonch — can't."
+  },
+  {
+    "id": "u028-03",
+    "unit": 28,
+    "q": "The lights are off and nobody's answering. They ___ gone out.",
+    "options": [
+      "can't have",
+      "must have",
+      "must",
+      "mustn't have"
+    ],
+    "answer": "must have",
+    "explainUz": "Oʻtmish haqida ishonchli xulosa — must have + V3."
+  },
+  {
+    "id": "u028-04",
+    "unit": 28,
+    "q": "She ___ have seen me — she walked right past without saying hello.",
+    "options": [
+      "can't",
+      "must",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "can't",
+    "explainUz": "Oʻtmishda boʻlmaganiga ishonch — can't have + V3."
+  },
+  {
+    "id": "u028-05",
+    "unit": 28,
+    "q": "Sanjar has got three houses and a yacht. He ___ very rich.",
+    "options": [
+      "can't be",
+      "mustn't be",
+      "must have been",
+      "must be"
+    ],
+    "answer": "must be",
+    "explainUz": "Dalilga asoslangan hozirgi xulosa — must be."
+  },
+  {
+    "id": "u028-06",
+    "unit": 28,
+    "q": "You ___ be serious! You're not really leaving your job, are you?",
+    "options": [
+      "must",
+      "mustn't",
+      "can't",
+      "needn't"
+    ],
+    "answer": "can't",
+    "explainUz": "Ishonmaslik, imkonsiz deb hisoblash — can't be."
+  },
+  {
+    "id": "u028-07",
+    "unit": 28,
+    "q": "I ___ have left my umbrella on the bus — I had it when I got on.",
+    "options": [
+      "can't",
+      "must",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "must",
+    "explainUz": "Dalilga asoslangan oʻtmish xulosasi — must have + V3."
+  },
+  {
+    "id": "u028-08",
+    "unit": 28,
+    "q": "Kamila isn't answering her phone. She ___ driving.",
+    "options": [
+      "must be",
+      "can't be",
+      "mustn't",
+      "must have"
+    ],
+    "answer": "must be",
+    "explainUz": "Hozir davom etayotgan ish haqida xulosa — must be + -ing."
+  },
+  {
+    "id": "u028-09",
+    "unit": 28,
+    "q": "He ___ been asleep — I heard him talking on the phone a minute ago.",
+    "options": [
+      "must have",
+      "mustn't have",
+      "needn't have",
+      "can't have"
+    ],
+    "answer": "can't have",
+    "explainUz": "Oʻtmishda boʻlmaganiga ishonch — can't have + V3."
+  },
+  {
+    "id": "u028-10",
+    "unit": 28,
+    "q": "Sevara ___ have stolen the money — she was with me all evening.",
+    "options": [
+      "must",
+      "mustn't",
+      "couldn't",
+      "needn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "Oʻtmishda imkonsiz boʻlgan — couldn't have (= can't have)."
+  },
+  {
+    "id": "u028-11",
+    "unit": 28,
+    "q": "It ___ be very cold outside — people are walking around in T-shirts.",
+    "options": [
+      "must",
+      "can't",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "can't",
+    "explainUz": "Dalil sovuq emasligini koʻrsatadi — can't be."
+  },
+  {
+    "id": "u028-12",
+    "unit": 28,
+    "q": "The ground is wet. It ___ rained during the night.",
+    "options": [
+      "must have",
+      "can't have",
+      "must",
+      "mustn't have"
+    ],
+    "answer": "must have",
+    "explainUz": "Hozirgi dalildan oʻtmish haqida xulosa — must have + V3."
+  },
+  {
+    "id": "u029-01",
+    "unit": 29,
+    "q": "— Where's Bobur? — I'm not sure. He ___ be in the garden.",
+    "options": [
+      "must",
+      "can't",
+      "mustn't",
+      "might"
+    ],
+    "answer": "might",
+    "explainUz": "Ishonch yoʻq, faqat ehtimol — might/may."
+  },
+  {
+    "id": "u029-02",
+    "unit": 29,
+    "q": "I can't find my glasses. I ___ have left them at work, or perhaps they're in the car.",
+    "options": [
+      "must",
+      "can't",
+      "may",
+      "should"
+    ],
+    "answer": "may",
+    "explainUz": "Oʻtmish haqida noaniq taxmin — may/might have + V3."
+  },
+  {
+    "id": "u029-03",
+    "unit": 29,
+    "q": "— Why isn't Dilshod answering? — I don't know. He ___ be having a shower.",
+    "options": [
+      "must",
+      "might",
+      "can't",
+      "mustn't"
+    ],
+    "answer": "might",
+    "explainUz": "Hozir davom etayotgan ish haqida ehtimol — might be -ing."
+  },
+  {
+    "id": "u029-04",
+    "unit": 29,
+    "q": "Maybe Timur didn't hear the doorbell. = Timur ___ heard the doorbell.",
+    "options": [
+      "may not have",
+      "couldn't have",
+      "mustn't have",
+      "can't have"
+    ],
+    "answer": "may not have",
+    "explainUz": "Oʻtmishda boʻlmagan boʻlishi mumkin — may not have + V3; couldn't have esa ishonch bildiradi."
+  },
+  {
+    "id": "u029-05",
+    "unit": 29,
+    "q": "She ___ be at home — I saw her at the airport ten minutes ago.",
+    "options": [
+      "might not",
+      "may not",
+      "mustn't",
+      "couldn't"
+    ],
+    "answer": "couldn't",
+    "explainUz": "Imkonsizlikka ishonch — couldn't; might not faqat ehtimol bildiradi."
+  },
+  {
+    "id": "u029-06",
+    "unit": 29,
+    "q": "I'm not sure why Madina was late. Her bus ___ been delayed.",
+    "options": [
+      "must have",
+      "can't have",
+      "might have",
+      "should have"
+    ],
+    "answer": "might have",
+    "explainUz": "Oʻtmish sababini noaniq taxmin qilish — might have + V3."
+  },
+  {
+    "id": "u029-07",
+    "unit": 29,
+    "q": "— Is that Nigora's car? — It ___ be. She has a red one, but lots of people do.",
+    "options": [
+      "must",
+      "might",
+      "can't",
+      "needn't"
+    ],
+    "answer": "might",
+    "explainUz": "Ehtimol bor, lekin ishonch yoʻq — might be."
+  },
+  {
+    "id": "u029-08",
+    "unit": 29,
+    "q": "I'm not sure where Lola is. She ___ be sleeping, or perhaps she's gone out.",
+    "options": [
+      "may",
+      "must",
+      "can't",
+      "mustn't"
+    ],
+    "answer": "may",
+    "explainUz": "Noaniq taxmin — may be + -ing."
+  },
+  {
+    "id": "u029-09",
+    "unit": 29,
+    "q": "The answer ___ be in chapter five, but I'm not sure.",
+    "options": [
+      "must",
+      "can't",
+      "needn't",
+      "could"
+    ],
+    "answer": "could",
+    "explainUz": "could ham might ma'nosida ehtimol bildiradi."
+  },
+  {
+    "id": "u029-10",
+    "unit": 29,
+    "q": "Shoira's bag is still here, so she ___ have gone home yet. Maybe she's in the café.",
+    "options": [
+      "mustn't",
+      "needn't",
+      "may not",
+      "shouldn't"
+    ],
+    "answer": "may not",
+    "explainUz": "Ehtimol — may not have + V3."
+  },
+  {
+    "id": "u029-11",
+    "unit": 29,
+    "q": "That restaurant ___ be open on Mondays — let's phone and check.",
+    "options": [
+      "mustn't",
+      "might not",
+      "can't",
+      "needn't"
+    ],
+    "answer": "might not",
+    "explainUz": "Ishonch yoʻq (tekshiramiz) — might not."
+  },
+  {
+    "id": "u029-12",
+    "unit": 29,
+    "q": "Don't be angry with Otabek; he ___ have known about the change of plan.",
+    "options": [
+      "might not",
+      "mustn't",
+      "needn't",
+      "shouldn't"
+    ],
+    "answer": "might not",
+    "explainUz": "Oʻtmishda bilmagan boʻlishi mumkin — might not have + V3."
+  },
+  {
+    "id": "u030-01",
+    "unit": 30,
+    "q": "Take an umbrella. It ___ rain later.",
+    "options": [
+      "must",
+      "can't",
+      "needn't",
+      "might"
+    ],
+    "answer": "might",
+    "explainUz": "Kelajakdagi ehtimol — might/may."
+  },
+  {
+    "id": "u030-02",
+    "unit": 30,
+    "q": "I'm not sure what I'm doing this weekend. I ___ go to the mountains with my friends.",
+    "options": [
+      "must",
+      "mustn't",
+      "may",
+      "can't"
+    ],
+    "answer": "may",
+    "explainUz": "Noaniq kelajak reja — may/might."
+  },
+  {
+    "id": "u030-03",
+    "unit": 30,
+    "q": "If I had more free time, I ___ learn to play the guitar.",
+    "options": [
+      "must",
+      "might",
+      "can",
+      "will"
+    ],
+    "answer": "might",
+    "explainUz": "Real boʻlmagan (if I had) holatda ehtimol — might (may emas)."
+  },
+  {
+    "id": "u030-04",
+    "unit": 30,
+    "q": "The last bus has gone, so we ___ as well walk home.",
+    "options": [
+      "may",
+      "must",
+      "should",
+      "have"
+    ],
+    "answer": "may",
+    "explainUz": "Boshqa yaxshi variant yoʻq — may/might as well."
+  },
+  {
+    "id": "u030-05",
+    "unit": 30,
+    "q": "There's nothing good on TV. We ___ as well go to bed.",
+    "options": [
+      "must",
+      "can",
+      "ought",
+      "might"
+    ],
+    "answer": "might",
+    "explainUz": "might as well = boshqa yaxshiroq ish yoʻq, shuni qilaylik."
+  },
+  {
+    "id": "u030-06",
+    "unit": 30,
+    "q": "I ___ be working late tomorrow, so don't wait for me for dinner.",
+    "options": [
+      "must",
+      "can't",
+      "might",
+      "mustn't"
+    ],
+    "answer": "might",
+    "explainUz": "Kelajakda jarayonda boʻlishi ehtimoli — might be -ing."
+  },
+  {
+    "id": "u030-07",
+    "unit": 30,
+    "q": "Jahongir ___ be going to Paris next month, but nothing is certain yet.",
+    "options": [
+      "must",
+      "might",
+      "can't",
+      "should"
+    ],
+    "answer": "might",
+    "explainUz": "Noaniq reja — might be going."
+  },
+  {
+    "id": "u030-08",
+    "unit": 30,
+    "q": "We ___ not have enough time to visit the museum, so let's go there first.",
+    "options": [
+      "might",
+      "must",
+      "can",
+      "should"
+    ],
+    "answer": "might",
+    "explainUz": "Kelajakdagi salbiy ehtimol — might not."
+  },
+  {
+    "id": "u030-09",
+    "unit": 30,
+    "q": "You ___ be right, but I still think we should check.",
+    "options": [
+      "mustn't",
+      "can",
+      "should",
+      "may"
+    ],
+    "answer": "may",
+    "explainUz": "may ... but — 'toʻgʻri boʻlishing mumkin, lekin...' ma'nosida."
+  },
+  {
+    "id": "u030-10",
+    "unit": 30,
+    "q": "Ask Kamol — he ___ know where the key is.",
+    "options": [
+      "mustn't",
+      "can't",
+      "might",
+      "shouldn't"
+    ],
+    "answer": "might",
+    "explainUz": "Ehtimol biladi — might know."
+  },
+  {
+    "id": "u030-11",
+    "unit": 30,
+    "q": "Sure, you can read my report, but it's very long. You ___ find it a bit boring.",
+    "options": [
+      "must",
+      "might",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "might",
+    "explainUz": "Kelajakdagi ehtimoliy natija — might."
+  },
+  {
+    "id": "u030-12",
+    "unit": 30,
+    "q": "Be careful on those rocks — you ___ slip and hurt yourself.",
+    "options": [
+      "might",
+      "must",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "might",
+    "explainUz": "Xavf ehtimoli — might."
+  },
+  {
+    "id": "u031-01",
+    "unit": 31,
+    "q": "In many countries, drivers ___ carry their licence with them at all times.",
+    "options": [
+      "must to",
+      "has to",
+      "don't have to",
+      "have to"
+    ],
+    "answer": "have to",
+    "explainUz": "Qoidadan kelib chiqadigan majburiyat — have to; must dan keyin to kelmaydi."
+  },
+  {
+    "id": "u031-02",
+    "unit": 31,
+    "q": "Yesterday I ___ get up at 5 a.m. to catch my flight.",
+    "options": [
+      "must",
+      "must have",
+      "had to",
+      "have to"
+    ],
+    "answer": "had to",
+    "explainUz": "must ning oʻtgan zamoni yoʻq — had to ishlatiladi."
+  },
+  {
+    "id": "u031-03",
+    "unit": 31,
+    "q": "You ___ wear a suit to the party — it's informal, so jeans are fine.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "must",
+      "have to"
+    ],
+    "answer": "don't have to",
+    "explainUz": "don't have to = shart emas; mustn't esa taqiq."
+  },
+  {
+    "id": "u031-04",
+    "unit": 31,
+    "q": "___ work on Saturdays, or is it just weekdays?",
+    "options": [
+      "Do you have to",
+      "Have you to",
+      "Must you to",
+      "Do you must"
+    ],
+    "answer": "Do you have to",
+    "explainUz": "have to savolda do/does bilan yasaladi: Do you have to...?"
+  },
+  {
+    "id": "u031-05",
+    "unit": 31,
+    "q": "My sister ___ wear glasses since she was a child.",
+    "options": [
+      "has must",
+      "must have",
+      "have had to",
+      "has had to"
+    ],
+    "answer": "has had to",
+    "explainUz": "Present perfect da must emas, has had to ishlatiladi."
+  },
+  {
+    "id": "u031-06",
+    "unit": 31,
+    "q": "We ___ pay for the tickets — they were free.",
+    "options": [
+      "mustn't",
+      "don't have to",
+      "didn't have to",
+      "hadn't to"
+    ],
+    "answer": "didn't have to",
+    "explainUz": "Oʻtmishda majburiyat boʻlmagan — didn't have to."
+  },
+  {
+    "id": "u031-07",
+    "unit": 31,
+    "q": "If you lose your passport abroad, you'll ___ contact your embassy.",
+    "options": [
+      "must",
+      "have to",
+      "must to",
+      "had to"
+    ],
+    "answer": "have to",
+    "explainUz": "will dan keyin must emas, have to ishlatiladi."
+  },
+  {
+    "id": "u031-08",
+    "unit": 31,
+    "q": "You ___ tell anyone about this — it's a secret.",
+    "options": [
+      "mustn't",
+      "don't have to"
+    ],
+    "answer": "mustn't",
+    "explainUz": "Taqiq (qilma!) — mustn't; don't have to esa 'shart emas'."
+  },
+  {
+    "id": "u031-09",
+    "unit": 31,
+    "q": "I've ___ finish this report by tomorrow morning.",
+    "options": [
+      "must",
+      "have to",
+      "had to",
+      "got to"
+    ],
+    "answer": "got to",
+    "explainUz": "have got to = have to; I've got to finish."
+  },
+  {
+    "id": "u031-10",
+    "unit": 31,
+    "q": "Mehroj doesn't ___ work tomorrow; it's a public holiday.",
+    "options": [
+      "must",
+      "has to",
+      "have to",
+      "had to"
+    ],
+    "answer": "have to",
+    "explainUz": "doesn't dan keyin fe'lning asosiy shakli: doesn't have to."
+  },
+  {
+    "id": "u031-11",
+    "unit": 31,
+    "q": "Why ___ leave so early? The party's only just started.",
+    "options": [
+      "must you to",
+      "do you have to",
+      "have you to",
+      "you have to"
+    ],
+    "answer": "do you have to",
+    "explainUz": "Savol shakli: Why do you have to...?"
+  },
+  {
+    "id": "u031-12",
+    "unit": 31,
+    "q": "Hotel guests ___ leave their rooms by 11 a.m.",
+    "options": [
+      "must",
+      "mustn't",
+      "needn't",
+      "don't have to"
+    ],
+    "answer": "must",
+    "explainUz": "Rasmiy qoida va koʻrsatmalarda must ishlatiladi."
+  },
+  {
+    "id": "u032-01",
+    "unit": 32,
+    "q": "You ___ shout — I can hear you perfectly well.",
+    "options": [
+      "mustn't",
+      "must",
+      "can't",
+      "needn't"
+    ],
+    "answer": "needn't",
+    "explainUz": "Keraksiz ish — needn't (= don't need to)."
+  },
+  {
+    "id": "u032-02",
+    "unit": 32,
+    "q": "You ___ touch that wire — it's dangerous!",
+    "options": [
+      "needn't",
+      "don't need to",
+      "mustn't",
+      "must"
+    ],
+    "answer": "mustn't",
+    "explainUz": "Taqiq — mustn't."
+  },
+  {
+    "id": "u032-03",
+    "unit": 32,
+    "q": "We ___ have hurried — the train was twenty minutes late.",
+    "options": [
+      "mustn't",
+      "needn't",
+      "must",
+      "can't"
+    ],
+    "answer": "needn't",
+    "explainUz": "Qilingan, lekin keraksiz boʻlgan ish — needn't have + V3."
+  },
+  {
+    "id": "u032-04",
+    "unit": 32,
+    "q": "We had plenty of time, so we ___ hurry.",
+    "options": [
+      "didn't need to",
+      "needn't have",
+      "mustn't",
+      "must"
+    ],
+    "answer": "didn't need to",
+    "explainUz": "Kerak boʻlmagan (va ehtimol qilinmagan) ish — didn't need to."
+  },
+  {
+    "id": "u032-05",
+    "unit": 32,
+    "q": "You ___ to bring anything to the party — we've got lots of food.",
+    "options": [
+      "needn't",
+      "mustn't",
+      "must",
+      "don't need"
+    ],
+    "answer": "don't need",
+    "explainUz": "don't need to + fe'l; needn't dan keyin to kelmaydi."
+  },
+  {
+    "id": "u032-06",
+    "unit": 32,
+    "q": "Remember, you ___ forget to lock the door when you go out.",
+    "options": [
+      "needn't",
+      "don't need to",
+      "mustn't",
+      "haven't to"
+    ],
+    "answer": "mustn't",
+    "explainUz": "Qilmaslik muhim boʻlgan ish — mustn't forget."
+  },
+  {
+    "id": "u032-07",
+    "unit": 32,
+    "q": "I ___ have bought so much bread — nobody was hungry.",
+    "options": [
+      "mustn't",
+      "needn't",
+      "must",
+      "can't"
+    ],
+    "answer": "needn't",
+    "explainUz": "Ortiqcha qilingan ish — needn't have bought."
+  },
+  {
+    "id": "u032-08",
+    "unit": 32,
+    "q": "Children ___ be accompanied by an adult in the pool area.",
+    "options": [
+      "must",
+      "needn't",
+      "mustn't",
+      "don't need"
+    ],
+    "answer": "must",
+    "explainUz": "Majburiy qoida — must."
+  },
+  {
+    "id": "u032-09",
+    "unit": 32,
+    "q": "You ___ wait for me — I'll get a taxi home.",
+    "options": [
+      "mustn't",
+      "must",
+      "can't",
+      "needn't"
+    ],
+    "answer": "needn't",
+    "explainUz": "Kutish shart emas — needn't."
+  },
+  {
+    "id": "u032-10",
+    "unit": 32,
+    "q": "Luckily I ___ go to the bank because my friend lent me the money.",
+    "options": [
+      "needn't have",
+      "mustn't",
+      "didn't need to",
+      "had to"
+    ],
+    "answer": "didn't need to",
+    "explainUz": "Kerak boʻlmagani uchun qilinmagan ish — didn't need to."
+  },
+  {
+    "id": "u032-11",
+    "unit": 32,
+    "q": "Visitors ___ feed the animals — it makes them ill.",
+    "options": [
+      "needn't",
+      "mustn't",
+      "don't have to",
+      "must"
+    ],
+    "answer": "mustn't",
+    "explainUz": "Taqiq — mustn't."
+  },
+  {
+    "id": "u032-12",
+    "unit": 32,
+    "q": "You ___ apologise; it wasn't your fault.",
+    "options": [
+      "needn't",
+      "mustn't",
+      "must",
+      "can't"
+    ],
+    "answer": "needn't",
+    "explainUz": "Kechirim soʻrash shart emas — needn't."
+  },
+  {
+    "id": "u033-01",
+    "unit": 33,
+    "q": "You look tired. You ___ go to bed early tonight.",
+    "options": [
+      "shouldn't",
+      "should have",
+      "ought",
+      "should"
+    ],
+    "answer": "should",
+    "explainUz": "Maslahat berganda should + fe'l ishlatiladi."
+  },
+  {
+    "id": "u033-02",
+    "unit": 33,
+    "q": "You ___ eat so much sugar — it's bad for your teeth.",
+    "options": [
+      "should",
+      "shouldn't have",
+      "shouldn't",
+      "ought"
+    ],
+    "answer": "shouldn't",
+    "explainUz": "Qilmaslik kerakligi haqida maslahat — shouldn't."
+  },
+  {
+    "id": "u033-03",
+    "unit": 33,
+    "q": "I missed the bus. I ___ left home earlier.",
+    "options": [
+      "should",
+      "should have",
+      "shouldn't have",
+      "ought"
+    ],
+    "answer": "should have",
+    "explainUz": "Oʻtmishda qilinishi kerak boʻlgan, lekin qilinmagan ish — should have + V3."
+  },
+  {
+    "id": "u033-04",
+    "unit": 33,
+    "q": "Rano ___ be here soon — she left work twenty minutes ago.",
+    "options": [
+      "should",
+      "shouldn't",
+      "should have",
+      "ought"
+    ],
+    "answer": "should",
+    "explainUz": "Kutilayotgan, ehtimoli yuqori narsa uchun should ishlatiladi."
+  },
+  {
+    "id": "u033-05",
+    "unit": 33,
+    "q": "The film was great. You ___ with us.",
+    "options": [
+      "should come",
+      "shouldn't come",
+      "shouldn't have come",
+      "should have come"
+    ],
+    "answer": "should have come",
+    "explainUz": "Oʻtmishdagi afsus — should have + V3."
+  },
+  {
+    "id": "u033-06",
+    "unit": 33,
+    "q": "I think the government ___ do more to help small businesses.",
+    "options": [
+      "should have",
+      "shouldn't",
+      "should",
+      "ought"
+    ],
+    "answer": "should",
+    "explainUz": "I think ... should — fikr bildirish."
+  },
+  {
+    "id": "u033-07",
+    "unit": 33,
+    "q": "You ___ to apologise to her — you were very rude.",
+    "options": [
+      "should",
+      "ought",
+      "must",
+      "shall"
+    ],
+    "answer": "ought",
+    "explainUz": "ought to = should; ought dan keyin to keladi."
+  },
+  {
+    "id": "u033-08",
+    "unit": 33,
+    "q": "I ___ have told Laylo the secret — now everyone knows.",
+    "options": [
+      "shouldn't",
+      "should",
+      "mustn't",
+      "needn't"
+    ],
+    "answer": "shouldn't",
+    "explainUz": "Qilingan, lekin notoʻgʻri boʻlgan ish — shouldn't have + V3."
+  },
+  {
+    "id": "u033-09",
+    "unit": 33,
+    "q": "Do you think I ___ buy this jacket? It's quite expensive.",
+    "options": [
+      "should have",
+      "must to",
+      "ought",
+      "should"
+    ],
+    "answer": "should",
+    "explainUz": "Maslahat soʻraganda: Do you think I should...?"
+  },
+  {
+    "id": "u033-10",
+    "unit": 33,
+    "q": "The exam ___ be too difficult — you've prepared well.",
+    "options": [
+      "mustn't",
+      "needn't",
+      "shouldn't",
+      "can't have"
+    ],
+    "answer": "shouldn't",
+    "explainUz": "Kutilgan natija (inkor) — shouldn't be."
+  },
+  {
+    "id": "u033-11",
+    "unit": 33,
+    "q": "That's strange — Javlon ___ be here by now. He's never late.",
+    "options": [
+      "shouldn't",
+      "should",
+      "should have",
+      "must to"
+    ],
+    "answer": "should",
+    "explainUz": "Kutilgan narsa boʻlmaganda: He should be here by now."
+  },
+  {
+    "id": "u033-12",
+    "unit": 33,
+    "q": "The driver ___ been going so fast — the road was icy.",
+    "options": [
+      "shouldn't have",
+      "should have",
+      "shouldn't",
+      "should"
+    ],
+    "answer": "shouldn't have",
+    "explainUz": "Oʻtmishdagi notoʻgʻri harakat — shouldn't have + V3."
+  },
+  {
+    "id": "u034-01",
+    "unit": 34,
+    "q": "The doctor recommended that my father ___ less salt.",
+    "options": [
+      "to eat",
+      "eating",
+      "will eat",
+      "eat"
+    ],
+    "answer": "eat",
+    "explainUz": "recommend that dan keyin should yoki subjunktiv (fe'lning asosiy shakli) ishlatiladi."
+  },
+  {
+    "id": "u034-02",
+    "unit": 34,
+    "q": "I suggest ___ a taxi — it's quicker than the bus.",
+    "options": [
+      "to take",
+      "us to take",
+      "taking",
+      "take"
+    ],
+    "answer": "taking",
+    "explainUz": "suggest dan keyin -ing yoki that-gap keladi; suggest + to / suggest us to notoʻgʻri."
+  },
+  {
+    "id": "u034-03",
+    "unit": 34,
+    "q": "What do you suggest I ___ with all these old books?",
+    "options": [
+      "to do",
+      "do",
+      "doing",
+      "will do"
+    ],
+    "answer": "do",
+    "explainUz": "suggest dan keyin to ishlatilmaydi: What do you suggest I do?"
+  },
+  {
+    "id": "u034-04",
+    "unit": 34,
+    "q": "It's essential that every passenger ___ a valid ticket.",
+    "options": [
+      "should have",
+      "should has",
+      "to have",
+      "having"
+    ],
+    "answer": "should have",
+    "explainUz": "It's essential that ... should + fe'l."
+  },
+  {
+    "id": "u034-05",
+    "unit": 34,
+    "q": "If anyone ___ call while I'm out, tell them I'll be back at five.",
+    "options": [
+      "would",
+      "shall",
+      "will",
+      "should"
+    ],
+    "answer": "should",
+    "explainUz": "If ... should — ehtimoli kamroq holat uchun."
+  },
+  {
+    "id": "u034-06",
+    "unit": 34,
+    "q": "___ you need any further information, please contact our office.",
+    "options": [
+      "Would",
+      "Shall",
+      "Should",
+      "Will"
+    ],
+    "answer": "Should",
+    "explainUz": "Should bilan boshlangan gap = If you need... (rasmiy uslub)."
+  },
+  {
+    "id": "u034-07",
+    "unit": 34,
+    "q": "She insisted that we ___ for dinner.",
+    "options": [
+      "staying",
+      "stay",
+      "to stay",
+      "will stay"
+    ],
+    "answer": "stay",
+    "explainUz": "insist that dan keyin subjunktiv (fe'lning asosiy shakli) ishlatiladi."
+  },
+  {
+    "id": "u034-08",
+    "unit": 34,
+    "q": "My friend suggested that I ___ the job offer.",
+    "options": [
+      "should accept",
+      "to accept",
+      "accepting",
+      "will accept"
+    ],
+    "answer": "should accept",
+    "explainUz": "suggest that + ega + should + fe'l; 'suggested me to' notoʻgʻri."
+  },
+  {
+    "id": "u034-09",
+    "unit": 34,
+    "q": "It's strange that Aziza ___ be so quiet today — she's usually very talkative.",
+    "options": [
+      "shall",
+      "must to",
+      "ought",
+      "should"
+    ],
+    "answer": "should",
+    "explainUz": "strange, surprising kabi sifatlardan keyin should ishlatish mumkin."
+  },
+  {
+    "id": "u034-10",
+    "unit": 34,
+    "q": "— Shall I ring Bahrom now? — No, I ___ wait until the morning; he'll be asleep.",
+    "options": [
+      "shall",
+      "would have",
+      "should",
+      "must to"
+    ],
+    "answer": "should",
+    "explainUz": "I should ... = men sening oʻrningda shunday qilardim (maslahat)."
+  },
+  {
+    "id": "u034-11",
+    "unit": 34,
+    "q": "The committee demanded that the decision ___ immediately.",
+    "options": [
+      "changes",
+      "be changed",
+      "to be changed",
+      "being changed"
+    ],
+    "answer": "be changed",
+    "explainUz": "demand that dan keyin subjunktiv: be + V3 (majhul nisbat)."
+  },
+  {
+    "id": "u034-12",
+    "unit": 34,
+    "q": "It's important that the children ___ enough sleep before the exam.",
+    "options": [
+      "should get",
+      "to get",
+      "getting",
+      "will get"
+    ],
+    "answer": "should get",
+    "explainUz": "It's important that ... should + fe'l."
+  },
+  {
+    "id": "u035-01",
+    "unit": 35,
+    "q": "It's going to rain. You'd better ___ an umbrella.",
+    "options": [
+      "to take",
+      "taking",
+      "took",
+      "take"
+    ],
+    "answer": "take",
+    "explainUz": "had better dan keyin to siz fe'l keladi."
+  },
+  {
+    "id": "u035-02",
+    "unit": 35,
+    "q": "The tank's almost empty. We ___ stop for petrol soon.",
+    "options": [
+      "'d better to",
+      "have better",
+      "'d better",
+      "better had"
+    ],
+    "answer": "'d better",
+    "explainUz": "Aniq vaziyatda, aks holda muammo boʻladigan maslahat — 'd better + fe'l."
+  },
+  {
+    "id": "u035-03",
+    "unit": 35,
+    "q": "You look ill. You'd better ___ to work today.",
+    "options": [
+      "not to go",
+      "not go",
+      "don't go",
+      "no go"
+    ],
+    "answer": "not go",
+    "explainUz": "Inkor shakli: had better not + fe'l."
+  },
+  {
+    "id": "u035-04",
+    "unit": 35,
+    "q": "It's nearly midnight. It's time we ___ home.",
+    "options": [
+      "went",
+      "go",
+      "going",
+      "will go"
+    ],
+    "answer": "went",
+    "explainUz": "It's time + ega + past simple — ma'nosi hozirgi."
+  },
+  {
+    "id": "u035-05",
+    "unit": 35,
+    "q": "Everyone's here. It's time ___ the meeting.",
+    "options": [
+      "we start",
+      "starting",
+      "started",
+      "to start"
+    ],
+    "answer": "to start",
+    "explainUz": "It's time + to-infinitive ham ishlatiladi."
+  },
+  {
+    "id": "u035-06",
+    "unit": 35,
+    "q": "You're always tired. You ___ go to bed earlier.",
+    "options": [
+      "should",
+      "'d better"
+    ],
+    "answer": "should",
+    "explainUz": "Umumiy maslahat uchun should; had better faqat aniq vaziyat uchun."
+  },
+  {
+    "id": "u035-07",
+    "unit": 35,
+    "q": "The film starts in ten minutes. We ___ leave now, or we'll miss the beginning.",
+    "options": [
+      "'d better not",
+      "'d better",
+      "had better to",
+      "'d not better"
+    ],
+    "answer": "'d better",
+    "explainUz": "Aks holda muammo boʻladi — had better + fe'l."
+  },
+  {
+    "id": "u035-08",
+    "unit": 35,
+    "q": "That dog looks aggressive. I ___ touch it.",
+    "options": [
+      "'d better not",
+      "'d not better",
+      "'d better not to",
+      "hadn't better"
+    ],
+    "answer": "'d better not",
+    "explainUz": "Inkor: had better not + fe'l (to siz)."
+  },
+  {
+    "id": "u035-09",
+    "unit": 35,
+    "q": "It's ten o'clock and the children are still awake! It's time they ___ asleep.",
+    "options": [
+      "are",
+      "will be",
+      "have been",
+      "were"
+    ],
+    "answer": "were",
+    "explainUz": "It's time + past (were) — allaqachon boʻlishi kerak edi."
+  },
+  {
+    "id": "u035-10",
+    "unit": 35,
+    "q": "Mum, it's time you ___ a new phone — that one is ten years old.",
+    "options": [
+      "buy",
+      "will buy",
+      "bought",
+      "have bought"
+    ],
+    "answer": "bought",
+    "explainUz": "It's time somebody did something — allaqachon qilinishi kerak edi."
+  },
+  {
+    "id": "u035-11",
+    "unit": 35,
+    "q": "I'd better call my boss, ___ ?",
+    "options": [
+      "wouldn't I",
+      "hadn't I",
+      "didn't I",
+      "don't I"
+    ],
+    "answer": "hadn't I",
+    "explainUz": "'d better = had better, shuning uchun tag: hadn't I?"
+  },
+  {
+    "id": "u035-12",
+    "unit": 35,
+    "q": "It's a wonderful book. You ___ read it some time if you get the chance.",
+    "options": [
+      "should",
+      "'d better"
+    ],
+    "answer": "should",
+    "explainUz": "Xavf yoki muammo yoʻq, shunchaki yaxshi fikr — should."
+  },
+  {
+    "id": "u036-01",
+    "unit": 36,
+    "q": "I don't have a car, but it ___ be really useful to have one.",
+    "options": [
+      "will",
+      "was",
+      "has",
+      "would"
+    ],
+    "answer": "would",
+    "explainUz": "Tasavvurdagi (real boʻlmagan) holat uchun would ishlatiladi."
+  },
+  {
+    "id": "u036-02",
+    "unit": 36,
+    "q": "I ___ come with you if I didn't have to work.",
+    "options": [
+      "will",
+      "would have",
+      "would",
+      "am going to"
+    ],
+    "answer": "would",
+    "explainUz": "if + past bilan real boʻlmagan hozirgi holat — would."
+  },
+  {
+    "id": "u036-03",
+    "unit": 36,
+    "q": "I didn't go to the concert. I ___ enjoyed it, but I was ill.",
+    "options": [
+      "will have",
+      "would have",
+      "would",
+      "had"
+    ],
+    "answer": "would have",
+    "explainUz": "Oʻtmishdagi real boʻlmagan holat — would have + V3."
+  },
+  {
+    "id": "u036-04",
+    "unit": 36,
+    "q": "The car ___ start this morning, so I took the bus.",
+    "options": [
+      "wouldn't",
+      "won't",
+      "doesn't",
+      "hasn't"
+    ],
+    "answer": "wouldn't",
+    "explainUz": "Oʻtmishda 'rad etish' (ishlamaslik) — wouldn't."
+  },
+  {
+    "id": "u036-05",
+    "unit": 36,
+    "q": "When I was a child, my grandmother ___ tell me stories every evening.",
+    "options": [
+      "will",
+      "was",
+      "has",
+      "would"
+    ],
+    "answer": "would",
+    "explainUz": "Oʻtmishdagi takroriy odatlar uchun would ishlatiladi."
+  },
+  {
+    "id": "u036-06",
+    "unit": 36,
+    "q": "I knew you ___ like this restaurant — you love spicy food.",
+    "options": [
+      "will",
+      "are",
+      "would",
+      "have"
+    ],
+    "answer": "would",
+    "explainUz": "Oʻtmishdan qaraganda kelajak (I knew ...) — would."
+  },
+  {
+    "id": "u036-07",
+    "unit": 36,
+    "q": "Kamila promised she ___ call me, but she didn't.",
+    "options": [
+      "will",
+      "would",
+      "shall",
+      "is"
+    ],
+    "answer": "would",
+    "explainUz": "promised dan keyin oʻtmishdagi kelajak — would."
+  },
+  {
+    "id": "u036-08",
+    "unit": 36,
+    "q": "When we were kids, every summer we ___ swim in the river near the village.",
+    "options": [
+      "would",
+      "will",
+      "are",
+      "have"
+    ],
+    "answer": "would",
+    "explainUz": "Oʻtmishdagi muntazam odat — would + fe'l."
+  },
+  {
+    "id": "u036-09",
+    "unit": 36,
+    "q": "What ___ you do if you lost your passport?",
+    "options": [
+      "will",
+      "did",
+      "do",
+      "would"
+    ],
+    "answer": "would",
+    "explainUz": "Tasavvurdagi holat (if you lost) — would."
+  },
+  {
+    "id": "u036-10",
+    "unit": 36,
+    "q": "I ___ like a cup of tea, please.",
+    "options": [
+      "'ll",
+      "am",
+      "'d",
+      "have"
+    ],
+    "answer": "'d",
+    "explainUz": "Xushmuomala istak — I'd like (= I would like)."
+  },
+  {
+    "id": "u036-11",
+    "unit": 36,
+    "q": "I didn't call him because I thought he ___ be asleep.",
+    "options": [
+      "will",
+      "would",
+      "is",
+      "has"
+    ],
+    "answer": "would",
+    "explainUz": "I thought dan keyin oʻtmishdagi taxmin — would."
+  },
+  {
+    "id": "u036-12",
+    "unit": 36,
+    "q": "Without your help, we ___ never have finished on time.",
+    "options": [
+      "would",
+      "will",
+      "can",
+      "must"
+    ],
+    "answer": "would",
+    "explainUz": "Real boʻlmagan oʻtmish natija — would have + V3."
+  },
+  {
+    "id": "u037-01",
+    "unit": 37,
+    "q": "___ you pass me the salt, please?",
+    "options": [
+      "Shall",
+      "Must",
+      "Should",
+      "Could"
+    ],
+    "answer": "Could",
+    "explainUz": "Iltimos qilganda Can you / Could you...? ishlatiladi."
+  },
+  {
+    "id": "u037-02",
+    "unit": 37,
+    "q": "Excuse me, ___ I use your phone? Mine's dead.",
+    "options": [
+      "would",
+      "shall",
+      "could",
+      "will"
+    ],
+    "answer": "could",
+    "explainUz": "Ruxsat soʻraganda Can I / Could I...? ishlatiladi."
+  },
+  {
+    "id": "u037-03",
+    "unit": 37,
+    "q": "Do you mind if I ___ the window?",
+    "options": [
+      "opened",
+      "open",
+      "to open",
+      "opening"
+    ],
+    "answer": "open",
+    "explainUz": "Do you mind if I + present simple."
+  },
+  {
+    "id": "u037-04",
+    "unit": 37,
+    "q": "Would you mind ___ the music down a bit? I'm trying to study.",
+    "options": [
+      "turning",
+      "to turn",
+      "turn",
+      "if you turn"
+    ],
+    "answer": "turning",
+    "explainUz": "Would you mind dan keyin -ing shakli keladi."
+  },
+  {
+    "id": "u037-05",
+    "unit": 37,
+    "q": "___ you like something to drink?",
+    "options": [
+      "Do",
+      "Will",
+      "Are",
+      "Would"
+    ],
+    "answer": "Would",
+    "explainUz": "Taklif qilganda Would you like...? ishlatiladi."
+  },
+  {
+    "id": "u037-06",
+    "unit": 37,
+    "q": "— ___ I help you with your bags? — Oh, thank you, that's very kind.",
+    "options": [
+      "Will",
+      "Do",
+      "Can",
+      "Am"
+    ],
+    "answer": "Can",
+    "explainUz": "Yordam taklif qilganda Can I...? ishlatiladi."
+  },
+  {
+    "id": "u037-07",
+    "unit": 37,
+    "q": "Would you mind if I ___ a bit earlier today? I have a doctor's appointment.",
+    "options": [
+      "will leave",
+      "left",
+      "leaving",
+      "to leave"
+    ],
+    "answer": "left",
+    "explainUz": "Would you mind if I + past simple."
+  },
+  {
+    "id": "u037-08",
+    "unit": 37,
+    "q": "Excuse me, sir. ___ I come in?",
+    "options": [
+      "May",
+      "Would",
+      "Will",
+      "Do"
+    ],
+    "answer": "May",
+    "explainUz": "Rasmiy ruxsat soʻrash — May I...?"
+  },
+  {
+    "id": "u037-09",
+    "unit": 37,
+    "q": "I'm going out. ___ me to get you anything from the shop?",
+    "options": [
+      "Do you like",
+      "Are you liking",
+      "Will you like",
+      "Would you like"
+    ],
+    "answer": "Would you like",
+    "explainUz": "Taklif: Would you like me to...?"
+  },
+  {
+    "id": "u037-10",
+    "unit": 37,
+    "q": "— Could I borrow your pen? — Yes, of course you ___ .",
+    "options": [
+      "could",
+      "would",
+      "can",
+      "will"
+    ],
+    "answer": "can",
+    "explainUz": "Ruxsat berganda can ishlatiladi, could emas."
+  },
+  {
+    "id": "u037-11",
+    "unit": 37,
+    "q": "Do you think you ___ help me move this table?",
+    "options": [
+      "would",
+      "could",
+      "should",
+      "must"
+    ],
+    "answer": "could",
+    "explainUz": "Xushmuomala iltimos: Do you think you could...?"
+  },
+  {
+    "id": "u037-12",
+    "unit": 37,
+    "q": "___ have another piece of cake?",
+    "options": [
+      "Would you like to",
+      "Do you like to",
+      "Would you like",
+      "Will you like to"
+    ],
+    "answer": "Would you like to",
+    "explainUz": "Taklif: Would you like to + fe'l?"
+  }
+]

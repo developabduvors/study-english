@@ -1,0 +1,1800 @@
+[
+  {
+    "id": "u069-01",
+    "unit": 69,
+    "q": "There's ___ on the kitchen floor. Did somebody spill something?",
+    "options": [
+      "a water",
+      "waters",
+      "water"
+    ],
+    "answer": "water",
+    "explainUz": "water sanalmaydigan ot: a/an olmaydi va koʻplik -s qoʻshimchasini olmaydi."
+  },
+  {
+    "id": "u069-02",
+    "unit": 69,
+    "q": "Do you listen to ___ while you study?",
+    "options": [
+      "music",
+      "a music",
+      "musics"
+    ],
+    "answer": "music",
+    "explainUz": "music sanalmaydigan ot, shuning uchun a/an va koʻplik shakli ishlatilmaydi."
+  },
+  {
+    "id": "u069-03",
+    "unit": 69,
+    "q": "Excuse me, is there ___ near here? I need to send this letter.",
+    "options": [
+      "post office",
+      "a post office",
+      "some post office"
+    ],
+    "answer": "a post office",
+    "explainUz": "post office sanaladigan ot; birlikda yolgʻiz ishlatilmaydi, oldidan a/an kerak."
+  },
+  {
+    "id": "u069-04",
+    "unit": 69,
+    "q": "I'm going to the bank because I haven't got ___ cash.",
+    "options": [
+      "many",
+      "a",
+      "much"
+    ],
+    "answer": "much",
+    "explainUz": "cash sanalmaydigan ot; inkor va soʻroqda sanalmaydigan otlar bilan much ishlatiladi, many esa koʻplikdagi sanaladigan otlar uchun."
+  },
+  {
+    "id": "u069-05",
+    "unit": 69,
+    "q": "How ___ eggs do we need for this cake?",
+    "options": [
+      "much",
+      "many",
+      "lot"
+    ],
+    "answer": "many",
+    "explainUz": "eggs sanaladigan ot koʻplikda; 'qancha' degan soʻroqda sanaladigan otlar bilan how many ishlatiladi."
+  },
+  {
+    "id": "u069-06",
+    "unit": 69,
+    "q": "There isn't enough ___ in this room for plants to grow well.",
+    "options": [
+      "lights",
+      "light",
+      "a light"
+    ],
+    "answer": "light",
+    "explainUz": "Bu yerda light 'yorugʻlik' maʼnosida sanalmaydi; a light esa 'chiroq' degan sanaladigan narsa."
+  },
+  {
+    "id": "u069-07",
+    "unit": 69,
+    "q": "I heard ___ outside — one loud bang — so I went to the window.",
+    "options": [
+      "noise",
+      "a noise"
+    ],
+    "answer": "a noise",
+    "explainUz": "Bitta aniq tovush haqida gap ketganda noise sanaladigan ot boʻladi va a bilan ishlatiladi."
+  },
+  {
+    "id": "u069-08",
+    "unit": 69,
+    "q": "Our neighbours make so much ___ at night that I can't sleep.",
+    "options": [
+      "a noise",
+      "noise",
+      "noises"
+    ],
+    "answer": "noise",
+    "explainUz": "'Shovqin' umumiy maʼnoda sanalmaydi; much faqat sanalmaydigan ot bilan keladi."
+  },
+  {
+    "id": "u069-09",
+    "unit": 69,
+    "q": "I found ___ in my soup — just one, but it was disgusting.",
+    "options": [
+      "a hair",
+      "hair",
+      "some hair"
+    ],
+    "answer": "a hair",
+    "explainUz": "Bitta tola soch sanaladigan ot sifatida a hair deyiladi; butun soch esa sanalmaydigan hair."
+  },
+  {
+    "id": "u069-10",
+    "unit": 69,
+    "q": "My sister has long dark ___.",
+    "options": [
+      "hairs",
+      "a hair",
+      "hair"
+    ],
+    "answer": "hair",
+    "explainUz": "Boshdagi butun soch maʼnosida hair sanalmaydi: a ham, -s ham qoʻshilmaydi."
+  },
+  {
+    "id": "u069-11",
+    "unit": 69,
+    "q": "Do you have any ___ of working with young children?",
+    "options": [
+      "experience",
+      "experiences",
+      "an experience"
+    ],
+    "answer": "experience",
+    "explainUz": "'Tajriba, malaka' maʼnosida experience sanalmaydigan ot boʻladi."
+  },
+  {
+    "id": "u069-12",
+    "unit": 69,
+    "q": "Our trip to the mountains was ___ I'll never forget.",
+    "options": [
+      "experience",
+      "an experience",
+      "experiences"
+    ],
+    "answer": "an experience",
+    "explainUz": "Bitta aniq voqea yoki taassurot maʼnosida experience sanaladi, shuning uchun an kerak."
+  },
+  {
+    "id": "u070-01",
+    "unit": 70,
+    "q": "Could you give me some ___ about which laptop to buy?",
+    "options": [
+      "advices",
+      "an advice",
+      "advice"
+    ],
+    "answer": "advice",
+    "explainUz": "advice ingliz tilida sanalmaydi: an advice yoki advices deyilmaydi."
+  },
+  {
+    "id": "u070-02",
+    "unit": 70,
+    "q": "Sorry I'm late. The ___ was terrible this morning.",
+    "options": [
+      "traffic",
+      "traffics",
+      "a traffic"
+    ],
+    "answer": "traffic",
+    "explainUz": "traffic sanalmaydigan ot, koʻplik shakli va a/an olmaydi."
+  },
+  {
+    "id": "u070-03",
+    "unit": 70,
+    "q": "The news ___ very depressing today.",
+    "options": [
+      "are",
+      "is"
+    ],
+    "answer": "is",
+    "explainUz": "news oxiri -s bilan tugasa ham sanalmaydigan ot, shuning uchun birlikdagi fe'l (is) bilan keladi."
+  },
+  {
+    "id": "u070-04",
+    "unit": 70,
+    "q": "We didn't have much ___ — just one small suitcase each.",
+    "options": [
+      "luggages",
+      "luggage",
+      "a luggage"
+    ],
+    "answer": "luggage",
+    "explainUz": "luggage sanalmaydigan ot; bitta narsa haqida gapirish uchun a suitcase yoki a piece of luggage deyiladi."
+  },
+  {
+    "id": "u070-05",
+    "unit": 70,
+    "q": "My brother is looking for ___. He wants to work in a hotel.",
+    "options": [
+      "job",
+      "a work",
+      "a job"
+    ],
+    "answer": "a job",
+    "explainUz": "job sanaladigan ot va a bilan keladi; work esa sanalmaydi, a work deyilmaydi."
+  },
+  {
+    "id": "u070-06",
+    "unit": 70,
+    "q": "I can't come out tonight — I've got a lot of ___ to finish.",
+    "options": [
+      "work",
+      "works",
+      "a work"
+    ],
+    "answer": "work",
+    "explainUz": "'Ish, vazifa' maʼnosida work sanalmaydigan ot, koʻplik shakli ham, a ham olmaydi."
+  },
+  {
+    "id": "u070-07",
+    "unit": 70,
+    "q": "We had ___ yesterday — it was sunny and warm all day.",
+    "options": [
+      "a lovely weather",
+      "lovely weather",
+      "lovely weathers"
+    ],
+    "answer": "lovely weather",
+    "explainUz": "weather sanalmaydi, sifat bilan kelsa ham a qoʻyilmaydi (a lovely day esa toʻgʻri)."
+  },
+  {
+    "id": "u070-08",
+    "unit": 70,
+    "q": "How was ___ to Samarkand? Did you enjoy it?",
+    "options": [
+      "your travel",
+      "your trip"
+    ],
+    "answer": "your trip",
+    "explainUz": "travel umumiy maʼnoda sanalmaydi; bitta aniq safar uchun sanaladigan trip yoki journey ishlatiladi."
+  },
+  {
+    "id": "u070-09",
+    "unit": 70,
+    "q": "Let me give you ___: always back up your files.",
+    "options": [
+      "an advice",
+      "some advices",
+      "a piece of advice"
+    ],
+    "answer": "a piece of advice",
+    "explainUz": "Sanalmaydigan otni bitta qilib aytish uchun a piece of ... tuzilmasi ishlatiladi."
+  },
+  {
+    "id": "u070-10",
+    "unit": 70,
+    "q": "The hotel was nice, and the ___ around it was beautiful — mountains everywhere.",
+    "options": [
+      "scenery",
+      "sceneries",
+      "a scenery"
+    ],
+    "answer": "scenery",
+    "explainUz": "scenery (manzara) sanalmaydigan ot, koʻplik shakli yoʻq."
+  },
+  {
+    "id": "u070-11",
+    "unit": 70,
+    "q": "The students have made a lot of ___ with their English this term.",
+    "options": [
+      "progresses",
+      "progress",
+      "a progress"
+    ],
+    "answer": "progress",
+    "explainUz": "progress sanalmaydigan ot: a lot of progress deyiladi, progresses emas."
+  },
+  {
+    "id": "u070-12",
+    "unit": 70,
+    "q": "The storm caused a lot of ___ to houses near the coast.",
+    "options": [
+      "damages",
+      "a damage",
+      "damage"
+    ],
+    "answer": "damage",
+    "explainUz": "'Zarar, shikast' maʼnosida damage sanalmaydi, shuning uchun koʻplik va a ishlatilmaydi."
+  },
+  {
+    "id": "u071-01",
+    "unit": 71,
+    "q": "My sister is ___. She works at a hospital in Tashkent.",
+    "options": [
+      "nurse",
+      "a nurse",
+      "the nurse"
+    ],
+    "answer": "a nurse",
+    "explainUz": "Kasbni aytganda birlikdagi sanaladigan ot oldidan a/an qoʻyiladi."
+  },
+  {
+    "id": "u071-02",
+    "unit": 71,
+    "q": "Ali and Bobur are ___ at the same university.",
+    "options": [
+      "students",
+      "a students",
+      "student"
+    ],
+    "answer": "students",
+    "explainUz": "Koʻplikdagi ot oldidan a/an qoʻyilmaydi; ikki kishi haqida gapirilyapti, shuning uchun students."
+  },
+  {
+    "id": "u071-03",
+    "unit": 71,
+    "q": "What a beautiful bird! Is it ___?",
+    "options": [
+      "eagle",
+      "eagles",
+      "an eagle"
+    ],
+    "answer": "an eagle",
+    "explainUz": "Narsaning nima ekanini aytganda birlikdagi sanaladigan ot bilan a/an kerak; unli tovushdan oldin an."
+  },
+  {
+    "id": "u071-04",
+    "unit": 71,
+    "q": "I'd like to become ___ when I finish school.",
+    "options": [
+      "an engineer",
+      "engineer",
+      "engineers"
+    ],
+    "answer": "an engineer",
+    "explainUz": "Kim boʻlish haqida gapirganda kasb oldidan a/an qoʻyiladi; engineer unli bilan boshlangani uchun an."
+  },
+  {
+    "id": "u071-05",
+    "unit": 71,
+    "q": "There were ___ people waiting outside the shop when it opened.",
+    "options": [
+      "a",
+      "some",
+      "an"
+    ],
+    "answer": "some",
+    "explainUz": "Koʻplikdagi otlar bilan a/an emas, some ishlatiladi (bir nechta, aniq soni nomaʼlum)."
+  },
+  {
+    "id": "u071-06",
+    "unit": 71,
+    "q": "Is the Volga ___ or a lake?",
+    "options": [
+      "river",
+      "the river",
+      "a river"
+    ],
+    "answer": "a river",
+    "explainUz": "Biror narsaning qanday turdagi narsa ekanini aytganda birlikdagi ot a bilan keladi."
+  },
+  {
+    "id": "u071-07",
+    "unit": 71,
+    "q": "Don't go out without ___ — it's going to rain.",
+    "options": [
+      "an umbrella",
+      "umbrella",
+      "some umbrella"
+    ],
+    "answer": "an umbrella",
+    "explainUz": "umbrella sanaladigan birlikdagi ot, yolgʻiz ishlatilmaydi; unli tovushdan oldin an keladi."
+  },
+  {
+    "id": "u071-08",
+    "unit": 71,
+    "q": "I saw ___ in the park this morning — they were feeding the ducks.",
+    "options": [
+      "a children",
+      "some children",
+      "child"
+    ],
+    "answer": "some children",
+    "explainUz": "children koʻplikdagi ot, a bilan kelmaydi; nechta ekanini aytmasdan some ishlatiladi."
+  },
+  {
+    "id": "u071-09",
+    "unit": 71,
+    "q": "Rome and Paris are ___ cities.",
+    "options": [
+      "a beautiful",
+      "beautiful"
+    ],
+    "answer": "beautiful",
+    "explainUz": "Ot koʻplikda (cities) boʻlgani uchun oldidan a qoʻyilmaydi, sifat boʻlsa ham."
+  },
+  {
+    "id": "u071-10",
+    "unit": 71,
+    "q": "Her husband is ___ person — everyone likes him.",
+    "options": [
+      "very kind",
+      "the very kind",
+      "a very kind"
+    ],
+    "answer": "a very kind",
+    "explainUz": "Birlikdagi sanaladigan ot (person) oldida sifat boʻlsa ham a kerak: a + sifat + ot."
+  },
+  {
+    "id": "u071-11",
+    "unit": 71,
+    "q": "We waited for ___ hour before the doctor saw us.",
+    "options": [
+      "a",
+      "an",
+      "some"
+    ],
+    "answer": "an",
+    "explainUz": "hour soʻzida h oʻqilmaydi va unli tovush bilan boshlanadi, shuning uchun an ishlatiladi."
+  },
+  {
+    "id": "u071-12",
+    "unit": 71,
+    "q": "My grandfather was ___ for forty years before he retired.",
+    "options": [
+      "builder",
+      "builders",
+      "a builder"
+    ],
+    "answer": "a builder",
+    "explainUz": "Kimningdir kasbini aytganda birlikdagi ot oldidan a/an qoʻyiladi."
+  },
+  {
+    "id": "u072-01",
+    "unit": 72,
+    "q": "I've got a cat and a dog. ___ cat is black, and the dog is white.",
+    "options": [
+      "A",
+      "The"
+    ],
+    "answer": "The",
+    "explainUz": "Mushuk avval tilga olingan, endi qaysi mushuk ekani maʼlum, shuning uchun the."
+  },
+  {
+    "id": "u072-02",
+    "unit": 72,
+    "q": "Last summer we stayed in ___ small hotel by the sea. It had only ten rooms.",
+    "options": [
+      "a",
+      "the"
+    ],
+    "answer": "a",
+    "explainUz": "Mehmonxona birinchi marta tilga olinmoqda va tinglovchi uni bilmaydi, shuning uchun a."
+  },
+  {
+    "id": "u072-03",
+    "unit": 72,
+    "q": "Can you close ___ window, please? It's cold in here.",
+    "options": [
+      "the",
+      "a"
+    ],
+    "answer": "the",
+    "explainUz": "Xonadagi qaysi deraza haqida gap ketayotgani ikkala tomonga ham aniq, shuning uchun the."
+  },
+  {
+    "id": "u072-04",
+    "unit": 72,
+    "q": "Where's Kamola? — She's in ___ kitchen, making tea.",
+    "options": [
+      "a",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Uydagi oshxona bitta va qaysi ekani aniq, shuning uchun the ishlatiladi."
+  },
+  {
+    "id": "u072-05",
+    "unit": 72,
+    "q": "Excuse me, where is ___ nearest bus stop?",
+    "options": [
+      "the",
+      "a"
+    ],
+    "answer": "the",
+    "explainUz": "Eng yaqin bekat faqat bitta boʻladi; orttirma daraja (nearest) bilan the ishlatiladi."
+  },
+  {
+    "id": "u072-06",
+    "unit": 72,
+    "q": "Is there ___ bank near here? I need some cash.",
+    "options": [
+      "the",
+      "a"
+    ],
+    "answer": "a",
+    "explainUz": "Har qanday bank haqida soʻralmoqda, aniq bittasi emas, shuning uchun a."
+  },
+  {
+    "id": "u072-07",
+    "unit": 72,
+    "q": "I'm going to ___ airport to meet my cousin.",
+    "options": [
+      "an",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Shaharning aeroporti odatda bitta va qaysi ekani tushunarli, shuning uchun the."
+  },
+  {
+    "id": "u072-08",
+    "unit": 72,
+    "q": "You look tired. Would you like ___ cup of tea?",
+    "options": [
+      "a",
+      "the"
+    ],
+    "answer": "a",
+    "explainUz": "Aniq bir piyola emas, har qanday bitta piyola choy taklif qilinmoqda, shuning uchun a."
+  },
+  {
+    "id": "u072-09",
+    "unit": 72,
+    "q": "Our flat is on ___ third floor.",
+    "options": [
+      "a",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Tartib sonlar (first, second, third) bilan odatda the ishlatiladi, chunki uchinchi qavat bitta."
+  },
+  {
+    "id": "u072-10",
+    "unit": 72,
+    "q": "It was ___ lovely day, so we had lunch outside.",
+    "options": [
+      "the",
+      "a"
+    ],
+    "answer": "a",
+    "explainUz": "Kunni tasvirlayapmiz (qanday kun edi), aniq maʼlum kunni ajratmayapmiz, shuning uchun a."
+  },
+  {
+    "id": "u072-11",
+    "unit": 72,
+    "q": "Who is ___ woman in the red coat over there?",
+    "options": [
+      "the",
+      "a"
+    ],
+    "answer": "the",
+    "explainUz": "in the red coat qaysi ayol ekanini aniqlab beradi, shuning uchun the."
+  },
+  {
+    "id": "u072-12",
+    "unit": 72,
+    "q": "Please turn off ___ lights when you leave the office.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Ofisdagi aniq chiroqlar nazarda tutilmoqda, umuman chiroqlar emas, shuning uchun the."
+  },
+  {
+    "id": "u073-01",
+    "unit": 73,
+    "q": "___ moon looks very bright tonight.",
+    "options": [
+      "A",
+      "The",
+      "— (no article)"
+    ],
+    "answer": "The",
+    "explainUz": "Oy yagona narsa, shuning uchun the moon deyiladi (the sun, the world kabi)."
+  },
+  {
+    "id": "u073-02",
+    "unit": 73,
+    "q": "Who is the richest person in ___ world?",
+    "options": [
+      "— (no article)",
+      "a",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Dunyo bitta, shuning uchun the world deyiladi."
+  },
+  {
+    "id": "u073-03",
+    "unit": 73,
+    "q": "We spent the whole day swimming in ___ sea.",
+    "options": [
+      "the",
+      "a",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "the sea, the sky, the ground kabi iboralarda doimo the ishlatiladi."
+  },
+  {
+    "id": "u073-04",
+    "unit": 73,
+    "q": "I don't often go to ___ cinema these days.",
+    "options": [
+      "— (no article)",
+      "the",
+      "a"
+    ],
+    "answer": "the",
+    "explainUz": "go to the cinema / the theatre iboralarida the ishlatiladi."
+  },
+  {
+    "id": "u073-05",
+    "unit": 73,
+    "q": "What's on ___ television tonight? Anything good to watch?",
+    "options": [
+      "— (no article)",
+      "the",
+      "a"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Koʻrsatuvlar maʼnosida television / TV artiklsiz ishlatiladi: watch TV, on television."
+  },
+  {
+    "id": "u073-06",
+    "unit": 73,
+    "q": "I heard the news on ___ radio this morning.",
+    "options": [
+      "a",
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Radioni tinglash haqida gapirganda the radio deyiladi (televisiondan farqli)."
+  },
+  {
+    "id": "u073-07",
+    "unit": 73,
+    "q": "What time do you usually have ___ breakfast?",
+    "options": [
+      "the",
+      "— (no article)",
+      "a"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Ovqat nomlari (breakfast, lunch, dinner) odatda artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u073-08",
+    "unit": 73,
+    "q": "We had ___ wonderful dinner at Nodira's house last night.",
+    "options": [
+      "a",
+      "the",
+      "— (no article)"
+    ],
+    "answer": "a",
+    "explainUz": "Ovqat nomi oldida sifat boʻlsa (wonderful dinner), a qoʻyiladi."
+  },
+  {
+    "id": "u073-09",
+    "unit": 73,
+    "q": "The train to Bukhara leaves from ___ platform 4.",
+    "options": [
+      "the",
+      "— (no article)",
+      "a"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Ot + raqam tuzilmasida (platform 4, room 12, page 5) artikl qoʻyilmaydi."
+  },
+  {
+    "id": "u073-10",
+    "unit": 73,
+    "q": "My sister and I were born on ___ same day, but four years apart.",
+    "options": [
+      "a",
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "same soʻzi doimo the bilan keladi: the same."
+  },
+  {
+    "id": "u073-11",
+    "unit": 73,
+    "q": "Look up at ___ sky! There are so many stars tonight.",
+    "options": [
+      "the",
+      "— (no article)",
+      "a"
+    ],
+    "answer": "the",
+    "explainUz": "Osmon bitta deb qaraladi, shuning uchun the sky deyiladi."
+  },
+  {
+    "id": "u073-12",
+    "unit": 73,
+    "q": "Please open your books at ___ page 32.",
+    "options": [
+      "a",
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "page 32 kabi ot + raqam birikmasida artikl ishlatilmaydi."
+  },
+  {
+    "id": "u074-01",
+    "unit": 74,
+    "q": "Aziz is fifteen, so he still goes to ___ school.",
+    "options": [
+      "— (no article)",
+      "the",
+      "a"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Oʻquvchi sifatida maktabga borish (asosiy maqsad) go to school deyiladi, artiklsiz."
+  },
+  {
+    "id": "u074-02",
+    "unit": 74,
+    "q": "My mother went to ___ school this afternoon to talk to my teacher.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Ona oʻqish uchun emas, binoga tashrif buyurish uchun borgan, shuning uchun the school."
+  },
+  {
+    "id": "u074-03",
+    "unit": 74,
+    "q": "After she finished ___ university, she got a job in a bank.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Talaba sifatida oʻqish maʼnosida university artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u074-04",
+    "unit": 74,
+    "q": "His uncle is in ___ prison for stealing a car.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Mahbus sifatida qamoqda boʻlish in prison deyiladi, artiklsiz."
+  },
+  {
+    "id": "u074-05",
+    "unit": 74,
+    "q": "Some journalists were allowed into ___ prison to film a documentary.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Jurnalistlar mahbus emas, binoga boshqa maqsadda kirgan, shuning uchun the prison."
+  },
+  {
+    "id": "u074-06",
+    "unit": 74,
+    "q": "I went to ___ hospital to visit my friend Lola, who broke her leg.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Bemor sifatida emas, kimnidir koʻrgani borilganda the hospital deyiladi."
+  },
+  {
+    "id": "u074-07",
+    "unit": 74,
+    "q": "I'm really tired. I'm going to ___ bed.",
+    "options": [
+      "the",
+      "— (no article)",
+      "a"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Uxlash maʼnosida go to bed iborasi artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u074-08",
+    "unit": 74,
+    "q": "What time do you usually finish ___ work?",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Ish joyi / ish kuni maʼnosida work artiklsiz: go to work, finish work."
+  },
+  {
+    "id": "u074-09",
+    "unit": 74,
+    "q": "It's getting late. Let's go ___.",
+    "options": [
+      "to home",
+      "home",
+      "to the home"
+    ],
+    "answer": "home",
+    "explainUz": "go home iborasida na to, na artikl ishlatiladi."
+  },
+  {
+    "id": "u074-10",
+    "unit": 74,
+    "q": "My grandparents go to ___ church every Sunday.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Ibodat qilish uchun borilganda go to church deyiladi, artiklsiz."
+  },
+  {
+    "id": "u074-11",
+    "unit": 74,
+    "q": "Jasur has been in ___ hospital for a week since his operation.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Britaniya ingliz tilida bemor sifatida kasalxonada yotish in hospital deyiladi."
+  },
+  {
+    "id": "u074-12",
+    "unit": 74,
+    "q": "Sailors often spend several months at ___ sea.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Kemada safarda boʻlish maʼnosida at sea iborasi artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u075-01",
+    "unit": 75,
+    "q": "Most ___ enjoy playing outside.",
+    "options": [
+      "the children",
+      "children"
+    ],
+    "answer": "children",
+    "explainUz": "Umuman bolalar haqida gapirilmoqda; umumiy maʼnoda koʻplikdagi ot the siz ishlatiladi."
+  },
+  {
+    "id": "u075-02",
+    "unit": 75,
+    "q": "I love ___ — especially jazz and classical.",
+    "options": [
+      "music",
+      "the music"
+    ],
+    "answer": "music",
+    "explainUz": "Umuman musiqa haqida gapirganda the qoʻyilmaydi."
+  },
+  {
+    "id": "u075-03",
+    "unit": 75,
+    "q": "___ in this film was fantastic. Who wrote it?",
+    "options": [
+      "Music",
+      "The music"
+    ],
+    "answer": "The music",
+    "explainUz": "Aniq bir filmdagi musiqa nazarda tutilgan, shuning uchun the ishlatiladi."
+  },
+  {
+    "id": "u075-04",
+    "unit": 75,
+    "q": "Do you think ___ is more important than money?",
+    "options": [
+      "the health",
+      "health"
+    ],
+    "answer": "health",
+    "explainUz": "Sogʻliq umumiy, mavhum tushuncha sifatida artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u075-05",
+    "unit": 75,
+    "q": "Could you pass me ___ salt, please?",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Stoldagi aniq tuz idishi nazarda tutilmoqda, shuning uchun the."
+  },
+  {
+    "id": "u075-06",
+    "unit": 75,
+    "q": "___ is bad for your teeth.",
+    "options": [
+      "The sugar",
+      "Sugar"
+    ],
+    "answer": "Sugar",
+    "explainUz": "Umuman shakar haqida gap ketmoqda; umumiy maʼnoda sanalmaydigan ot the siz keladi."
+  },
+  {
+    "id": "u075-07",
+    "unit": 75,
+    "q": "___ is one of the most important things in life.",
+    "options": [
+      "Friendship",
+      "The friendship"
+    ],
+    "answer": "Friendship",
+    "explainUz": "Doʻstlik umumiy tushuncha sifatida ishlatilgan, shuning uchun artikl kerak emas."
+  },
+  {
+    "id": "u075-08",
+    "unit": 75,
+    "q": "Did you enjoy ___ we had last night? Your mum is a great cook.",
+    "options": [
+      "food",
+      "the food"
+    ],
+    "answer": "the food",
+    "explainUz": "Kecha yeyilgan aniq ovqat nazarda tutilgan (we had last night), shuning uchun the."
+  },
+  {
+    "id": "u075-09",
+    "unit": 75,
+    "q": "This book is about ___ of a famous scientist.",
+    "options": [
+      "the life",
+      "life"
+    ],
+    "answer": "the life",
+    "explainUz": "of a famous scientist qaysi hayot ekanini aniqlaydi, shuning uchun the life."
+  },
+  {
+    "id": "u075-10",
+    "unit": 75,
+    "q": "Some people think that ___ is getting harder every year.",
+    "options": [
+      "the life",
+      "life"
+    ],
+    "answer": "life",
+    "explainUz": "Hayot umumiy maʼnoda ishlatilmoqda, shuning uchun the qoʻyilmaydi."
+  },
+  {
+    "id": "u075-11",
+    "unit": 75,
+    "q": "In general, ___ sleep a lot during the day.",
+    "options": [
+      "cats",
+      "the cats"
+    ],
+    "answer": "cats",
+    "explainUz": "Umuman mushuklar haqida gapirganda koʻplikdagi ot artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u075-12",
+    "unit": 75,
+    "q": "Look at ___ on that tree! They're almost ready to eat.",
+    "options": [
+      "apples",
+      "the apples"
+    ],
+    "answer": "the apples",
+    "explainUz": "Aniq bir daraxtdagi olmalar nazarda tutilgan, shuning uchun the."
+  },
+  {
+    "id": "u076-01",
+    "unit": 76,
+    "q": "___ is the fastest land animal in the world.",
+    "options": [
+      "Cheetah",
+      "The cheetahs",
+      "The cheetah"
+    ],
+    "answer": "The cheetah",
+    "explainUz": "Butun bir hayvon turi haqida gapirganda the + birlikdagi ot ishlatilishi mumkin."
+  },
+  {
+    "id": "u076-02",
+    "unit": 76,
+    "q": "Can you play ___? We need someone for our band.",
+    "options": [
+      "the guitar",
+      "guitar"
+    ],
+    "answer": "the guitar",
+    "explainUz": "Britaniya ingliz tilida cholgʻu asboblarini chalish play the + asbob nomi bilan aytiladi."
+  },
+  {
+    "id": "u076-03",
+    "unit": 76,
+    "q": "Who invented ___?",
+    "options": [
+      "a telephone",
+      "the telephone",
+      "telephone"
+    ],
+    "answer": "the telephone",
+    "explainUz": "Ixtiro yoki qurilmaning turi haqida umumiy gapirganda the ishlatiladi."
+  },
+  {
+    "id": "u076-04",
+    "unit": 76,
+    "q": "I found all the information I needed on ___.",
+    "options": [
+      "internet",
+      "an internet",
+      "the internet"
+    ],
+    "answer": "the internet",
+    "explainUz": "Internet yagona tizim boʻlgani uchun the internet deyiladi."
+  },
+  {
+    "id": "u076-05",
+    "unit": 76,
+    "q": "The government should do more to help ___.",
+    "options": [
+      "the poor",
+      "poor",
+      "the poors"
+    ],
+    "answer": "the poor",
+    "explainUz": "the + sifat bir guruh odamlarni bildiradi (the poor = kambagʻallar) va -s olmaydi."
+  },
+  {
+    "id": "u076-06",
+    "unit": 76,
+    "q": "This bus has special seats for ___.",
+    "options": [
+      "elderly",
+      "the elderlies",
+      "the elderly"
+    ],
+    "answer": "the elderly",
+    "explainUz": "the elderly = keksa odamlar; the + sifat koʻplik maʼnosini beradi, -s qoʻshilmaydi."
+  },
+  {
+    "id": "u076-07",
+    "unit": 76,
+    "q": "___ are famous for drinking a lot of tea.",
+    "options": [
+      "The British",
+      "British",
+      "The Britishes"
+    ],
+    "answer": "The British",
+    "explainUz": "-sh/-ch bilan tugaydigan millat nomlari xalqni bildirganda the bilan keladi va -s olmaydi."
+  },
+  {
+    "id": "u076-08",
+    "unit": 76,
+    "q": "___ invented paper about two thousand years ago.",
+    "options": [
+      "Chinese",
+      "The Chineses",
+      "The Chinese"
+    ],
+    "answer": "The Chinese",
+    "explainUz": "-ese bilan tugaydigan millat nomi butun xalqni bildirganda the + Chinese, -s siz."
+  },
+  {
+    "id": "u076-09",
+    "unit": 76,
+    "q": "The new law will give more money to ___.",
+    "options": [
+      "the unemployed",
+      "unemployed",
+      "the unemployeds"
+    ],
+    "answer": "the unemployed",
+    "explainUz": "the unemployed = ishsizlar; the + sifat odamlar guruhini bildiradi."
+  },
+  {
+    "id": "u076-10",
+    "unit": 76,
+    "q": "___ is in danger because people are destroying its forests.",
+    "options": [
+      "Tiger",
+      "The tiger",
+      "A tigers"
+    ],
+    "answer": "The tiger",
+    "explainUz": "Hayvon turi haqida umumiy gapirganda the + birlikdagi ot ishlatiladi (its ham birlikka ishora qiladi)."
+  },
+  {
+    "id": "u076-11",
+    "unit": 76,
+    "q": "Kamol plays ___ in a small jazz band.",
+    "options": [
+      "saxophone",
+      "the saxophone"
+    ],
+    "answer": "the saxophone",
+    "explainUz": "Musiqa asbobini chalish haqida gapirganda the qoʻyiladi: play the saxophone."
+  },
+  {
+    "id": "u076-12",
+    "unit": 76,
+    "q": "___ make excellent cheese and wine.",
+    "options": [
+      "The French",
+      "French",
+      "The Frenches"
+    ],
+    "answer": "The French",
+    "explainUz": "French xalqni bildirganda the bilan ishlatiladi va koʻplik -s olmaydi."
+  },
+  {
+    "id": "u077-01",
+    "unit": 77,
+    "q": "___ Rossi is our new head teacher.",
+    "options": [
+      "The Mrs",
+      "Mrs"
+    ],
+    "answer": "Mrs",
+    "explainUz": "Kishi ismlari va Mr/Mrs/Doctor kabi unvonlar bilan the ishlatilmaydi."
+  },
+  {
+    "id": "u077-02",
+    "unit": 77,
+    "q": "We're having dinner with ___ Aliyevs on Saturday.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Butun oilani familiya orqali aytganda the + familiya + s ishlatiladi."
+  },
+  {
+    "id": "u077-03",
+    "unit": 77,
+    "q": "My cousin lives in ___ Netherlands.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Koʻplik shaklidagi davlat nomlari the bilan keladi: the Netherlands."
+  },
+  {
+    "id": "u077-04",
+    "unit": 77,
+    "q": "My cousin is studying medicine in ___ Germany.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Koʻpchilik davlat nomlari artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u077-05",
+    "unit": 77,
+    "q": "Bilbao is a city in ___ northern Spain.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "northern/southern + davlat nomi tuzilmasida the ishlatilmaydi."
+  },
+  {
+    "id": "u077-06",
+    "unit": 77,
+    "q": "___ Everest is the highest mountain in the world.",
+    "options": [
+      "The Mount",
+      "Mount"
+    ],
+    "answer": "Mount",
+    "explainUz": "Alohida togʻ nomlari the siz ishlatiladi: Mount Everest."
+  },
+  {
+    "id": "u077-07",
+    "unit": 77,
+    "q": "We went skiing in ___ Alps last winter.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Togʻ tizmalari (koʻplikdagi nomlar) the bilan keladi: the Alps."
+  },
+  {
+    "id": "u077-08",
+    "unit": 77,
+    "q": "___ Nile flows through Egypt and Sudan.",
+    "options": [
+      "The",
+      "— (no article)"
+    ],
+    "answer": "The",
+    "explainUz": "Daryo nomlari doimo the bilan ishlatiladi."
+  },
+  {
+    "id": "u077-09",
+    "unit": 77,
+    "q": "___ Baikal is the deepest lake in the world.",
+    "options": [
+      "The Lake",
+      "Lake"
+    ],
+    "answer": "Lake",
+    "explainUz": "Koʻl nomlari odatda the siz: Lake Baikal."
+  },
+  {
+    "id": "u077-10",
+    "unit": 77,
+    "q": "The ship crossed ___ Pacific in three weeks.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Okean va dengiz nomlari the bilan keladi: the Pacific."
+  },
+  {
+    "id": "u077-11",
+    "unit": 77,
+    "q": "Tashkent is in ___ east of Uzbekistan.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "the north / the east of + joy nomi tuzilmasida the ishlatiladi."
+  },
+  {
+    "id": "u077-12",
+    "unit": 77,
+    "q": "Very few people live in ___ Sahara.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Choʻl nomlari the bilan ishlatiladi: the Sahara."
+  },
+  {
+    "id": "u078-01",
+    "unit": 78,
+    "q": "Our office is on ___ Navoi Street.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Koʻcha va xiyobon nomlari odatda artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u078-02",
+    "unit": 78,
+    "q": "We landed at ___ Heathrow Airport at 6 a.m.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Joy nomi + Airport/Station kabi nomlar the siz ishlatiladi."
+  },
+  {
+    "id": "u078-03",
+    "unit": 78,
+    "q": "She studied medicine at ___ Edinburgh University.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Shahar nomi + University tuzilmasida the qoʻyilmaydi."
+  },
+  {
+    "id": "u078-04",
+    "unit": 78,
+    "q": "My brother is a student at ___ University of Manchester.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "the ... of ... shaklidagi nomlar the bilan keladi: the University of Manchester."
+  },
+  {
+    "id": "u078-05",
+    "unit": 78,
+    "q": "We stayed at ___ Hilton during our trip to Istanbul.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Mehmonxona nomlari odatda the bilan ishlatiladi."
+  },
+  {
+    "id": "u078-06",
+    "unit": 78,
+    "q": "Have you ever visited ___ British Museum?",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Muzey, teatr va galereya nomlari odatda the bilan keladi."
+  },
+  {
+    "id": "u078-07",
+    "unit": 78,
+    "q": "Let's meet outside ___ McDonald's at five.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Asoschi nomi + 's bilan ataladigan doʻkon va restoranlar the siz ishlatiladi."
+  },
+  {
+    "id": "u078-08",
+    "unit": 78,
+    "q": "We visited ___ Tower of London on our first day.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "of bilan tuzilgan nomlar the oladi: the Tower of London."
+  },
+  {
+    "id": "u078-09",
+    "unit": 78,
+    "q": "I read about it in ___ Times this morning.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "the",
+    "explainUz": "Gazeta nomlari odatda the bilan ishlatiladi."
+  },
+  {
+    "id": "u078-10",
+    "unit": 78,
+    "q": "Uzbekistan joined ___ United Nations in 1992.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "the",
+    "explainUz": "Tashkilot nomlari (ayniqsa United/Union soʻzi boʻlsa) the bilan keladi."
+  },
+  {
+    "id": "u078-11",
+    "unit": 78,
+    "q": "On Sunday we had a picnic in ___ Hyde Park.",
+    "options": [
+      "the",
+      "— (no article)"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Bogʻ va park nomlari odatda artiklsiz ishlatiladi."
+  },
+  {
+    "id": "u078-12",
+    "unit": 78,
+    "q": "The King's official home in London is ___ Buckingham Palace.",
+    "options": [
+      "— (no article)",
+      "the"
+    ],
+    "answer": "— (no article)",
+    "explainUz": "Joy nomi + Palace/Castle kabi nomlar the siz ishlatiladi."
+  },
+  {
+    "id": "u079-01",
+    "unit": 79,
+    "q": "I need ___ new jeans — these ones have a hole in them.",
+    "options": [
+      "a",
+      "a pair of",
+      "one"
+    ],
+    "answer": "a pair of",
+    "explainUz": "jeans doim koʻplikda; bittasini aytish uchun a pair of jeans ishlatiladi."
+  },
+  {
+    "id": "u079-02",
+    "unit": 79,
+    "q": "These scissors ___ very sharp, so be careful.",
+    "options": [
+      "are",
+      "is"
+    ],
+    "answer": "are",
+    "explainUz": "scissors ikki qismli narsa sifatida koʻplikdagi ot hisoblanadi va are bilan keladi."
+  },
+  {
+    "id": "u079-03",
+    "unit": 79,
+    "q": "Maths ___ my favourite subject when I was at school.",
+    "options": [
+      "were",
+      "was"
+    ],
+    "answer": "was",
+    "explainUz": "maths -s bilan tugasa ham birlikdagi ot, shuning uchun was ishlatiladi."
+  },
+  {
+    "id": "u079-04",
+    "unit": 79,
+    "q": "The police ___ looking for a man in a black jacket.",
+    "options": [
+      "is",
+      "are"
+    ],
+    "answer": "are",
+    "explainUz": "police doimo koʻplikdagi fe'l bilan ishlatiladi."
+  },
+  {
+    "id": "u079-05",
+    "unit": 79,
+    "q": "Athletics ___ very popular in Kenya.",
+    "options": [
+      "is",
+      "are"
+    ],
+    "answer": "is",
+    "explainUz": "athletics sport turi nomi boʻlib, -s ga qaramay birlikdagi fe'l bilan keladi."
+  },
+  {
+    "id": "u079-06",
+    "unit": 79,
+    "q": "There ___ hundreds of people at the concert last night.",
+    "options": [
+      "was",
+      "were"
+    ],
+    "answer": "were",
+    "explainUz": "people koʻplikdagi ot (person ning koʻpligi), shuning uchun were."
+  },
+  {
+    "id": "u079-07",
+    "unit": 79,
+    "q": "Five kilometres ___ a long way to walk in this heat.",
+    "options": [
+      "are",
+      "is"
+    ],
+    "answer": "is",
+    "explainUz": "Masofa bitta miqdor sifatida qaraladi, shuning uchun koʻplik shakli boʻlsa ham is."
+  },
+  {
+    "id": "u079-08",
+    "unit": 79,
+    "q": "My glasses ___ broken — I sat on them by mistake.",
+    "options": [
+      "is",
+      "are"
+    ],
+    "answer": "are",
+    "explainUz": "glasses (koʻzoynak) ikki qismli narsa, koʻplikdagi fe'l bilan ishlatiladi."
+  },
+  {
+    "id": "u079-09",
+    "unit": 79,
+    "q": "Where ___ my trousers? I left them on the chair.",
+    "options": [
+      "are",
+      "is"
+    ],
+    "answer": "are",
+    "explainUz": "trousers koʻplikdagi ot, shuning uchun are bilan keladi (them ham shuni koʻrsatadi)."
+  },
+  {
+    "id": "u079-10",
+    "unit": 79,
+    "q": "This TV series ___ really popular in Uzbekistan right now.",
+    "options": [
+      "are",
+      "is"
+    ],
+    "answer": "is",
+    "explainUz": "series birlik va koʻplikda bir xil shaklda; this koʻrsatganidek bu yerda birlik, shuning uchun is."
+  },
+  {
+    "id": "u079-11",
+    "unit": 79,
+    "q": "A bicycle is ___ cheap means of transport.",
+    "options": [
+      "— (no article)",
+      "a"
+    ],
+    "answer": "a",
+    "explainUz": "means bu yerda birlikdagi ot (bitta usul), shuning uchun a qoʻyiladi."
+  },
+  {
+    "id": "u079-12",
+    "unit": 79,
+    "q": "Three hundred dollars ___ too much for a pair of shoes.",
+    "options": [
+      "is",
+      "are"
+    ],
+    "answer": "is",
+    "explainUz": "Pul miqdori bitta summa sifatida qaraladi va birlikdagi fe'l bilan keladi."
+  },
+  {
+    "id": "u080-01",
+    "unit": 80,
+    "q": "I left my keys on the ___.",
+    "options": [
+      "table kitchen",
+      "kitchen table",
+      "kitchen's table"
+    ],
+    "answer": "kitchen table",
+    "explainUz": "Ot + ot birikmasida birinchi ot ikkinchisini tasvirlaydi: kitchen table = oshxona stoli."
+  },
+  {
+    "id": "u080-02",
+    "unit": 80,
+    "q": "Can you buy me a new ___? Mine is very old.",
+    "options": [
+      "teethbrush",
+      "brush of teeth",
+      "toothbrush"
+    ],
+    "answer": "toothbrush",
+    "explainUz": "Ot + ot birikmasida birinchi ot odatda birlikda boʻladi: toothbrush (teethbrush emas)."
+  },
+  {
+    "id": "u080-03",
+    "unit": 80,
+    "q": "We went on a ___ holiday to Turkey.",
+    "options": [
+      "two-week",
+      "two-weeks",
+      "two weeks"
+    ],
+    "answer": "two-week",
+    "explainUz": "Son + ot sifat vazifasida kelganda ot birlikda va chiziqcha bilan yoziladi: a two-week holiday."
+  },
+  {
+    "id": "u080-04",
+    "unit": 80,
+    "q": "Have you got change for a ___ note?",
+    "options": [
+      "ten-pounds",
+      "ten-pound",
+      "ten pound's"
+    ],
+    "answer": "ten-pound",
+    "explainUz": "Son + ot birikmasi boshqa otni tasvirlaganda birinchi ot -s olmaydi: a ten-pound note."
+  },
+  {
+    "id": "u080-05",
+    "unit": 80,
+    "q": "She works in a ___ shop — she sells boots and trainers.",
+    "options": [
+      "shoe",
+      "shoes",
+      "shoe's"
+    ],
+    "answer": "shoe",
+    "explainUz": "Ot + ot birikmasida birinchi ot birlik shaklida qoladi: a shoe shop."
+  },
+  {
+    "id": "u080-06",
+    "unit": 80,
+    "q": "There was a ___ on the motorway, so we were late.",
+    "options": [
+      "car accident",
+      "accident car",
+      "car's accident"
+    ],
+    "answer": "car accident",
+    "explainUz": "Asosiy ot oxirida turadi, birinchi ot uning turini bildiradi: car accident = avtohalokat."
+  },
+  {
+    "id": "u080-07",
+    "unit": 80,
+    "q": "Their daughter is a ___ girl who loves drawing.",
+    "options": [
+      "five-years-old",
+      "five years old",
+      "five-year-old"
+    ],
+    "answer": "five-year-old",
+    "explainUz": "Ot oldida yoshni bildirganda chiziqchali va birlik shakl ishlatiladi: a five-year-old girl."
+  },
+  {
+    "id": "u080-08",
+    "unit": 80,
+    "q": "Could you get me ___? I'm really thirsty.",
+    "options": [
+      "a water glass",
+      "a glass of water",
+      "a glass water"
+    ],
+    "answer": "a glass of water",
+    "explainUz": "Ichidagi narsa bilan idishni aytganda a glass of water; a water glass esa suv uchun moʻljallangan boʻsh stakan."
+  },
+  {
+    "id": "u080-09",
+    "unit": 80,
+    "q": "Our ___ is broken, so we can't wash any clothes.",
+    "options": [
+      "washing machine",
+      "machine washing",
+      "washing's machine"
+    ],
+    "answer": "washing machine",
+    "explainUz": "Birinchi qism vazifani bildiradi, asosiy ot (machine) oxirida keladi."
+  },
+  {
+    "id": "u080-10",
+    "unit": 80,
+    "q": "I've got tickets for a ___ at the stadium on Saturday.",
+    "options": [
+      "match football",
+      "football's match",
+      "football match"
+    ],
+    "answer": "football match",
+    "explainUz": "Ot + ot birikmasida asosiy ot ikkinchi oʻrinda: football match = futbol oʻyini."
+  },
+  {
+    "id": "u080-11",
+    "unit": 80,
+    "q": "It's a ___ flight from Tashkent to London.",
+    "options": [
+      "seven-hour",
+      "seven-hours",
+      "seven hours"
+    ],
+    "answer": "seven-hour",
+    "explainUz": "Davomiylik ot oldida sifat boʻlib kelsa, ot birlikda va chiziqcha bilan: a seven-hour flight."
+  },
+  {
+    "id": "u080-12",
+    "unit": 80,
+    "q": "My neighbour is a ___ — he drives the number 25.",
+    "options": [
+      "driver bus",
+      "bus driver",
+      "bus's driver"
+    ],
+    "answer": "bus driver",
+    "explainUz": "Kasbni bildiradigan ot + ot birikmasida asosiy ot (driver) oxirida turadi."
+  },
+  {
+    "id": "u081-01",
+    "unit": 81,
+    "q": "This is ___ car. He bought it last month.",
+    "options": [
+      "my brother's",
+      "my brothers",
+      "of my brother"
+    ],
+    "answer": "my brother's",
+    "explainUz": "Kishiga tegishlilikni bildirish uchun odatda 's ishlatiladi: my brother's car."
+  },
+  {
+    "id": "u081-02",
+    "unit": 81,
+    "q": "What's ___? I can't read the sign from here.",
+    "options": [
+      "the name's street",
+      "the street of the name",
+      "the name of the street"
+    ],
+    "answer": "the name of the street",
+    "explainUz": "Narsalar (joy, buyum) uchun odatda of ishlatiladi: the name of the street."
+  },
+  {
+    "id": "u081-03",
+    "unit": 81,
+    "q": "Write your answer at ___.",
+    "options": [
+      "the bottom of the page",
+      "the bottom's page",
+      "the page of the bottom"
+    ],
+    "answer": "the bottom of the page",
+    "explainUz": "Narsaning qismi haqida gapirganda of ishlatiladi: the bottom of the page."
+  },
+  {
+    "id": "u081-04",
+    "unit": 81,
+    "q": "The ___ toys were all over the floor.",
+    "options": [
+      "childrens'",
+      "children",
+      "children's"
+    ],
+    "answer": "children's",
+    "explainUz": "-s bilan tugamaydigan koʻplik otlarga 's qoʻshiladi: children's."
+  },
+  {
+    "id": "u081-05",
+    "unit": 81,
+    "q": "My ___ house is in a village; they moved there when they retired.",
+    "options": [
+      "parent's",
+      "parents'",
+      "parents"
+    ],
+    "answer": "parents'",
+    "explainUz": "-s bilan tugaydigan koʻplik otga faqat apostrof qoʻshiladi: parents' (they ikki kishini bildiradi)."
+  },
+  {
+    "id": "u081-06",
+    "unit": 81,
+    "q": "Have you seen ___ newspaper?",
+    "options": [
+      "today's",
+      "today",
+      "the today's"
+    ],
+    "answer": "today's",
+    "explainUz": "Vaqt soʻzlari bilan 's ishlatiladi: today's newspaper."
+  },
+  {
+    "id": "u081-07",
+    "unit": 81,
+    "q": "I'm going to take ___ holiday next month.",
+    "options": [
+      "a weeks",
+      "a week's",
+      "a week"
+    ],
+    "answer": "a week's",
+    "explainUz": "Vaqt davomiyligini bildirishda 's ishlatiladi: a week's holiday."
+  },
+  {
+    "id": "u081-08",
+    "unit": 81,
+    "q": "___ decision surprised everybody.",
+    "options": [
+      "The company's",
+      "The companys",
+      "The companies's"
+    ],
+    "answer": "The company's",
+    "explainUz": "Tashkilot va guruhlar bilan ham 's ishlatish mumkin: the company's decision."
+  },
+  {
+    "id": "u081-09",
+    "unit": 81,
+    "q": "We were invited to ___ wedding.",
+    "options": [
+      "Aziz's and Malika",
+      "Aziz and Malika's",
+      "Aziz and Malikas"
+    ],
+    "answer": "Aziz and Malika's",
+    "explainUz": "Ikki kishiga birgalikda tegishli narsada 's faqat oxirgi ismga qoʻshiladi."
+  },
+  {
+    "id": "u081-10",
+    "unit": 81,
+    "q": "Our hotel was only ___ walk from the beach.",
+    "options": [
+      "five minutes'",
+      "five minute's",
+      "five-minutes'"
+    ],
+    "answer": "five minutes'",
+    "explainUz": "Vaqt miqdori koʻplikda boʻlsa, -s dan keyin apostrof qoʻyiladi: five minutes' walk."
+  },
+  {
+    "id": "u081-11",
+    "unit": 81,
+    "q": "The ___ tail was wagging happily when we came home.",
+    "options": [
+      "dog's",
+      "dogs's",
+      "dog"
+    ],
+    "answer": "dog's",
+    "explainUz": "Hayvonlarga tegishlilikni ham 's bilan bildiramiz: the dog's tail."
+  },
+  {
+    "id": "u081-12",
+    "unit": 81,
+    "q": "The ___ team won the gold medal.",
+    "options": [
+      "womens'",
+      "women's",
+      "womens"
+    ],
+    "answer": "women's",
+    "explainUz": "women -s siz koʻplik, shuning uchun 's qoʻshiladi: the women's team."
+  }
+]
