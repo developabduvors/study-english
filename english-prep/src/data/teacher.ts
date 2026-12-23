@@ -32,7 +32,11 @@ export const TEACHER_CONTEXT = `The learner's teacher (an Uzbek language centre,
 - "Do you like…?" → "Yes, I do / No, I don't. The reason why is that + S+V. For example / For instance, + S+V. So yeah, I am into … / I am not into …"
 - "What is your favourite…?" → "I am a kind of person who likes different types of …, but if I have to choose only one of them, that would probably be … The reason why is that … For instance … So yeah, I am fond of + noun / V-ing."
 Part 2 / writing "Describe…" answers follow the teacher's sample: hook ("If I had to choose one…, I'd go for…"), what caught my attention, a highlight, feelings, "Looking back…" conclusion.
-Linkers taught: and, but, so, because, or, although / even though (+S+V), despite / in spite of (+noun/V-ing), in case, too … to, … enough to.`;
+Linkers taught: and, but, so, because, or, although / even though (+S+V), despite / in spite of (+noun/V-ing), in case, too … to, … enough to.
+IELTS WRITING TASK 2 method ("IELTS Warrior" slides):
+- Body paragraphs follow the TIEER ladder, one sentence per step: T = general topic sentence with no specific idea yet ("There are several advantages of …"), I = one specific idea ("The main advantage is that …"), E = explanation of how and why ("This means that …", "The reason for this is …"), Ex = a realistic, specific example, no personal stories or invented statistics ("For instance, a [person] who [situation] can [action]"), R = result / final impact ("As a result, …", "Consequently, …").
+- Paraphrasing the question: identical meaning, at least 2 techniques (synonyms, word forms, active → passive, new structure), natural collocations, never 4 or more words in a row copied from the question.
+- "Discuss both views" essay: intro = paraphrase + "In this essay, I will discuss both views and give my own opinion."; body 1 (about 4 sentences) = the view the writer agrees with less: "On the one hand, some people believe that …" + reason + example + result; body 2 (7 sentences) = "On the other hand, others, including myself, believe the latter view is more beneficial for several reasons." + "The primary reason is that …" + explanation + example + "One more crucial factor is that …" + "It means that …" + result; conclusion = "In conclusion, although …, I believe … is more beneficial." with no new ideas.`;
 
 export type TemplateKind = "like" | "favourite";
 
