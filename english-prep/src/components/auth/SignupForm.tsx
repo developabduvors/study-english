@@ -8,16 +8,15 @@ import { LAST_LOGIN_KEY, signupRequestSchema } from "@/lib/auth/shared";
 import { reloadTo } from "@/lib/auth/navigate";
 import { writeStored } from "@/lib/storage";
 import { firstIssue, postAuth } from "./auth-api";
-import { AuthCard, Field } from "./AuthCard";
+import { AuthCard, Field, PasswordInput } from "./AuthCard";
 
 interface SignupFields {
   username: string;
   telegramUsername: string;
   password: string;
-  repeat: string;
 }
 
-const EMPTY_FIELDS: SignupFields = { username: "", telegramUsername: "", password: "", repeat: "" };
+const EMPTY_FIELDS: SignupFields = { username: "", telegramUsername: "", password: "" };
 
 export function SignupForm(): ReactNode {
   const [fields, setFields] = useState<SignupFields>(EMPTY_FIELDS);
@@ -35,10 +34,6 @@ export function SignupForm(): ReactNode {
       setError(firstIssue(parsed));
       return;
     }
-    if (fields.password !== fields.repeat) {
-      setError("Parollar bir xil emas");
-      return;
-    }
     setPending(true);
     setError(null);
     const result = await postAuth("/api/auth/signup", parsed.data);
@@ -52,19 +47,16 @@ export function SignupForm(): ReactNode {
   }
 
   return (
-    <AuthCard title="Roʻyxatdan oʻtish" subtitle="Login, parol va Telegram username">
+    <AuthCard title="Roʻyxatdan oʻtish" subtitle="Bir daqiqalik ish">
       <form className="flex flex-col gap-3" onSubmit={submit}>
-        <Field label="Login" hint="Lotin harf, raqam yoki _ (3–24 ta). Masalan: ali_2008">
+        <Field label="Login" hint="Masalan: ali_2008">
           <input className="input w-full" autoComplete="username" autoCapitalize="none" value={fields.username} onChange={(e) => update("username", e.target.value)} required />
         </Field>
-        <Field label="Telegram username" hint="Parolni unutsangiz, bot kodni faqat shu Telegram akkauntga beradi. Telegram → Sozlamalar → Username.">
+        <Field label="Telegram username" hint="Parolni unutsangiz, kod shu Telegramga keladi">
           <input className="input w-full" placeholder="@username" autoCapitalize="none" value={fields.telegramUsername} onChange={(e) => update("telegramUsername", e.target.value)} required />
         </Field>
         <Field label="Parol" hint="Kamida 8 ta belgi">
-          <input className="input w-full" type="password" autoComplete="new-password" value={fields.password} onChange={(e) => update("password", e.target.value)} required />
-        </Field>
-        <Field label="Parolni takrorlang">
-          <input className="input w-full" type="password" autoComplete="new-password" value={fields.repeat} onChange={(e) => update("repeat", e.target.value)} required />
+          <PasswordInput autoComplete="new-password" value={fields.password} onChange={(value) => update("password", value)} />
         </Field>
         {error ? <Feedback tone="error">{error}</Feedback> : null}
         <button className="btn btn-primary mt-1" type="submit" disabled={pending}>

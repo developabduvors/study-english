@@ -9,7 +9,7 @@ import { LAST_LOGIN_KEY, RESET_CODE_MAX_ATTEMPTS, RESET_CODE_TTL_SECONDS, resetR
 import { reloadTo } from "@/lib/auth/navigate";
 import { useStored } from "@/lib/storage";
 import { firstIssue, postAuth } from "./auth-api";
-import { AuthCard, Field } from "./AuthCard";
+import { AuthCard, Field, PasswordInput } from "./AuthCard";
 
 /** Display-only countdown; the server keeps the real code, its expiry and the attempt count. */
 interface ResetTimer {
@@ -26,10 +26,9 @@ const WARN_AT_SECONDS = 60;
 interface ResetFields {
   code: string;
   password: string;
-  repeat: string;
 }
 
-const EMPTY_FIELDS: ResetFields = { code: "", password: "", repeat: "" };
+const EMPTY_FIELDS: ResetFields = { code: "", password: "" };
 
 /** Seconds until `deadline`, ticking once a second while it is in the future. */
 function useSecondsLeft(deadline: number): number | null {
@@ -82,10 +81,6 @@ export function ForgotForm({ botUsername }: { botUsername: string }): ReactNode 
     const parsed = resetRequestSchema.safeParse({ username, code: fields.code, password: fields.password });
     if (!parsed.success) {
       setError(firstIssue(parsed));
-      return;
-    }
-    if (fields.password !== fields.repeat) {
-      setError("Parollar bir xil emas");
       return;
     }
     setPending(true);
@@ -158,10 +153,7 @@ export function ForgotForm({ botUsername }: { botUsername: string }): ReactNode 
           />
         </Field>
         <Field label="Yangi parol" hint="Kamida 8 ta belgi">
-          <input className="input w-full" type="password" autoComplete="new-password" value={fields.password} onChange={(e) => update("password", e.target.value)} required />
-        </Field>
-        <Field label="Yangi parolni takrorlang">
-          <input className="input w-full" type="password" autoComplete="new-password" value={fields.repeat} onChange={(e) => update("repeat", e.target.value)} required />
+          <PasswordInput autoComplete="new-password" value={fields.password} onChange={(value) => update("password", value)} />
         </Field>
         {error ? <Feedback tone="error">{error}</Feedback> : null}
         {done ? <Feedback tone="success">Parol yangilandi. Kirilmoqda…</Feedback> : null}

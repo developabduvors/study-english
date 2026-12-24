@@ -9,7 +9,7 @@ import { LAST_LOGIN_KEY, loginRequestSchema, safeNextPath } from "@/lib/auth/sha
 import { reloadTo } from "@/lib/auth/navigate";
 import { useStored } from "@/lib/storage";
 import { firstIssue, postAuth } from "./auth-api";
-import { AuthCard, Field } from "./AuthCard";
+import { AuthCard, Field, PasswordInput } from "./AuthCard";
 
 const NO_LOGIN = "";
 
@@ -49,7 +49,7 @@ export function LoginForm(): ReactNode {
           <input className="input w-full" name="username" autoComplete="username" autoCapitalize="none" value={username} onChange={(e) => setTyped(e.target.value)} required />
         </Field>
         <Field label="Parol">
-          <input className="input w-full" type="password" name="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} required />
+          <PasswordInput autoComplete="current-password" value={password} onChange={setPassword} />
         </Field>
         {error ? <Feedback tone="error">{error}</Feedback> : null}
         <button className="btn btn-primary mt-1" type="submit" disabled={pending}>
